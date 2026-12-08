@@ -4,5 +4,8 @@ DEVS            = $700001
 DEVK            = $700002
 
 BESTRND         = $700063
+PGRSEL          = $700066      ; index of level selected in round 100 leaf
+RNDSEL          = $70006E      ; round select cursor
 
-RAND            = $700068
+RAND1           = $700068
+RAND2           = $700069

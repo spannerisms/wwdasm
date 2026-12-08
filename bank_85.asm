@@ -23,6248 +23,6252 @@ org $858000
 ;   x7 - turquoise
 ;===================================================================================================
 LevelDataPointers:
-#_858000: dw LevelData81F8
-#_858002: dw LevelData8200
-#_858004: dw LevelData8208
-#_858006: dw LevelData8210
-#_858008: dw LevelData8218
-#_85800A: dw LevelData8227
-#_85800C: dw LevelData8236
-#_85800E: dw LevelData8245
-#_858010: dw LevelData8254
-#_858012: dw LevelData8263
-#_858014: dw LevelData8272
-#_858016: dw LevelData8288
-#_858018: dw LevelData829E
-#_85801A: dw LevelData82BB
-#_85801C: dw LevelData82D8
-#_85801E: dw LevelData82FC
-#_858020: dw LevelData8320
-#_858022: dw LevelData834B
-#_858024: dw LevelData8376
-#_858026: dw LevelData8385
-#_858028: dw LevelData8394
-#_85802A: dw LevelData83A3
-#_85802C: dw LevelData83B2
-#_85802E: dw LevelData83C1
-#_858030: dw LevelData83D0
-#_858032: dw LevelData83E6
-#_858034: dw LevelData83FC
-#_858036: dw LevelData8419
-#_858038: dw LevelData8436
-#_85803A: dw LevelData845A
-#_85803C: dw LevelData847E
-#_85803E: dw LevelData84A9
-#_858040: dw LevelData84D4
-#_858042: dw LevelData8506
-#_858044: dw LevelData853F
-#_858046: dw LevelData857F
-#_858048: dw LevelData85BF
-#_85804A: dw LevelData85F8
-#_85804C: dw LevelData8631
-#_85804E: dw LevelData8640
-#_858050: dw LevelData864F
-#_858052: dw LevelData8665
-#_858054: dw LevelData867B
-#_858056: dw LevelData86AD
-#_858058: dw LevelData86DF
-#_85805A: dw LevelData86FC
-#_85805C: dw LevelData8719
-#_85805E: dw LevelData8736
-#_858060: dw LevelData8753
-#_858062: dw LevelData877E
-#_858064: dw LevelData87A9
-#_858066: dw LevelData87D4
-#_858068: dw LevelData87FF
-#_85806A: dw LevelData8846
-#_85806C: dw LevelData887F
-#_85806E: dw LevelData88BF
-#_858070: dw LevelData8906
-#_858072: dw LevelData8946
-#_858074: dw LevelData898D
-#_858076: dw LevelData89A3
-#_858078: dw LevelData89B9
-#_85807A: dw LevelData89CF
-#_85807C: dw LevelData89E5
-#_85807E: dw LevelData8A02
-#_858080: dw LevelData8A26
-#_858082: dw LevelData8A43
-#_858084: dw LevelData8A67
-#_858086: dw LevelData8A84
-#_858088: dw LevelData8AA1
-#_85808A: dw LevelData8AE1
-#_85808C: dw LevelData8B21
-#_85808E: dw LevelData8B4C
-#_858090: dw LevelData8B77
-#_858092: dw LevelData8BB0
-#_858094: dw LevelData8BE9
-#_858096: dw LevelData8C30
-#_858098: dw LevelData8C77
-#_85809A: dw LevelData8CB0
-#_85809C: dw LevelData8CE9
-#_85809E: dw LevelData8CFF
-#_8580A0: dw LevelData8D15
-#_8580A2: dw LevelData8D4E
-#_8580A4: dw LevelData8D87
-#_8580A6: dw LevelData8DAB
-#_8580A8: dw LevelData8DCF
-#_8580AA: dw LevelData8DF3
-#_8580AC: dw LevelData8E17
-#_8580AE: dw LevelData8E3B
-#_8580B0: dw LevelData8E5F
-#_8580B2: dw LevelData8EA6
-#_8580B4: dw LevelData8EED
-#_8580B6: dw LevelData8F1F
-#_8580B8: dw LevelData8F51
-#_8580BA: dw LevelData8F8A
-#_8580BC: dw LevelData8FC3
-#_8580BE: dw LevelData9003
-#_8580C0: dw LevelData904A
-#_8580C2: dw LevelData9098
-#_8580C4: dw LevelData90E6
-#_8580C6: dw LevelData9103
-#_8580C8: dw LevelData9120
-#_8580CA: dw LevelData9159
-#_8580CC: dw LevelData9192
-#_8580CE: dw LevelData91B6
-#_8580D0: dw LevelData91DA
-#_8580D2: dw LevelData9205
-#_8580D4: dw LevelData923E
-#_8580D6: dw LevelData9269
-#_8580D8: dw LevelData92A2
-#_8580DA: dw LevelData92CD
-#_8580DC: dw LevelData92F8
-#_8580DE: dw LevelData933F
-#_8580E0: dw LevelData9386
-#_8580E2: dw LevelData93CD
-#_8580E4: dw LevelData9414
-#_8580E6: dw LevelData945B
-#_8580E8: dw LevelData949B
-#_8580EA: dw LevelData94E2
-#_8580EC: dw LevelData9530
-#_8580EE: dw LevelData957E
-#_8580F0: dw LevelData95C5
-#_8580F2: dw LevelData95F0
-#_8580F4: dw LevelData9622
-#_8580F6: dw LevelData964D
-#_8580F8: dw LevelData9678
-#_8580FA: dw LevelData96C6
-#_8580FC: dw LevelData96FF
-#_8580FE: dw LevelData972A
-#_858100: dw LevelData9755
-#_858102: dw LevelData9795
-#_858104: dw LevelData97D5
-#_858106: dw LevelData9815
-#_858108: dw LevelData9855
-#_85810A: dw LevelData988E
-#_85810C: dw LevelData98C7
-#_85810E: dw LevelData990E
-#_858110: dw LevelData995C
-#_858112: dw LevelData99AA
-#_858114: dw LevelData99EA
-#_858116: dw LevelData9A1C
-#_858118: dw LevelData9A4E
-#_85811A: dw LevelData9A9C
-#_85811C: dw LevelData9AE3
-#_85811E: dw LevelData9B23
-#_858120: dw LevelData9B63
-#_858122: dw LevelData9BA3
-#_858124: dw LevelData9BE3
-#_858126: dw LevelData9C15
-#_858128: dw LevelData9C47
-#_85812A: dw LevelData9C72
-#_85812C: dw LevelData9C9D
-#_85812E: dw LevelData9CEB
-#_858130: dw LevelData9D39
-#_858132: dw LevelData9D80
-#_858134: dw LevelData9DCE
-#_858136: dw LevelData9E0E
-#_858138: dw LevelData9E4E
-#_85813A: dw LevelData9E95
-#_85813C: dw LevelData9EE3
-#_85813E: dw LevelData9F2A
-#_858140: dw LevelData9F71
-#_858142: dw LevelData9FB8
-#_858144: dw LevelData9FFF
-#_858146: dw LevelDataA038
-#_858148: dw LevelDataA071
-#_85814A: dw LevelDataA0AA
-#_85814C: dw LevelDataA0EA
-#_85814E: dw LevelDataA12A
-#_858150: dw LevelDataA16A
-#_858152: dw LevelDataA1B8
-#_858154: dw LevelDataA1FF
-#_858156: dw LevelDataA238
-#_858158: dw LevelDataA271
-#_85815A: dw LevelDataA2B8
-#_85815C: dw LevelDataA2FF
-#_85815E: dw LevelDataA346
-#_858160: dw LevelDataA38D
-#_858162: dw LevelDataA3DB
-#_858164: dw LevelDataA429
-#_858166: dw LevelDataA470
-#_858168: dw LevelDataA4B7
-#_85816A: dw LevelDataA505
-#_85816C: dw LevelDataA553
-#_85816E: dw LevelDataA59A
-#_858170: dw LevelDataA5E1
-#_858172: dw LevelDataA62F
-#_858174: dw LevelDataA67D
-#_858176: dw LevelDataA6CB
-#_858178: dw LevelDataA719
-#_85817A: dw LevelDataA760
-#_85817C: dw LevelDataA7A7
-#_85817E: dw LevelDataA7D9
-#_858180: dw LevelDataA80B
-#_858182: dw LevelDataA844
-#_858184: dw LevelDataA87D
-#_858186: dw LevelDataA8B6
-#_858188: dw LevelDataA8EF
-#_85818A: dw LevelDataA93D
-#_85818C: dw LevelDataA98B
-#_85818E: dw LevelDataA9D9
-#_858190: dw LevelDataAA27
-#_858192: dw LevelDataAA67
-#_858194: dw LevelDataAAA7
-#_858196: dw LevelDataAAE7
-#_858198: dw LevelDataAB27
-#_85819A: dw LevelDataAB67
-#_85819C: dw LevelDataABB5
-#_85819E: dw LevelDataABF5
-#_8581A0: dw LevelDataAC35
-#_8581A2: dw LevelDataAC7C
-#_8581A4: dw LevelDataACC3
-#_8581A6: dw LevelDataAD03
-#_8581A8: dw LevelDataAD43
-#_8581AA: dw LevelDataAD83
-#_8581AC: dw LevelDataADC3
-#_8581AE: dw LevelDataAE03
-#_8581B0: dw LevelDataAE43
-#_8581B2: dw LevelDataAE83
-#_8581B4: dw LevelDataAEC3
-#_8581B6: dw LevelDataAF03
-#_8581B8: dw LevelDataAF43
-#_8581BA: dw LevelDataAF83
-#_8581BC: dw LevelDataAFC3
-#_8581BE: dw LevelDataB003
-#_8581C0: dw LevelDataB043
-#_8581C2: dw LevelDataB083
-#_8581C4: dw LevelDataB0C3
-#_8581C6: dw LevelDataB103
-#_8581C8: dw LevelDataB143
-#_8581CA: dw LevelDataB183
-#_8581CC: dw LevelDataB1C3
-#_8581CE: dw LevelDataB203
-#_8581D0: dw LevelDataB243
-#_8581D2: dw LevelDataB283
-#_8581D4: dw LevelDataB2C3
-#_8581D6: dw LevelDataB303
-#_8581D8: dw LevelDataB343
-#_8581DA: dw LevelDataB383
-#_8581DC: dw LevelDataB3C3
-#_8581DE: dw LevelDataB403
-#_8581E0: dw LevelDataA429
-#_8581E2: dw LevelDataA470
-#_8581E4: dw LevelDataA4B7
-#_8581E6: dw LevelDataA505
-#_8581E8: dw LevelDataA553
-#_8581EA: dw LevelDataA59A
-#_8581EC: dw LevelDataA5E1
-#_8581EE: dw LevelDataA62F
-#_8581F0: dw LevelDataA67D
-#_8581F2: dw LevelDataA6CB
-#_8581F4: dw LevelDataA719
-#_8581F6: dw LevelDataA760
+|858000| dw LevelData81F8 ; 000
+|858002| dw LevelData8200 ; 001
+|858004| dw LevelData8208 ; 002
+|858006| dw LevelData8210 ; 003
+|858008| dw LevelData8218 ; 004
+|85800A| dw LevelData8227 ; 005
+|85800C| dw LevelData8236 ; 006
+|85800E| dw LevelData8245 ; 007
+|858010| dw LevelData8254 ; 008
+|858012| dw LevelData8263 ; 009
+|858014| dw LevelData8272 ; 010
+|858016| dw LevelData8288 ; 011
+|858018| dw LevelData829E ; 012
+|85801A| dw LevelData82BB ; 013
+|85801C| dw LevelData82D8 ; 014
+|85801E| dw LevelData82FC ; 015
+|858020| dw LevelData8320 ; 016
+|858022| dw LevelData834B ; 017
+|858024| dw LevelData8376 ; 018
+|858026| dw LevelData8385 ; 019
+|858028| dw LevelData8394 ; 020
+|85802A| dw LevelData83A3 ; 021
+|85802C| dw LevelData83B2 ; 022
+|85802E| dw LevelData83C1 ; 023
+|858030| dw LevelData83D0 ; 024
+|858032| dw LevelData83E6 ; 025
+|858034| dw LevelData83FC ; 026
+|858036| dw LevelData8419 ; 027
+|858038| dw LevelData8436 ; 028
+|85803A| dw LevelData845A ; 029
+|85803C| dw LevelData847E ; 030
+|85803E| dw LevelData84A9 ; 031
+|858040| dw LevelData84D4 ; 032
+|858042| dw LevelData8506 ; 033
+|858044| dw LevelData853F ; 034
+|858046| dw LevelData857F ; 035
+|858048| dw LevelData85BF ; 036
+|85804A| dw LevelData85F8 ; 037
+|85804C| dw LevelData8631 ; 038
+|85804E| dw LevelData8640 ; 039
+|858050| dw LevelData864F ; 040
+|858052| dw LevelData8665 ; 041
+|858054| dw LevelData867B ; 042
+|858056| dw LevelData86AD ; 043
+|858058| dw LevelData86DF ; 044
+|85805A| dw LevelData86FC ; 045
+|85805C| dw LevelData8719 ; 046
+|85805E| dw LevelData8736 ; 047
+|858060| dw LevelData8753 ; 048
+|858062| dw LevelData877E ; 049
+|858064| dw LevelData87A9 ; 050
+|858066| dw LevelData87D4 ; 051
+|858068| dw LevelData87FF ; 052
+|85806A| dw LevelData8846 ; 053
+|85806C| dw LevelData887F ; 054
+|85806E| dw LevelData88BF ; 055
+|858070| dw LevelData8906 ; 056
+|858072| dw LevelData8946 ; 057
+|858074| dw LevelData898D ; 058
+|858076| dw LevelData89A3 ; 059
+|858078| dw LevelData89B9 ; 060
+|85807A| dw LevelData89CF ; 061
+|85807C| dw LevelData89E5 ; 062
+|85807E| dw LevelData8A02 ; 063
+|858080| dw LevelData8A26 ; 064
+|858082| dw LevelData8A43 ; 065
+|858084| dw LevelData8A67 ; 066
+|858086| dw LevelData8A84 ; 067
+|858088| dw LevelData8AA1 ; 068
+|85808A| dw LevelData8AE1 ; 069
+|85808C| dw LevelData8B21 ; 070
+|85808E| dw LevelData8B4C ; 071
+|858090| dw LevelData8B77 ; 072
+|858092| dw LevelData8BB0 ; 073
+|858094| dw LevelData8BE9 ; 074
+|858096| dw LevelData8C30 ; 075
+|858098| dw LevelData8C77 ; 076
+|85809A| dw LevelData8CB0 ; 077
+|85809C| dw LevelData8CE9 ; 078
+|85809E| dw LevelData8CFF ; 079
+|8580A0| dw LevelData8D15 ; 080
+|8580A2| dw LevelData8D4E ; 081
+|8580A4| dw LevelData8D87 ; 082
+|8580A6| dw LevelData8DAB ; 083
+|8580A8| dw LevelData8DCF ; 084
+|8580AA| dw LevelData8DF3 ; 085
+|8580AC| dw LevelData8E17 ; 086
+|8580AE| dw LevelData8E3B ; 087
+|8580B0| dw LevelData8E5F ; 088
+|8580B2| dw LevelData8EA6 ; 089
+|8580B4| dw LevelData8EED ; 090
+|8580B6| dw LevelData8F1F ; 091
+|8580B8| dw LevelData8F51 ; 092
+|8580BA| dw LevelData8F8A ; 093
+|8580BC| dw LevelData8FC3 ; 094
+|8580BE| dw LevelData9003 ; 095
+|8580C0| dw LevelData904A ; 096
+|8580C2| dw LevelData9098 ; 097
+|8580C4| dw LevelData90E6 ; 098
+|8580C6| dw LevelData9103 ; 099
+|8580C8| dw LevelData9120 ; 100
+|8580CA| dw LevelData9159 ; 101
+|8580CC| dw LevelData9192 ; 102
+|8580CE| dw LevelData91B6 ; 103
+|8580D0| dw LevelData91DA ; 104
+|8580D2| dw LevelData9205 ; 105
+|8580D4| dw LevelData923E ; 106
+|8580D6| dw LevelData9269 ; 107
+|8580D8| dw LevelData92A2 ; 108
+|8580DA| dw LevelData92CD ; 109
+|8580DC| dw LevelData92F8 ; 110
+|8580DE| dw LevelData933F ; 111
+|8580E0| dw LevelData9386 ; 112
+|8580E2| dw LevelData93CD ; 113
+|8580E4| dw LevelData9414 ; 114
+|8580E6| dw LevelData945B ; 115
+|8580E8| dw LevelData949B ; 116
+|8580EA| dw LevelData94E2 ; 117
+|8580EC| dw LevelData9530 ; 118
+|8580EE| dw LevelData957E ; 119
+|8580F0| dw LevelData95C5 ; 120
+|8580F2| dw LevelData95F0 ; 121
+|8580F4| dw LevelData9622 ; 122
+|8580F6| dw LevelData964D ; 123
+|8580F8| dw LevelData9678 ; 124
+|8580FA| dw LevelData96C6 ; 125
+|8580FC| dw LevelData96FF ; 126
+|8580FE| dw LevelData972A ; 127
+|858100| dw LevelData9755 ; 128
+|858102| dw LevelData9795 ; 129
+|858104| dw LevelData97D5 ; 130
+|858106| dw LevelData9815 ; 131
+|858108| dw LevelData9855 ; 132
+|85810A| dw LevelData988E ; 133
+|85810C| dw LevelData98C7 ; 134
+|85810E| dw LevelData990E ; 135
+|858110| dw LevelData995C ; 136
+|858112| dw LevelData99AA ; 137
+|858114| dw LevelData99EA ; 138
+|858116| dw LevelData9A1C ; 139
+|858118| dw LevelData9A4E ; 140
+|85811A| dw LevelData9A9C ; 141
+|85811C| dw LevelData9AE3 ; 142
+|85811E| dw LevelData9B23 ; 143
+|858120| dw LevelData9B63 ; 144
+|858122| dw LevelData9BA3 ; 145
+|858124| dw LevelData9BE3 ; 146
+|858126| dw LevelData9C15 ; 147
+|858128| dw LevelData9C47 ; 148
+|85812A| dw LevelData9C72 ; 149
+|85812C| dw LevelData9C9D ; 150
+|85812E| dw LevelData9CEB ; 151
+|858130| dw LevelData9D39 ; 152
+|858132| dw LevelData9D80 ; 153
+|858134| dw LevelData9DCE ; 154
+|858136| dw LevelData9E0E ; 155
+|858138| dw LevelData9E4E ; 156
+|85813A| dw LevelData9E95 ; 157
+|85813C| dw LevelData9EE3 ; 158
+|85813E| dw LevelData9F2A ; 159
+|858140| dw LevelData9F71 ; 160
+|858142| dw LevelData9FB8 ; 161
+|858144| dw LevelData9FFF ; 162
+|858146| dw LevelDataA038 ; 163
+|858148| dw LevelDataA071 ; 164
+|85814A| dw LevelDataA0AA ; 165
+|85814C| dw LevelDataA0EA ; 166
+|85814E| dw LevelDataA12A ; 167
+|858150| dw LevelDataA16A ; 168
+|858152| dw LevelDataA1B8 ; 169
+|858154| dw LevelDataA1FF ; 170
+|858156| dw LevelDataA238 ; 171
+|858158| dw LevelDataA271 ; 172
+|85815A| dw LevelDataA2B8 ; 173
+|85815C| dw LevelDataA2FF ; 174
+|85815E| dw LevelDataA346 ; 175
+|858160| dw LevelDataA38D ; 176
+|858162| dw LevelDataA3DB ; 177
+|858164| dw LevelDataA429 ; 178
+|858166| dw LevelDataA470 ; 179
+|858168| dw LevelDataA4B7 ; 180
+|85816A| dw LevelDataA505 ; 181
+|85816C| dw LevelDataA553 ; 182
+|85816E| dw LevelDataA59A ; 183
+|858170| dw LevelDataA5E1 ; 184
+|858172| dw LevelDataA62F ; 185
+|858174| dw LevelDataA67D ; 186
+|858176| dw LevelDataA6CB ; 187
+|858178| dw LevelDataA719 ; 188
+|85817A| dw LevelDataA760 ; 189
+|85817C| dw LevelDataA7A7 ; 190
+|85817E| dw LevelDataA7D9 ; 191
+|858180| dw LevelDataA80B ; 192
+|858182| dw LevelDataA844 ; 193
+|858184| dw LevelDataA87D ; 194
+|858186| dw LevelDataA8B6 ; 195
+|858188| dw LevelDataA8EF ; 196
+|85818A| dw LevelDataA93D ; 197
+|85818C| dw LevelDataA98B ; 198
+|85818E| dw LevelDataA9D9 ; 199
+|858190| dw LevelDataAA27 ; 200
+|858192| dw LevelDataAA67 ; 201
+|858194| dw LevelDataAAA7 ; 202
+|858196| dw LevelDataAAE7 ; 203
+|858198| dw LevelDataAB27 ; 204
+|85819A| dw LevelDataAB67 ; 205
+|85819C| dw LevelDataABB5 ; 206
+|85819E| dw LevelDataABF5 ; 207
+|8581A0| dw LevelDataAC35 ; 208
+|8581A2| dw LevelDataAC7C ; 209
+|8581A4| dw LevelDataACC3 ; 210
+|8581A6| dw LevelDataAD03 ; 211
+|8581A8| dw LevelDataAD43 ; 212
+|8581AA| dw LevelDataAD83 ; 213
+|8581AC| dw LevelDataADC3 ; 214
+|8581AE| dw LevelDataAE03 ; 215
+|8581B0| dw LevelDataAE43 ; 216
+|8581B2| dw LevelDataAE83 ; 217
+|8581B4| dw LevelDataAEC3 ; 218
+|8581B6| dw LevelDataAF03 ; 219
+|8581B8| dw LevelDataAF43 ; 220
+|8581BA| dw LevelDataAF83 ; 221
+|8581BC| dw LevelDataAFC3 ; 222
+|8581BE| dw LevelDataB003 ; 223
+|8581C0| dw LevelDataB043 ; 224
+|8581C2| dw LevelDataB083 ; 225
+|8581C4| dw LevelDataB0C3 ; 226
+|8581C6| dw LevelDataB103 ; 227
+|8581C8| dw LevelDataB143 ; 228
+|8581CA| dw LevelDataB183 ; 229
+|8581CC| dw LevelDataB1C3 ; 230
+|8581CE| dw LevelDataB203 ; 231
+|8581D0| dw LevelDataB243 ; 232
+|8581D2| dw LevelDataB283 ; 233
+|8581D4| dw LevelDataB2C3 ; 234
+|8581D6| dw LevelDataB303 ; 235
+|8581D8| dw LevelDataB343 ; 236
+|8581DA| dw LevelDataB383 ; 237
+|8581DC| dw LevelDataB3C3 ; 238
+|8581DE| dw LevelDataB403 ; 239
+|8581E0| dw LevelDataA429 ; 240
+|8581E2| dw LevelDataA470 ; 241
+|8581E4| dw LevelDataA4B7 ; 242
+|8581E6| dw LevelDataA505 ; 243
+|8581E8| dw LevelDataA553 ; 244
+|8581EA| dw LevelDataA59A ; 245
+|8581EC| dw LevelDataA5E1 ; 246
+|8581EE| dw LevelDataA62F ; 247
+|8581F0| dw LevelDataA67D ; 248
+|8581F2| dw LevelDataA6CB ; 249
+|8581F4| dw LevelDataA719 ; 250
+|8581F6| dw LevelDataA760 ; 251
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData81F8:
-#_8581F8: db $01 ; 1 row
-#_8581F9: db $95, $95, $00, $00, $95, $95, $00 ; YY..YY.
+|8581F8| db $01 ; 1 row
+|8581F9| db $95, $95, $00, $00, $95, $95, $00 ; YY..YY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8200:
-#_858200: db $01 ; 1 row
-#_858201: db $91, $91, $00, $00, $91, $91, $00 ; RR..RR.
+|858200| db $01 ; 1 row
+|858201| db $91, $91, $00, $00, $91, $91, $00 ; RR..RR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8208:
-#_858208: db $01 ; 1 row
-#_858209: db $97, $97, $00, $00, $91, $91, $91 ; TT..RRR
+|858208| db $01 ; 1 row
+|858209| db $97, $97, $00, $00, $91, $91, $91 ; TT..RRR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8210:
-#_858210: db $01 ; 1 row
-#_858211: db $92, $92, $00, $00, $94, $94, $94 ; WW..BBB
+|858210| db $01 ; 1 row
+|858211| db $92, $92, $00, $00, $94, $94, $94 ; WW..BBB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8218:
-#_858218: db $02 ; 2 rows
-#_858219: db $00, $94, $00, $00, $00, $92, $00 ; .B...W.
-#_858220: db $00, $94, $00, $00, $00, $92, $00 ; .B...W.
+|858218| db $02 ; 2 rows
+|858219| db $00, $94, $00, $00, $00, $92, $00 ; .B...W.
+|858220| db $00, $94, $00, $00, $00, $92, $00 ; .B...W.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8227:
-#_858227: db $02 ; 2 rows
-#_858228: db $00, $97, $00, $00, $00, $93, $00 ; .T...P.
-#_85822F: db $00, $97, $00, $00, $00, $93, $00 ; .T...P.
+|858227| db $02 ; 2 rows
+|858228| db $00, $97, $00, $00, $00, $93, $00 ; .T...P.
+|85822F| db $00, $97, $00, $00, $00, $93, $00 ; .T...P.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8236:
-#_858236: db $02 ; 2 rows
-#_858237: db $97, $97, $00, $00, $93, $93, $00 ; TT..PP.
-#_85823E: db $97, $97, $00, $00, $93, $93, $00 ; TT..PP.
+|858236| db $02 ; 2 rows
+|858237| db $97, $97, $00, $00, $93, $93, $00 ; TT..PP.
+|85823E| db $97, $97, $00, $00, $93, $93, $00 ; TT..PP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8245:
-#_858245: db $02 ; 2 rows
-#_858246: db $90, $90, $00, $00, $95, $95, $00 ; GG..YY.
-#_85824D: db $90, $90, $00, $00, $95, $95, $00 ; GG..YY.
+|858245| db $02 ; 2 rows
+|858246| db $90, $90, $00, $00, $95, $95, $00 ; GG..YY.
+|85824D| db $90, $90, $00, $00, $95, $95, $00 ; GG..YY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8254:
-#_858254: db $02 ; 2 rows
-#_858255: db $94, $00, $00, $00, $00, $92, $00 ; B....W.
-#_85825C: db $94, $92, $92, $94, $94, $92, $92 ; BWWBBWW
+|858254| db $02 ; 2 rows
+|858255| db $94, $00, $00, $00, $00, $92, $00 ; B....W.
+|85825C| db $94, $92, $92, $94, $94, $92, $92 ; BWWBBWW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8263:
-#_858263: db $02 ; 2 rows
-#_858264: db $97, $00, $00, $00, $91, $91, $00 ; T...RR.
-#_85826B: db $97, $91, $91, $97, $97, $97, $91 ; TRRTTTR
+|858263| db $02 ; 2 rows
+|858264| db $97, $00, $00, $00, $91, $91, $00 ; T...RR.
+|85826B| db $97, $91, $91, $97, $97, $97, $91 ; TRRTTTR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8272:
-#_858272: db $03 ; 3 rows
-#_858273: db $95, $95, $00, $00, $00, $91, $91 ; YY...RR
-#_85827A: db $91, $91, $95, $91, $91, $95, $95 ; RRYRRYY
-#_858281: db $91, $91, $95, $95, $91, $91, $91 ; RRYYRRR
+|858272| db $03 ; 3 rows
+|858273| db $95, $95, $00, $00, $00, $91, $91 ; YY...RR
+|85827A| db $91, $91, $95, $91, $91, $95, $95 ; RRYRRYY
+|858281| db $91, $91, $95, $95, $91, $91, $91 ; RRYYRRR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8288:
-#_858288: db $03 ; 3 rows
-#_858289: db $95, $95, $93, $95, $93, $93, $95 ; YYPYPPY
-#_858290: db $95, $95, $95, $93, $93, $93, $95 ; YYYPPPY
-#_858297: db $93, $93, $93, $95, $95, $93, $95 ; PPPYYPY
+|858288| db $03 ; 3 rows
+|858289| db $95, $95, $93, $95, $93, $93, $95 ; YYPYPPY
+|858290| db $95, $95, $95, $93, $93, $93, $95 ; YYYPPPY
+|858297| db $93, $93, $93, $95, $95, $93, $95 ; PPPYYPY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData829E:
-#_85829E: db $04 ; 4 rows
-#_85829F: db $92, $92, $94, $92, $92, $94, $92 ; WWBWWBW
-#_8582A6: db $94, $92, $94, $92, $94, $94, $92 ; BWBWBBW
-#_8582AD: db $94, $94, $92, $94, $92, $92, $92 ; BBWBWWW
-#_8582B4: db $92, $92, $94, $94, $92, $94, $94 ; WWBBWBB
+|85829E| db $04 ; 4 rows
+|85829F| db $92, $92, $94, $92, $92, $94, $92 ; WWBWWBW
+|8582A6| db $94, $92, $94, $92, $94, $94, $92 ; BWBWBBW
+|8582AD| db $94, $94, $92, $94, $92, $92, $92 ; BBWBWWW
+|8582B4| db $92, $92, $94, $94, $92, $94, $94 ; WWBBWBB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData82BB:
-#_8582BB: db $04 ; 4 rows
-#_8582BC: db $90, $90, $95, $95, $95, $90, $95 ; GGYYYGY
-#_8582C3: db $90, $90, $90, $95, $95, $95, $95 ; GGGYYYY
-#_8582CA: db $90, $95, $95, $90, $95, $90, $95 ; GYYGYGY
-#_8582D1: db $90, $90, $95, $90, $90, $95, $90 ; GGYGGYG
+|8582BB| db $04 ; 4 rows
+|8582BC| db $90, $90, $95, $95, $95, $90, $95 ; GGYYYGY
+|8582C3| db $90, $90, $90, $95, $95, $95, $95 ; GGGYYYY
+|8582CA| db $90, $95, $95, $90, $95, $90, $95 ; GYYGYGY
+|8582D1| db $90, $90, $95, $90, $90, $95, $90 ; GGYGGYG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData82D8:
-#_8582D8: db $05 ; 5 rows
-#_8582D9: db $97, $93, $97, $93, $97, $93, $97 ; TPTPTPT
-#_8582E0: db $93, $97, $93, $97, $93, $97, $93 ; PTPTPTP
-#_8582E7: db $97, $93, $97, $93, $97, $93, $97 ; TPTPTPT
-#_8582EE: db $93, $97, $93, $97, $93, $97, $93 ; PTPTPTP
-#_8582F5: db $97, $93, $97, $93, $97, $93, $97 ; TPTPTPT
+|8582D8| db $05 ; 5 rows
+|8582D9| db $97, $93, $97, $93, $97, $93, $97 ; TPTPTPT
+|8582E0| db $93, $97, $93, $97, $93, $97, $93 ; PTPTPTP
+|8582E7| db $97, $93, $97, $93, $97, $93, $97 ; TPTPTPT
+|8582EE| db $93, $97, $93, $97, $93, $97, $93 ; PTPTPTP
+|8582F5| db $97, $93, $97, $93, $97, $93, $97 ; TPTPTPT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData82FC:
-#_8582FC: db $05 ; 5 rows
-#_8582FD: db $92, $94, $92, $94, $92, $94, $92 ; WBWBWBW
-#_858304: db $94, $92, $94, $92, $94, $92, $94 ; BWBWBWB
-#_85830B: db $92, $94, $92, $94, $92, $94, $92 ; WBWBWBW
-#_858312: db $94, $92, $94, $92, $94, $92, $94 ; BWBWBWB
-#_858319: db $92, $94, $92, $94, $92, $94, $92 ; WBWBWBW
+|8582FC| db $05 ; 5 rows
+|8582FD| db $92, $94, $92, $94, $92, $94, $92 ; WBWBWBW
+|858304| db $94, $92, $94, $92, $94, $92, $94 ; BWBWBWB
+|85830B| db $92, $94, $92, $94, $92, $94, $92 ; WBWBWBW
+|858312| db $94, $92, $94, $92, $94, $92, $94 ; BWBWBWB
+|858319| db $92, $94, $92, $94, $92, $94, $92 ; WBWBWBW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8320:
-#_858320: db $06 ; 6 rows
-#_858321: db $93, $97, $97, $93, $93, $97, $93 ; PTTPPTP
-#_858328: db $93, $97, $97, $93, $93, $97, $93 ; PTTPPTP
-#_85832F: db $93, $93, $93, $97, $97, $93, $93 ; PPPTTPP
-#_858336: db $97, $93, $97, $97, $93, $97, $97 ; TPTTPTT
-#_85833D: db $97, $97, $93, $93, $97, $97, $97 ; TTPPTTT
-#_858344: db $97, $97, $93, $93, $97, $93, $93 ; TTPPTPP
+|858320| db $06 ; 6 rows
+|858321| db $93, $97, $97, $93, $93, $97, $93 ; PTTPPTP
+|858328| db $93, $97, $97, $93, $93, $97, $93 ; PTTPPTP
+|85832F| db $93, $93, $93, $97, $97, $93, $93 ; PPPTTPP
+|858336| db $97, $93, $97, $97, $93, $97, $97 ; TPTTPTT
+|85833D| db $97, $97, $93, $93, $97, $97, $97 ; TTPPTTT
+|858344| db $97, $97, $93, $93, $97, $93, $93 ; TTPPTPP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData834B:
-#_85834B: db $06 ; 6 rows
-#_85834C: db $97, $90, $90, $90, $97, $97, $90 ; TGGGTTG
-#_858353: db $97, $97, $97, $97, $90, $90, $90 ; TTTTGGG
-#_85835A: db $97, $90, $90, $97, $90, $97, $90 ; TGGTGTG
-#_858361: db $90, $90, $97, $97, $90, $90, $97 ; GGTTGGT
-#_858368: db $97, $97, $90, $90, $97, $97, $90 ; TTGGTTG
-#_85836F: db $90, $90, $97, $97, $90, $97, $97 ; GGTTGTT
+|85834B| db $06 ; 6 rows
+|85834C| db $97, $90, $90, $90, $97, $97, $90 ; TGGGTTG
+|858353| db $97, $97, $97, $97, $90, $90, $90 ; TTTTGGG
+|85835A| db $97, $90, $90, $97, $90, $97, $90 ; TGGTGTG
+|858361| db $90, $90, $97, $97, $90, $90, $97 ; GGTTGGT
+|858368| db $97, $97, $90, $90, $97, $97, $90 ; TTGGTTG
+|85836F| db $90, $90, $97, $97, $90, $97, $97 ; GGTTGTT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8376:
-#_858376: db $02 ; 2 rows
-#_858377: db $95, $94, $93, $95, $95, $94, $93 ; YBPYYBP
-#_85837E: db $93, $95, $94, $94, $94, $95, $93 ; PYBBBYP
+|858376| db $02 ; 2 rows
+|858377| db $95, $94, $93, $95, $95, $94, $93 ; YBPYYBP
+|85837E| db $93, $95, $94, $94, $94, $95, $93 ; PYBBBYP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8385:
-#_858385: db $02 ; 2 rows
-#_858386: db $94, $94, $91, $93, $91, $94, $91 ; BBRPRBR
-#_85838D: db $91, $91, $93, $93, $93, $94, $91 ; RRPPPBR
+|858385| db $02 ; 2 rows
+|858386| db $94, $94, $91, $93, $91, $94, $91 ; BBRPRBR
+|85838D| db $91, $91, $93, $93, $93, $94, $91 ; RRPPPBR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8394:
-#_858394: db $02 ; 2 rows
-#_858395: db $90, $90, $92, $94, $90, $92, $94 ; GGWBGWB
-#_85839C: db $94, $92, $94, $90, $94, $92, $94 ; BWBGBWB
+|858394| db $02 ; 2 rows
+|858395| db $90, $90, $92, $94, $90, $92, $94 ; GGWBGWB
+|85839C| db $94, $92, $94, $90, $94, $92, $94 ; BWBGBWB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData83A3:
-#_8583A3: db $02 ; 2 rows
-#_8583A4: db $97, $93, $94, $97, $93, $94, $97 ; TPBTPBT
-#_8583AB: db $97, $93, $94, $97, $93, $94, $97 ; TPBTPBT
+|8583A3| db $02 ; 2 rows
+|8583A4| db $97, $93, $94, $97, $93, $94, $97 ; TPBTPBT
+|8583AB| db $97, $93, $94, $97, $93, $94, $97 ; TPBTPBT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData83B2:
-#_8583B2: db $02 ; 2 rows
-#_8583B3: db $91, $95, $97, $91, $95, $97, $91 ; RYTRYTR
-#_8583BA: db $95, $97, $91, $95, $97, $91, $95 ; YTRYTRY
+|8583B2| db $02 ; 2 rows
+|8583B3| db $91, $95, $97, $91, $95, $97, $91 ; RYTRYTR
+|8583BA| db $95, $97, $91, $95, $97, $91, $95 ; YTRYTRY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData83C1:
-#_8583C1: db $02 ; 2 rows
-#_8583C2: db $90, $95, $92, $90, $92, $95, $92 ; GYWGWYW
-#_8583C9: db $95, $90, $95, $92, $90, $92, $95 ; YGYWGWY
+|8583C1| db $02 ; 2 rows
+|8583C2| db $90, $95, $92, $90, $92, $95, $92 ; GYWGWYW
+|8583C9| db $95, $90, $95, $92, $90, $92, $95 ; YGYWGWY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData83D0:
-#_8583D0: db $03 ; 3 rows
-#_8583D1: db $92, $95, $93, $92, $95, $93, $92 ; WYPWYPW
-#_8583D8: db $95, $92, $95, $93, $92, $95, $93 ; YWYPWYP
-#_8583DF: db $92, $95, $93, $92, $95, $93, $92 ; WYPWYPW
+|8583D0| db $03 ; 3 rows
+|8583D1| db $92, $95, $93, $92, $95, $93, $92 ; WYPWYPW
+|8583D8| db $95, $92, $95, $93, $92, $95, $93 ; YWYPWYP
+|8583DF| db $92, $95, $93, $92, $95, $93, $92 ; WYPWYPW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData83E6:
-#_8583E6: db $03 ; 3 rows
-#_8583E7: db $93, $94, $92, $93, $94, $92, $93 ; PBWPBWP
-#_8583EE: db $94, $92, $93, $94, $92, $93, $94 ; BWPBWPB
-#_8583F5: db $93, $94, $92, $93, $94, $92, $93 ; PBWPBWP
+|8583E6| db $03 ; 3 rows
+|8583E7| db $93, $94, $92, $93, $94, $92, $93 ; PBWPBWP
+|8583EE| db $94, $92, $93, $94, $92, $93, $94 ; BWPBWPB
+|8583F5| db $93, $94, $92, $93, $94, $92, $93 ; PBWPBWP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData83FC:
-#_8583FC: db $04 ; 4 rows
-#_8583FD: db $94, $90, $95, $95, $94, $95, $95 ; BGYYBYY
-#_858404: db $94, $90, $94, $94, $90, $90, $90 ; BGBBGGG
-#_85840B: db $95, $94, $95, $90, $90, $94, $95 ; YBYGGBY
-#_858412: db $90, $94, $95, $90, $94, $94, $94 ; GBYGBBB
+|8583FC| db $04 ; 4 rows
+|8583FD| db $94, $90, $95, $95, $94, $95, $95 ; BGYYBYY
+|858404| db $94, $90, $94, $94, $90, $90, $90 ; BGBBGGG
+|85840B| db $95, $94, $95, $90, $90, $94, $95 ; YBYGGBY
+|858412| db $90, $94, $95, $90, $94, $94, $94 ; GBYGBBB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8419:
-#_858419: db $04 ; 4 rows
-#_85841A: db $97, $90, $91, $97, $91, $97, $91 ; TGRTRTR
-#_858421: db $90, $97, $90, $90, $90, $91, $90 ; GTGGGRG
-#_858428: db $97, $91, $91, $97, $97, $90, $97 ; TRRTTGT
-#_85842F: db $91, $97, $90, $91, $91, $90, $91 ; RTGRRGR
+|858419| db $04 ; 4 rows
+|85841A| db $97, $90, $91, $97, $91, $97, $91 ; TGRTRTR
+|858421| db $90, $97, $90, $90, $90, $91, $90 ; GTGGGRG
+|858428| db $97, $91, $91, $97, $97, $90, $97 ; TRRTTGT
+|85842F| db $91, $97, $90, $91, $91, $90, $91 ; RTGRRGR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8436:
-#_858436: db $05 ; 5 rows
-#_858437: db $91, $97, $95, $91, $91, $97, $97 ; RTYRRTT
-#_85843E: db $97, $91, $91, $95, $97, $91, $95 ; TRRYTRY
-#_858445: db $91, $97, $95, $91, $91, $97, $97 ; RTYRRTT
-#_85844C: db $97, $91, $91, $95, $97, $91, $95 ; TRRYTRY
-#_858453: db $91, $97, $95, $91, $91, $97, $97 ; RTYRRTT
+|858436| db $05 ; 5 rows
+|858437| db $91, $97, $95, $91, $91, $97, $97 ; RTYRRTT
+|85843E| db $97, $91, $91, $95, $97, $91, $95 ; TRRYTRY
+|858445| db $91, $97, $95, $91, $91, $97, $97 ; RTYRRTT
+|85844C| db $97, $91, $91, $95, $97, $91, $95 ; TRRYTRY
+|858453| db $91, $97, $95, $91, $91, $97, $97 ; RTYRRTT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData845A:
-#_85845A: db $05 ; 5 rows
-#_85845B: db $92, $92, $93, $00, $00, $95, $92 ; WWP..YW
-#_858462: db $92, $93, $95, $92, $95, $92, $93 ; WPYWYWP
-#_858469: db $95, $95, $93, $93, $93, $95, $92 ; YYPPPYW
-#_858470: db $93, $92, $93, $95, $95, $92, $93 ; PWPYYWP
-#_858477: db $95, $95, $92, $93, $95, $93, $92 ; YYWPYPW
+|85845A| db $05 ; 5 rows
+|85845B| db $92, $92, $93, $00, $00, $95, $92 ; WWP..YW
+|858462| db $92, $93, $95, $92, $95, $92, $93 ; WPYWYWP
+|858469| db $95, $95, $93, $93, $93, $95, $92 ; YYPPPYW
+|858470| db $93, $92, $93, $95, $95, $92, $93 ; PWPYYWP
+|858477| db $95, $95, $92, $93, $95, $93, $92 ; YYWPYPW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData847E:
-#_85847E: db $06 ; 6 rows
-#_85847F: db $94, $94, $90, $90, $94, $94, $95 ; BBGGBBY
-#_858486: db $95, $95, $94, $94, $90, $90, $94 ; YYBBGGB
-#_85848D: db $94, $94, $90, $90, $94, $94, $95 ; BBGGBBY
-#_858494: db $95, $95, $94, $94, $90, $90, $94 ; YYBBGGB
-#_85849B: db $94, $94, $90, $90, $94, $94, $95 ; BBGGBBY
-#_8584A2: db $95, $95, $94, $94, $90, $90, $94 ; YYBBGGB
+|85847E| db $06 ; 6 rows
+|85847F| db $94, $94, $90, $90, $94, $94, $95 ; BBGGBBY
+|858486| db $95, $95, $94, $94, $90, $90, $94 ; YYBBGGB
+|85848D| db $94, $94, $90, $90, $94, $94, $95 ; BBGGBBY
+|858494| db $95, $95, $94, $94, $90, $90, $94 ; YYBBGGB
+|85849B| db $94, $94, $90, $90, $94, $94, $95 ; BBGGBBY
+|8584A2| db $95, $95, $94, $94, $90, $90, $94 ; YYBBGGB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData84A9:
-#_8584A9: db $06 ; 6 rows
-#_8584AA: db $97, $90, $90, $93, $97, $90, $90 ; TGGPTGG
-#_8584B1: db $93, $97, $93, $93, $90, $90, $97 ; PTPPGGT
-#_8584B8: db $97, $93, $97, $90, $93, $90, $97 ; TPTGPGT
-#_8584BF: db $93, $97, $90, $97, $90, $93, $90 ; PTGTGPG
-#_8584C6: db $97, $90, $93, $90, $97, $90, $93 ; TGPGTGP
-#_8584CD: db $90, $93, $90, $97, $97, $97, $90 ; GPGTTTG
+|8584A9| db $06 ; 6 rows
+|8584AA| db $97, $90, $90, $93, $97, $90, $90 ; TGGPTGG
+|8584B1| db $93, $97, $93, $93, $90, $90, $97 ; PTPPGGT
+|8584B8| db $97, $93, $97, $90, $93, $90, $97 ; TPTGPGT
+|8584BF| db $93, $97, $90, $97, $90, $93, $90 ; PTGTGPG
+|8584C6| db $97, $90, $93, $90, $97, $90, $93 ; TGPGTGP
+|8584CD| db $90, $93, $90, $97, $97, $97, $90 ; GPGTTTG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData84D4:
-#_8584D4: db $07 ; 7 rows
-#_8584D5: db $00, $95, $00, $90, $00, $93, $00 ; .Y.G.P.
-#_8584DC: db $95, $90, $93, $95, $90, $93, $95 ; YGPYGPY
-#_8584E3: db $90, $93, $95, $90, $93, $95, $90 ; GPYGPYG
-#_8584EA: db $93, $90, $93, $93, $95, $90, $93 ; PGPPYGP
-#_8584F1: db $95, $90, $93, $90, $90, $93, $95 ; YGPGGPY
-#_8584F8: db $90, $93, $95, $90, $93, $95, $90 ; GPYGPYG
-#_8584FF: db $93, $95, $90, $93, $95, $90, $93 ; PYGPYGP
+|8584D4| db $07 ; 7 rows
+|8584D5| db $00, $95, $00, $90, $00, $93, $00 ; .Y.G.P.
+|8584DC| db $95, $90, $93, $95, $90, $93, $95 ; YGPYGPY
+|8584E3| db $90, $93, $95, $90, $93, $95, $90 ; GPYGPYG
+|8584EA| db $93, $90, $93, $93, $95, $90, $93 ; PGPPYGP
+|8584F1| db $95, $90, $93, $90, $90, $93, $95 ; YGPGGPY
+|8584F8| db $90, $93, $95, $90, $93, $95, $90 ; GPYGPYG
+|8584FF| db $93, $95, $90, $93, $95, $90, $93 ; PYGPYGP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8506:
-#_858506: db $08 ; 8 rows
-#_858507: db $94, $91, $00, $94, $91, $00, $92 ; BR.BR.W
-#_85850E: db $92, $94, $00, $91, $92, $00, $94 ; WB.RW.B
-#_858515: db $91, $94, $00, $94, $92, $00, $92 ; RB.BW.W
-#_85851C: db $94, $92, $00, $91, $91, $92, $91 ; BW.RRWR
-#_858523: db $91, $94, $00, $92, $94, $94, $91 ; RB.WBBR
-#_85852A: db $94, $91, $00, $91, $94, $92, $92 ; BR.RBWW
-#_858531: db $92, $92, $00, $92, $92, $91, $94 ; WW.WWRB
-#_858538: db $91, $94, $00, $91, $92, $94, $91 ; RB.RWBR
+|858506| db $08 ; 8 rows
+|858507| db $94, $91, $00, $94, $91, $00, $92 ; BR.BR.W
+|85850E| db $92, $94, $00, $91, $92, $00, $94 ; WB.RW.B
+|858515| db $91, $94, $00, $94, $92, $00, $92 ; RB.BW.W
+|85851C| db $94, $92, $00, $91, $91, $92, $91 ; BW.RRWR
+|858523| db $91, $94, $00, $92, $94, $94, $91 ; RB.WBBR
+|85852A| db $94, $91, $00, $91, $94, $92, $92 ; BR.RBWW
+|858531| db $92, $92, $00, $92, $92, $91, $94 ; WW.WWRB
+|858538| db $91, $94, $00, $91, $92, $94, $91 ; RB.RWBR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData853F:
-#_85853F: db $09 ; 9 rows
-#_858540: db $00, $00, $97, $90, $93, $00, $00 ; ..TGP..
-#_858547: db $00, $00, $90, $93, $90, $00, $00 ; ..GPG..
-#_85854E: db $00, $00, $97, $93, $90, $00, $00 ; ..TPG..
-#_858555: db $93, $97, $90, $90, $97, $93, $93 ; PTGGTPP
-#_85855C: db $97, $90, $97, $93, $93, $97, $90 ; TGTPPTG
-#_858563: db $93, $97, $90, $93, $90, $93, $97 ; PTGPGPT
-#_85856A: db $97, $90, $97, $93, $93, $97, $90 ; TGTPPTG
-#_858571: db $93, $97, $90, $97, $93, $90, $97 ; PTGTPGT
-#_858578: db $90, $97, $93, $97, $93, $97, $90 ; GTPTPTG
+|85853F| db $09 ; 9 rows
+|858540| db $00, $00, $97, $90, $93, $00, $00 ; ..TGP..
+|858547| db $00, $00, $90, $93, $90, $00, $00 ; ..GPG..
+|85854E| db $00, $00, $97, $93, $90, $00, $00 ; ..TPG..
+|858555| db $93, $97, $90, $90, $97, $93, $93 ; PTGGTPP
+|85855C| db $97, $90, $97, $93, $93, $97, $90 ; TGTPPTG
+|858563| db $93, $97, $90, $93, $90, $93, $97 ; PTGPGPT
+|85856A| db $97, $90, $97, $93, $93, $97, $90 ; TGTPPTG
+|858571| db $93, $97, $90, $97, $93, $90, $97 ; PTGTPGT
+|858578| db $90, $97, $93, $97, $93, $97, $90 ; GTPTPTG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData857F:
-#_85857F: db $09 ; 9 rows
-#_858580: db $91, $91, $94, $00, $00, $92, $91 ; RRB..WR
-#_858587: db $94, $92, $92, $00, $00, $94, $91 ; BWW..BR
-#_85858E: db $92, $94, $91, $00, $00, $94, $92 ; WBR..BW
-#_858595: db $94, $91, $92, $00, $00, $92, $92 ; BRW..WW
-#_85859C: db $91, $92, $91, $00, $00, $91, $94 ; RWR..RB
-#_8585A3: db $92, $94, $92, $00, $00, $94, $91 ; WBW..BR
-#_8585AA: db $94, $91, $91, $00, $00, $91, $92 ; BRR..RW
-#_8585B1: db $92, $92, $94, $91, $92, $94, $94 ; WWBRWBB
-#_8585B8: db $94, $91, $91, $94, $91, $91, $92 ; BRRBRRW
+|85857F| db $09 ; 9 rows
+|858580| db $91, $91, $94, $00, $00, $92, $91 ; RRB..WR
+|858587| db $94, $92, $92, $00, $00, $94, $91 ; BWW..BR
+|85858E| db $92, $94, $91, $00, $00, $94, $92 ; WBR..BW
+|858595| db $94, $91, $92, $00, $00, $92, $92 ; BRW..WW
+|85859C| db $91, $92, $91, $00, $00, $91, $94 ; RWR..RB
+|8585A3| db $92, $94, $92, $00, $00, $94, $91 ; WBW..BR
+|8585AA| db $94, $91, $91, $00, $00, $91, $92 ; BRR..RW
+|8585B1| db $92, $92, $94, $91, $92, $94, $94 ; WWBRWBB
+|8585B8| db $94, $91, $91, $94, $91, $91, $92 ; BRRBRRW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData85BF:
-#_8585BF: db $08 ; 8 rows
-#_8585C0: db $91, $97, $91, $97, $94, $97, $94 ; RTRTBTB
-#_8585C7: db $97, $94, $97, $91, $97, $91, $91 ; TBTRTRR
-#_8585CE: db $94, $91, $97, $94, $91, $91, $94 ; BRTBRRB
-#_8585D5: db $91, $94, $91, $91, $97, $94, $91 ; RBRRTBR
-#_8585DC: db $97, $97, $94, $94, $91, $97, $97 ; TTBBRTT
-#_8585E3: db $94, $91, $97, $91, $94, $91, $94 ; BRTRBRB
-#_8585EA: db $97, $94, $91, $97, $91, $97, $91 ; TBRTRTR
-#_8585F1: db $94, $97, $97, $94, $97, $94, $94 ; BTTBTBB
+|8585BF| db $08 ; 8 rows
+|8585C0| db $91, $97, $91, $97, $94, $97, $94 ; RTRTBTB
+|8585C7| db $97, $94, $97, $91, $97, $91, $91 ; TBTRTRR
+|8585CE| db $94, $91, $97, $94, $91, $91, $94 ; BRTBRRB
+|8585D5| db $91, $94, $91, $91, $97, $94, $91 ; RBRRTBR
+|8585DC| db $97, $97, $94, $94, $91, $97, $97 ; TTBBRTT
+|8585E3| db $94, $91, $97, $91, $94, $91, $94 ; BRTRBRB
+|8585EA| db $97, $94, $91, $97, $91, $97, $91 ; TBRTRTR
+|8585F1| db $94, $97, $97, $94, $97, $94, $94 ; BTTBTBB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData85F8:
-#_8585F8: db $08 ; 8 rows
-#_8585F9: db $93, $94, $94, $93, $95, $93, $95 ; PBBPYPY
-#_858600: db $94, $95, $93, $95, $93, $94, $93 ; BYPYPBP
-#_858607: db $95, $94, $93, $94, $94, $95, $94 ; YBPBBYB
-#_85860E: db $93, $95, $94, $93, $95, $93, $95 ; PYBPYPY
-#_858615: db $95, $93, $95, $95, $95, $94, $95 ; YPYYYBY
-#_85861C: db $95, $95, $93, $95, $93, $95, $93 ; YYPYPYP
-#_858623: db $93, $94, $94, $94, $94, $93, $94 ; PBBBBPB
-#_85862A: db $94, $93, $95, $93, $93, $94, $93 ; BPYPPBP
+|8585F8| db $08 ; 8 rows
+|8585F9| db $93, $94, $94, $93, $95, $93, $95 ; PBBPYPY
+|858600| db $94, $95, $93, $95, $93, $94, $93 ; BYPYPBP
+|858607| db $95, $94, $93, $94, $94, $95, $94 ; YBPBBYB
+|85860E| db $93, $95, $94, $93, $95, $93, $95 ; PYBPYPY
+|858615| db $95, $93, $95, $95, $95, $94, $95 ; YPYYYBY
+|85861C| db $95, $95, $93, $95, $93, $95, $93 ; YYPYPYP
+|858623| db $93, $94, $94, $94, $94, $93, $94 ; PBBBBPB
+|85862A| db $94, $93, $95, $93, $93, $94, $93 ; BPYPPBP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8631:
-#_858631: db $02 ; 2 rows
-#_858632: db $90, $95, $94, $90, $92, $94, $95 ; GYBGWBY
-#_858639: db $90, $95, $94, $90, $92, $94, $95 ; GYBGWBY
+|858631| db $02 ; 2 rows
+|858632| db $90, $95, $94, $90, $92, $94, $95 ; GYBGWBY
+|858639| db $90, $95, $94, $90, $92, $94, $95 ; GYBGWBY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8640:
-#_858640: db $02 ; 2 rows
-#_858641: db $90, $91, $90, $95, $94, $91, $95 ; GRGYBRY
-#_858648: db $94, $95, $95, $90, $95, $94, $91 ; BYYGYBR
+|858640| db $02 ; 2 rows
+|858641| db $90, $91, $90, $95, $94, $91, $95 ; GRGYBRY
+|858648| db $94, $95, $95, $90, $95, $94, $91 ; BYYGYBR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData864F:
-#_85864F: db $03 ; 3 rows
-#_858650: db $91, $94, $91, $91, $93, $95, $95 ; RBRRPYY
-#_858657: db $95, $93, $95, $94, $91, $93, $91 ; YPYBRPR
-#_85865E: db $93, $94, $91, $94, $93, $94, $95 ; PBRBPBY
+|85864F| db $03 ; 3 rows
+|858650| db $91, $94, $91, $91, $93, $95, $95 ; RBRRPYY
+|858657| db $95, $93, $95, $94, $91, $93, $91 ; YPYBRPR
+|85865E| db $93, $94, $91, $94, $93, $94, $95 ; PBRBPBY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8665:
-#_858665: db $03 ; 3 rows
-#_858666: db $95, $91, $94, $91, $92, $92, $94 ; YRBRWWB
-#_85866D: db $95, $92, $91, $92, $95, $91, $92 ; YWRWYRW
-#_858674: db $92, $94, $94, $91, $94, $95, $95 ; WBBRBYY
+|858665| db $03 ; 3 rows
+|858666| db $95, $91, $94, $91, $92, $92, $94 ; YRBRWWB
+|85866D| db $95, $92, $91, $92, $95, $91, $92 ; YWRWYRW
+|858674| db $92, $94, $94, $91, $94, $95, $95 ; WBBRBYY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData867B:
-#_85867B: db $07 ; 7 rows
-#_85867C: db $93, $00, $00, $00, $00, $00, $95 ; P.....Y
-#_858683: db $95, $00, $00, $00, $00, $00, $97 ; Y.....T
-#_85868A: db $90, $00, $00, $00, $00, $00, $90 ; G.....G
-#_858691: db $93, $00, $00, $00, $00, $00, $97 ; P.....T
-#_858698: db $90, $93, $90, $97, $90, $95, $90 ; GPGTGYG
-#_85869F: db $90, $97, $97, $95, $93, $93, $95 ; GTTYPPY
-#_8586A6: db $93, $95, $90, $95, $97, $97, $93 ; PYGYTTP
+|85867B| db $07 ; 7 rows
+|85867C| db $93, $00, $00, $00, $00, $00, $95 ; P.....Y
+|858683| db $95, $00, $00, $00, $00, $00, $97 ; Y.....T
+|85868A| db $90, $00, $00, $00, $00, $00, $90 ; G.....G
+|858691| db $93, $00, $00, $00, $00, $00, $97 ; P.....T
+|858698| db $90, $93, $90, $97, $90, $95, $90 ; GPGTGYG
+|85869F| db $90, $97, $97, $95, $93, $93, $95 ; GTTYPPY
+|8586A6| db $93, $95, $90, $95, $97, $97, $93 ; PYGYTTP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData86AD:
-#_8586AD: db $07 ; 7 rows
-#_8586AE: db $00, $00, $94, $00, $94, $00, $00 ; ..B.B..
-#_8586B5: db $00, $00, $92, $00, $93, $00, $00 ; ..W.P..
-#_8586BC: db $00, $00, $93, $00, $94, $00, $00 ; ..P.B..
-#_8586C3: db $00, $00, $95, $00, $95, $00, $00 ; ..Y.Y..
-#_8586CA: db $95, $93, $94, $92, $93, $95, $93 ; YPBWPYP
-#_8586D1: db $94, $92, $95, $93, $94, $92, $93 ; BWYPBWP
-#_8586D8: db $92, $93, $94, $95, $92, $94, $92 ; WPBYWBW
+|8586AD| db $07 ; 7 rows
+|8586AE| db $00, $00, $94, $00, $94, $00, $00 ; ..B.B..
+|8586B5| db $00, $00, $92, $00, $93, $00, $00 ; ..W.P..
+|8586BC| db $00, $00, $93, $00, $94, $00, $00 ; ..P.B..
+|8586C3| db $00, $00, $95, $00, $95, $00, $00 ; ..Y.Y..
+|8586CA| db $95, $93, $94, $92, $93, $95, $93 ; YPBWPYP
+|8586D1| db $94, $92, $95, $93, $94, $92, $93 ; BWYPBWP
+|8586D8| db $92, $93, $94, $95, $92, $94, $92 ; WPBYWBW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData86DF:
-#_8586DF: db $04 ; 4 rows
-#_8586E0: db $92, $94, $95, $92, $95, $95, $92 ; WBYWYYW
-#_8586E7: db $95, $94, $92, $95, $94, $92, $95 ; YBWYBWY
-#_8586EE: db $95, $92, $94, $95, $92, $94, $92 ; YWBYWBW
-#_8586F5: db $94, $95, $92, $94, $95, $92, $94 ; BYWBYWB
+|8586DF| db $04 ; 4 rows
+|8586E0| db $92, $94, $95, $92, $95, $95, $92 ; WBYWYYW
+|8586E7| db $95, $94, $92, $95, $94, $92, $95 ; YBWYBWY
+|8586EE| db $95, $92, $94, $95, $92, $94, $92 ; YWBYWBW
+|8586F5| db $94, $95, $92, $94, $95, $92, $94 ; BYWBYWB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData86FC:
-#_8586FC: db $04 ; 4 rows
-#_8586FD: db $97, $95, $97, $95, $93, $97, $97 ; TYTYPTT
-#_858704: db $93, $93, $97, $97, $97, $95, $93 ; PPTTTYP
-#_85870B: db $95, $95, $93, $97, $93, $95, $93 ; YYPTPYP
-#_858712: db $93, $97, $95, $93, $95, $97, $93 ; PTYPYTP
+|8586FC| db $04 ; 4 rows
+|8586FD| db $97, $95, $97, $95, $93, $97, $97 ; TYTYPTT
+|858704| db $93, $93, $97, $97, $97, $95, $93 ; PPTTTYP
+|85870B| db $95, $95, $93, $97, $93, $95, $93 ; YYPTPYP
+|858712| db $93, $97, $95, $93, $95, $97, $93 ; PTYPYTP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8719:
-#_858719: db $04 ; 4 rows
-#_85871A: db $90, $91, $93, $90, $94, $93, $90 ; GRPGBPG
-#_858721: db $91, $90, $94, $93, $91, $94, $93 ; RGBPRBP
-#_858728: db $93, $94, $93, $90, $94, $91, $94 ; PBPGBRB
-#_85872F: db $91, $93, $90, $91, $94, $90, $91 ; RPGRBGR
+|858719| db $04 ; 4 rows
+|85871A| db $90, $91, $93, $90, $94, $93, $90 ; GRPGBPG
+|858721| db $91, $90, $94, $93, $91, $94, $93 ; RGBPRBP
+|858728| db $93, $94, $93, $90, $94, $91, $94 ; PBPGBRB
+|85872F| db $91, $93, $90, $91, $94, $90, $91 ; RPGRBGR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8736:
-#_858736: db $04 ; 4 rows
-#_858737: db $92, $90, $91, $92, $95, $91, $90 ; WGRWYRG
-#_85873E: db $90, $91, $95, $90, $95, $90, $95 ; GRYGYGY
-#_858745: db $92, $91, $95, $92, $92, $91, $95 ; WRYWWRY
-#_85874C: db $90, $92, $95, $91, $92, $90, $91 ; GWYRWGR
+|858736| db $04 ; 4 rows
+|858737| db $92, $90, $91, $92, $95, $91, $90 ; WGRWYRG
+|85873E| db $90, $91, $95, $90, $95, $90, $95 ; GRYGYGY
+|858745| db $92, $91, $95, $92, $92, $91, $95 ; WRYWWRY
+|85874C| db $90, $92, $95, $91, $92, $90, $91 ; GWYRWGR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8753:
-#_858753: db $06 ; 6 rows
-#_858754: db $95, $94, $93, $92, $00, $00, $00 ; YBPW...
-#_85875B: db $94, $92, $95, $94, $00, $93, $95 ; BWYB.PY
-#_858762: db $92, $93, $93, $95, $00, $92, $93 ; WPPY.WP
-#_858769: db $95, $94, $92, $94, $00, $95, $92 ; YBWB.YW
-#_858770: db $94, $95, $94, $92, $00, $92, $93 ; BYBW.WP
-#_858777: db $95, $94, $93, $95, $00, $92, $93 ; YBPY.WP
+|858753| db $06 ; 6 rows
+|858754| db $95, $94, $93, $92, $00, $00, $00 ; YBPW...
+|85875B| db $94, $92, $95, $94, $00, $93, $95 ; BWYB.PY
+|858762| db $92, $93, $93, $95, $00, $92, $93 ; WPPY.WP
+|858769| db $95, $94, $92, $94, $00, $95, $92 ; YBWB.YW
+|858770| db $94, $95, $94, $92, $00, $92, $93 ; BYBW.WP
+|858777| db $95, $94, $93, $95, $00, $92, $93 ; YBPY.WP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData877E:
-#_85877E: db $06 ; 6 rows
-#_85877F: db $00, $00, $00, $90, $93, $94, $97 ; ...GPBT
-#_858786: db $93, $93, $00, $97, $90, $97, $93 ; PP.TGTP
-#_85878D: db $90, $90, $00, $94, $94, $97, $90 ; GG.BBTG
-#_858794: db $94, $94, $00, $93, $97, $93, $94 ; BB.PTPB
-#_85879B: db $97, $97, $00, $90, $94, $94, $90 ; TT.GBBG
-#_8587A2: db $93, $90, $00, $93, $97, $90, $93 ; PG.PTGP
+|85877E| db $06 ; 6 rows
+|85877F| db $00, $00, $00, $90, $93, $94, $97 ; ...GPBT
+|858786| db $93, $93, $00, $97, $90, $97, $93 ; PP.TGTP
+|85878D| db $90, $90, $00, $94, $94, $97, $90 ; GG.BBTG
+|858794| db $94, $94, $00, $93, $97, $93, $94 ; BB.PTPB
+|85879B| db $97, $97, $00, $90, $94, $94, $90 ; TT.GBBG
+|8587A2| db $93, $90, $00, $93, $97, $90, $93 ; PG.PTGP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData87A9:
-#_8587A9: db $06 ; 6 rows
-#_8587AA: db $94, $91, $94, $91, $94, $91, $94 ; BRBRBRB
-#_8587B1: db $97, $90, $97, $90, $97, $90, $97 ; TGTGTGT
-#_8587B8: db $94, $91, $94, $91, $94, $91, $94 ; BRBRBRB
-#_8587BF: db $97, $90, $97, $90, $97, $90, $97 ; TGTGTGT
-#_8587C6: db $94, $91, $94, $91, $94, $91, $94 ; BRBRBRB
-#_8587CD: db $97, $90, $97, $90, $97, $90, $97 ; TGTGTGT
+|8587A9| db $06 ; 6 rows
+|8587AA| db $94, $91, $94, $91, $94, $91, $94 ; BRBRBRB
+|8587B1| db $97, $90, $97, $90, $97, $90, $97 ; TGTGTGT
+|8587B8| db $94, $91, $94, $91, $94, $91, $94 ; BRBRBRB
+|8587BF| db $97, $90, $97, $90, $97, $90, $97 ; TGTGTGT
+|8587C6| db $94, $91, $94, $91, $94, $91, $94 ; BRBRBRB
+|8587CD| db $97, $90, $97, $90, $97, $90, $97 ; TGTGTGT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData87D4:
-#_8587D4: db $06 ; 6 rows
-#_8587D5: db $92, $93, $95, $94, $95, $92, $92 ; WPYBYWW
-#_8587DC: db $94, $93, $94, $92, $94, $95, $93 ; BPBWBYP
-#_8587E3: db $93, $92, $94, $93, $94, $95, $93 ; PWBPBYP
-#_8587EA: db $95, $94, $93, $95, $94, $94, $92 ; YBPYBBW
-#_8587F1: db $92, $93, $92, $95, $93, $92, $94 ; WPWYPWB
-#_8587F8: db $95, $94, $93, $95, $92, $93, $95 ; YBPYWPY
+|8587D4| db $06 ; 6 rows
+|8587D5| db $92, $93, $95, $94, $95, $92, $92 ; WPYBYWW
+|8587DC| db $94, $93, $94, $92, $94, $95, $93 ; BPBWBYP
+|8587E3| db $93, $92, $94, $93, $94, $95, $93 ; PWBPBYP
+|8587EA| db $95, $94, $93, $95, $94, $94, $92 ; YBPYBBW
+|8587F1| db $92, $93, $92, $95, $93, $92, $94 ; WPWYPWB
+|8587F8| db $95, $94, $93, $95, $92, $93, $95 ; YBPYWPY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData87FF:
-#_8587FF: db $0A ; 10 rows
-#_858800: db $00, $93, $00, $00, $91, $00, $00 ; .P..R..
-#_858807: db $00, $94, $00, $00, $93, $00, $00 ; .B..P..
-#_85880E: db $00, $95, $00, $00, $95, $00, $00 ; .Y..Y..
-#_858815: db $00, $94, $00, $00, $93, $00, $00 ; .B..P..
-#_85881C: db $00, $91, $94, $93, $95, $93, $00 ; .RBPYP.
-#_858823: db $00, $93, $95, $91, $94, $91, $00 ; .PYRBR.
-#_85882A: db $91, $94, $91, $93, $95, $93, $94 ; RBRPYPB
-#_858831: db $91, $95, $94, $95, $94, $91, $94 ; RYBYBRB
-#_858838: db $93, $95, $93, $91, $93, $95, $91 ; PYPRPYR
-#_85883F: db $95, $91, $94, $93, $94, $95, $93 ; YRBPBYP
+|8587FF| db $0A ; 10 rows
+|858800| db $00, $93, $00, $00, $91, $00, $00 ; .P..R..
+|858807| db $00, $94, $00, $00, $93, $00, $00 ; .B..P..
+|85880E| db $00, $95, $00, $00, $95, $00, $00 ; .Y..Y..
+|858815| db $00, $94, $00, $00, $93, $00, $00 ; .B..P..
+|85881C| db $00, $91, $94, $93, $95, $93, $00 ; .RBPYP.
+|858823| db $00, $93, $95, $91, $94, $91, $00 ; .PYRBR.
+|85882A| db $91, $94, $91, $93, $95, $93, $94 ; RBRPYPB
+|858831| db $91, $95, $94, $95, $94, $91, $94 ; RYBYBRB
+|858838| db $93, $95, $93, $91, $93, $95, $91 ; PYPRPYR
+|85883F| db $95, $91, $94, $93, $94, $95, $93 ; YRBPBYP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8846:
-#_858846: db $08 ; 8 rows
-#_858847: db $95, $97, $00, $00, $00, $97, $95 ; YT...TY
-#_85884E: db $90, $95, $00, $00, $00, $95, $90 ; GY...YG
-#_858855: db $91, $90, $00, $97, $00, $90, $91 ; RG.T.GR
-#_85885C: db $95, $91, $91, $90, $91, $91, $95 ; YRRGRRY
-#_858863: db $91, $95, $97, $91, $97, $95, $91 ; RYTRTYR
-#_85886A: db $90, $91, $95, $97, $95, $91, $90 ; GRYTYRG
-#_858871: db $91, $90, $91, $95, $91, $90, $91 ; RGRYRGR
-#_858878: db $97, $91, $90, $91, $90, $91, $97 ; TRGRGRT
+|858846| db $08 ; 8 rows
+|858847| db $95, $97, $00, $00, $00, $97, $95 ; YT...TY
+|85884E| db $90, $95, $00, $00, $00, $95, $90 ; GY...YG
+|858855| db $91, $90, $00, $97, $00, $90, $91 ; RG.T.GR
+|85885C| db $95, $91, $91, $90, $91, $91, $95 ; YRRGRRY
+|858863| db $91, $95, $97, $91, $97, $95, $91 ; RYTRTYR
+|85886A| db $90, $91, $95, $97, $95, $91, $90 ; GRYTYRG
+|858871| db $91, $90, $91, $95, $91, $90, $91 ; RGRYRGR
+|858878| db $97, $91, $90, $91, $90, $91, $97 ; TRGRGRT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData887F:
-#_85887F: db $09 ; 9 rows
-#_858880: db $00, $92, $00, $90, $00, $92, $00 ; .W.G.W.
-#_858887: db $00, $94, $00, $95, $00, $94, $00 ; .B.Y.B.
-#_85888E: db $90, $95, $92, $94, $90, $95, $92 ; GYWBGYW
-#_858895: db $95, $95, $94, $94, $95, $92, $94 ; YYBBYWB
-#_85889C: db $92, $94, $90, $95, $92, $94, $90 ; WBGYWBG
-#_8588A3: db $90, $95, $92, $94, $90, $95, $92 ; GYWBGYW
-#_8588AA: db $95, $90, $94, $95, $95, $94, $94 ; YGBYYBB
-#_8588B1: db $92, $94, $90, $95, $92, $94, $90 ; WBGYWBG
-#_8588B8: db $90, $95, $92, $94, $90, $95, $92 ; GYWBGYW
+|85887F| db $09 ; 9 rows
+|858880| db $00, $92, $00, $90, $00, $92, $00 ; .W.G.W.
+|858887| db $00, $94, $00, $95, $00, $94, $00 ; .B.Y.B.
+|85888E| db $90, $95, $92, $94, $90, $95, $92 ; GYWBGYW
+|858895| db $95, $95, $94, $94, $95, $92, $94 ; YYBBYWB
+|85889C| db $92, $94, $90, $95, $92, $94, $90 ; WBGYWBG
+|8588A3| db $90, $95, $92, $94, $90, $95, $92 ; GYWBGYW
+|8588AA| db $95, $90, $94, $95, $95, $94, $94 ; YGBYYBB
+|8588B1| db $92, $94, $90, $95, $92, $94, $90 ; WBGYWBG
+|8588B8| db $90, $95, $92, $94, $90, $95, $92 ; GYWBGYW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData88BF:
-#_8588BF: db $0A ; 10 rows
-#_8588C0: db $91, $00, $97, $00, $93, $00, $94 ; R.T.P.B
-#_8588C7: db $97, $00, $91, $00, $97, $00, $97 ; T.R.T.T
-#_8588CE: db $93, $00, $94, $00, $93, $00, $91 ; P.B.P.R
-#_8588D5: db $91, $00, $97, $00, $94, $00, $97 ; R.T.B.T
-#_8588DC: db $93, $00, $94, $00, $93, $00, $91 ; P.B.P.R
-#_8588E3: db $91, $00, $97, $00, $94, $00, $97 ; R.T.B.T
-#_8588EA: db $93, $00, $94, $97, $93, $00, $91 ; P.BTP.R
-#_8588F1: db $91, $97, $93, $91, $94, $97, $97 ; RTPRBTT
-#_8588F8: db $93, $94, $94, $97, $93, $94, $91 ; PBBTPBR
-#_8588FF: db $91, $93, $97, $91, $94, $91, $97 ; RPTRBRT
+|8588BF| db $0A ; 10 rows
+|8588C0| db $91, $00, $97, $00, $93, $00, $94 ; R.T.P.B
+|8588C7| db $97, $00, $91, $00, $97, $00, $97 ; T.R.T.T
+|8588CE| db $93, $00, $94, $00, $93, $00, $91 ; P.B.P.R
+|8588D5| db $91, $00, $97, $00, $94, $00, $97 ; R.T.B.T
+|8588DC| db $93, $00, $94, $00, $93, $00, $91 ; P.B.P.R
+|8588E3| db $91, $00, $97, $00, $94, $00, $97 ; R.T.B.T
+|8588EA| db $93, $00, $94, $97, $93, $00, $91 ; P.BTP.R
+|8588F1| db $91, $97, $93, $91, $94, $97, $97 ; RTPRBTT
+|8588F8| db $93, $94, $94, $97, $93, $94, $91 ; PBBTPBR
+|8588FF| db $91, $93, $97, $91, $94, $91, $97 ; RPTRBRT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8906:
-#_858906: db $09 ; 9 rows
-#_858907: db $95, $90, $00, $00, $00, $93, $95 ; YG...PY
-#_85890E: db $90, $97, $93, $95, $90, $90, $90 ; GTPYGGG
-#_858915: db $93, $97, $95, $90, $95, $93, $90 ; PTYGYPG
-#_85891C: db $97, $90, $93, $95, $90, $97, $93 ; TGPYGTP
-#_858923: db $90, $95, $93, $95, $97, $90, $97 ; GYPYTGT
-#_85892A: db $95, $93, $97, $90, $97, $95, $93 ; YPTGTYP
-#_858931: db $95, $97, $93, $97, $90, $93, $97 ; YTPTGPT
-#_858938: db $93, $90, $95, $97, $95, $97, $90 ; PGYTYTG
-#_85893F: db $90, $97, $93, $93, $93, $97, $97 ; GTPPPTT
+|858906| db $09 ; 9 rows
+|858907| db $95, $90, $00, $00, $00, $93, $95 ; YG...PY
+|85890E| db $90, $97, $93, $95, $90, $90, $90 ; GTPYGGG
+|858915| db $93, $97, $95, $90, $95, $93, $90 ; PTYGYPG
+|85891C| db $97, $90, $93, $95, $90, $97, $93 ; TGPYGTP
+|858923| db $90, $95, $93, $95, $97, $90, $97 ; GYPYTGT
+|85892A| db $95, $93, $97, $90, $97, $95, $93 ; YPTGTYP
+|858931| db $95, $97, $93, $97, $90, $93, $97 ; YTPTGPT
+|858938| db $93, $90, $95, $97, $95, $97, $90 ; PGYTYTG
+|85893F| db $90, $97, $93, $93, $93, $97, $97 ; GTPPPTT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8946:
-#_858946: db $0A ; 10 rows
-#_858947: db $91, $94, $00, $00, $00, $00, $91 ; RB....R
-#_85894E: db $95, $92, $00, $92, $95, $00, $95 ; YW.WY.Y
-#_858955: db $91, $95, $00, $91, $94, $00, $94 ; RY.RB.B
-#_85895C: db $92, $94, $00, $92, $91, $00, $91 ; WB.WR.R
-#_858963: db $95, $91, $00, $95, $92, $94, $92 ; YR.YWBW
-#_85896A: db $94, $92, $00, $94, $95, $91, $95 ; BW.BYRY
-#_858971: db $91, $95, $00, $91, $94, $92, $94 ; RY.RBWB
-#_858978: db $92, $94, $00, $92, $91, $95, $91 ; WB.WRYR
-#_85897F: db $95, $91, $00, $95, $92, $94, $92 ; YR.YWBW
-#_858986: db $94, $92, $00, $94, $95, $91, $95 ; BW.BYRY
+|858946| db $0A ; 10 rows
+|858947| db $91, $94, $00, $00, $00, $00, $91 ; RB....R
+|85894E| db $95, $92, $00, $92, $95, $00, $95 ; YW.WY.Y
+|858955| db $91, $95, $00, $91, $94, $00, $94 ; RY.RB.B
+|85895C| db $92, $94, $00, $92, $91, $00, $91 ; WB.WR.R
+|858963| db $95, $91, $00, $95, $92, $94, $92 ; YR.YWBW
+|85896A| db $94, $92, $00, $94, $95, $91, $95 ; BW.BYRY
+|858971| db $91, $95, $00, $91, $94, $92, $94 ; RY.RBWB
+|858978| db $92, $94, $00, $92, $91, $95, $91 ; WB.WRYR
+|85897F| db $95, $91, $00, $95, $92, $94, $92 ; YR.YWBW
+|858986| db $94, $92, $00, $94, $95, $91, $95 ; BW.BYRY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData898D:
-#_85898D: db $03 ; 3 rows
-#_85898E: db $93, $95, $91, $97, $90, $95, $93 ; PYRTGYP
-#_858995: db $93, $95, $91, $97, $90, $95, $93 ; PYRTGYP
-#_85899C: db $93, $95, $91, $97, $90, $95, $93 ; PYRTGYP
+|85898D| db $03 ; 3 rows
+|85898E| db $93, $95, $91, $97, $90, $95, $93 ; PYRTGYP
+|858995| db $93, $95, $91, $97, $90, $95, $93 ; PYRTGYP
+|85899C| db $93, $95, $91, $97, $90, $95, $93 ; PYRTGYP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData89A3:
-#_8589A3: db $03 ; 3 rows
-#_8589A4: db $97, $92, $93, $94, $95, $97, $92 ; TWPBYTW
-#_8589AB: db $92, $93, $94, $95, $97, $92, $93 ; WPBYTWP
-#_8589B2: db $93, $94, $95, $97, $92, $93, $94 ; PBYTWPB
+|8589A3| db $03 ; 3 rows
+|8589A4| db $97, $92, $93, $94, $95, $97, $92 ; TWPBYTW
+|8589AB| db $92, $93, $94, $95, $97, $92, $93 ; WPBYTWP
+|8589B2| db $93, $94, $95, $97, $92, $93, $94 ; PBYTWPB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData89B9:
-#_8589B9: db $03 ; 3 rows
-#_8589BA: db $90, $94, $91, $92, $91, $95, $92 ; GBRWRYW
-#_8589C1: db $94, $90, $94, $91, $95, $92, $95 ; BGBRYWY
-#_8589C8: db $90, $94, $91, $90, $91, $95, $92 ; GBRGRYW
+|8589B9| db $03 ; 3 rows
+|8589BA| db $90, $94, $91, $92, $91, $95, $92 ; GBRWRYW
+|8589C1| db $94, $90, $94, $91, $95, $92, $95 ; BGBRYWY
+|8589C8| db $90, $94, $91, $90, $91, $95, $92 ; GBRGRYW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData89CF:
-#_8589CF: db $03 ; 3 rows
-#_8589D0: db $90, $91, $97, $95, $95, $91, $95 ; GRTYYRY
-#_8589D7: db $94, $94, $95, $90, $94, $91, $95 ; BBYGBRY
-#_8589DE: db $97, $90, $97, $91, $90, $97, $94 ; TGTRGTB
+|8589CF| db $03 ; 3 rows
+|8589D0| db $90, $91, $97, $95, $95, $91, $95 ; GRTYYRY
+|8589D7| db $94, $94, $95, $90, $94, $91, $95 ; BBYGBRY
+|8589DE| db $97, $90, $97, $91, $90, $97, $94 ; TGTRGTB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData89E5:
-#_8589E5: db $04 ; 4 rows
-#_8589E6: db $91, $93, $94, $91, $92, $92, $94 ; RPBRWWB
-#_8589ED: db $91, $94, $92, $94, $93, $94, $91 ; RBWBPBR
-#_8589F4: db $94, $94, $92, $93, $94, $92, $94 ; BBWPBWB
-#_8589FB: db $94, $91, $93, $92, $93, $94, $91 ; BRPWPBR
+|8589E5| db $04 ; 4 rows
+|8589E6| db $91, $93, $94, $91, $92, $92, $94 ; RPBRWWB
+|8589ED| db $91, $94, $92, $94, $93, $94, $91 ; RBWBPBR
+|8589F4| db $94, $94, $92, $93, $94, $92, $94 ; BBWPBWB
+|8589FB| db $94, $91, $93, $92, $93, $94, $91 ; BRPWPBR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8A02:
-#_858A02: db $05 ; 5 rows
-#_858A03: db $00, $00, $00, $91, $95, $95, $93 ; ...RYYP
-#_858A0A: db $95, $95, $00, $95, $93, $92, $92 ; YY.YPWW
-#_858A11: db $92, $91, $00, $93, $93, $95, $95 ; WR.PPYY
-#_858A18: db $91, $93, $00, $91, $92, $91, $95 ; RP.RWRY
-#_858A1F: db $92, $95, $00, $95, $93, $91, $95 ; WY.YPRY
+|858A02| db $05 ; 5 rows
+|858A03| db $00, $00, $00, $91, $95, $95, $93 ; ...RYYP
+|858A0A| db $95, $95, $00, $95, $93, $92, $92 ; YY.YPWW
+|858A11| db $92, $91, $00, $93, $93, $95, $95 ; WR.PPYY
+|858A18| db $91, $93, $00, $91, $92, $91, $95 ; RP.RWRY
+|858A1F| db $92, $95, $00, $95, $93, $91, $95 ; WY.YPRY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8A26:
-#_858A26: db $04 ; 4 rows
-#_858A27: db $97, $90, $93, $90, $91, $97, $93 ; TGPGRTP
-#_858A2E: db $97, $90, $97, $93, $90, $97, $91 ; TGTPGTR
-#_858A35: db $91, $93, $97, $91, $91, $97, $93 ; RPTRRTP
-#_858A3C: db $97, $91, $90, $97, $90, $91, $90 ; TRGTGRG
+|858A26| db $04 ; 4 rows
+|858A27| db $97, $90, $93, $90, $91, $97, $93 ; TGPGRTP
+|858A2E| db $97, $90, $97, $93, $90, $97, $91 ; TGTPGTR
+|858A35| db $91, $93, $97, $91, $91, $97, $93 ; RPTRRTP
+|858A3C| db $97, $91, $90, $97, $90, $91, $90 ; TRGTGRG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8A43:
-#_858A43: db $05 ; 5 rows
-#_858A44: db $90, $91, $93, $00, $97, $97, $97 ; GRP.TTT
-#_858A4B: db $93, $90, $91, $00, $93, $90, $93 ; PGR.PGP
-#_858A52: db $97, $97, $97, $00, $93, $91, $90 ; TTT.PRG
-#_858A59: db $91, $93, $91, $00, $90, $91, $93 ; RPR.GRP
-#_858A60: db $90, $91, $90, $00, $97, $97, $97 ; GRG.TTT
+|858A43| db $05 ; 5 rows
+|858A44| db $90, $91, $93, $00, $97, $97, $97 ; GRP.TTT
+|858A4B| db $93, $90, $91, $00, $93, $90, $93 ; PGR.PGP
+|858A52| db $97, $97, $97, $00, $93, $91, $90 ; TTT.PRG
+|858A59| db $91, $93, $91, $00, $90, $91, $93 ; RPR.GRP
+|858A60| db $90, $91, $90, $00, $97, $97, $97 ; GRG.TTT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8A67:
-#_858A67: db $04 ; 4 rows
-#_858A68: db $90, $90, $93, $95, $92, $91, $90 ; GGPYWRG
-#_858A6F: db $92, $95, $93, $92, $95, $93, $91 ; WYPWYPR
-#_858A76: db $95, $92, $90, $91, $90, $92, $93 ; YWGRGWP
-#_858A7D: db $91, $90, $95, $93, $92, $91, $95 ; RGYPWRY
+|858A67| db $04 ; 4 rows
+|858A68| db $90, $90, $93, $95, $92, $91, $90 ; GGPYWRG
+|858A6F| db $92, $95, $93, $92, $95, $93, $91 ; WYPWYPR
+|858A76| db $95, $92, $90, $91, $90, $92, $93 ; YWGRGWP
+|858A7D| db $91, $90, $95, $93, $92, $91, $95 ; RGYPWRY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8A84:
-#_858A84: db $04 ; 4 rows
-#_858A85: db $92, $92, $92, $94, $90, $91, $93 ; WWWBGRP
-#_858A8C: db $92, $94, $94, $93, $93, $91, $90 ; WBBPPRG
-#_858A93: db $93, $90, $94, $92, $93, $94, $90 ; PGBWPBG
-#_858A9A: db $91, $90, $93, $94, $91, $91, $94 ; RGPBRRB
+|858A84| db $04 ; 4 rows
+|858A85| db $92, $92, $92, $94, $90, $91, $93 ; WWWBGRP
+|858A8C| db $92, $94, $94, $93, $93, $91, $90 ; WBBPPRG
+|858A93| db $93, $90, $94, $92, $93, $94, $90 ; PGBWPBG
+|858A9A| db $91, $90, $93, $94, $91, $91, $94 ; RGPBRRB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8AA1:
-#_858AA1: db $09 ; 9 rows
-#_858AA2: db $95, $00, $00, $00, $00, $00, $00 ; Y......
-#_858AA9: db $90, $90, $00, $00, $00, $00, $00 ; GG.....
-#_858AB0: db $93, $92, $00, $00, $00, $00, $00 ; PW.....
-#_858AB7: db $92, $95, $00, $00, $00, $00, $00 ; WY.....
-#_858ABE: db $94, $93, $00, $92, $00, $00, $00 ; BP.W...
-#_858AC5: db $92, $95, $00, $93, $95, $00, $00 ; WY.PY..
-#_858ACC: db $94, $93, $00, $95, $93, $90, $00 ; BP.YPG.
-#_858AD3: db $92, $90, $00, $94, $92, $95, $92 ; WG.BWYW
-#_858ADA: db $93, $90, $94, $95, $94, $90, $90 ; PGBYBGG
+|858AA1| db $09 ; 9 rows
+|858AA2| db $95, $00, $00, $00, $00, $00, $00 ; Y......
+|858AA9| db $90, $90, $00, $00, $00, $00, $00 ; GG.....
+|858AB0| db $93, $92, $00, $00, $00, $00, $00 ; PW.....
+|858AB7| db $92, $95, $00, $00, $00, $00, $00 ; WY.....
+|858ABE| db $94, $93, $00, $92, $00, $00, $00 ; BP.W...
+|858AC5| db $92, $95, $00, $93, $95, $00, $00 ; WY.PY..
+|858ACC| db $94, $93, $00, $95, $93, $90, $00 ; BP.YPG.
+|858AD3| db $92, $90, $00, $94, $92, $95, $92 ; WG.BWYW
+|858ADA| db $93, $90, $94, $95, $94, $90, $90 ; PGBYBGG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8AE1:
-#_858AE1: db $09 ; 9 rows
-#_858AE2: db $00, $93, $00, $00, $00, $94, $00 ; .P...B.
-#_858AE9: db $00, $97, $00, $00, $00, $94, $00 ; .T...B.
-#_858AF0: db $00, $97, $00, $00, $00, $95, $00 ; .T...Y.
-#_858AF7: db $00, $95, $00, $00, $00, $93, $00 ; .Y...P.
-#_858AFE: db $95, $90, $00, $00, $00, $95, $94 ; YG...YB
-#_858B05: db $94, $93, $00, $00, $00, $97, $95 ; BP...TY
-#_858B0C: db $94, $90, $00, $00, $00, $93, $94 ; BG...PB
-#_858B13: db $90, $95, $00, $97, $00, $90, $97 ; GY.T.GT
-#_858B1A: db $93, $93, $90, $95, $97, $93, $90 ; PPGYTPG
+|858AE1| db $09 ; 9 rows
+|858AE2| db $00, $93, $00, $00, $00, $94, $00 ; .P...B.
+|858AE9| db $00, $97, $00, $00, $00, $94, $00 ; .T...B.
+|858AF0| db $00, $97, $00, $00, $00, $95, $00 ; .T...Y.
+|858AF7| db $00, $95, $00, $00, $00, $93, $00 ; .Y...P.
+|858AFE| db $95, $90, $00, $00, $00, $95, $94 ; YG...YB
+|858B05| db $94, $93, $00, $00, $00, $97, $95 ; BP...TY
+|858B0C| db $94, $90, $00, $00, $00, $93, $94 ; BG...PB
+|858B13| db $90, $95, $00, $97, $00, $90, $97 ; GY.T.GT
+|858B1A| db $93, $93, $90, $95, $97, $93, $90 ; PPGYTPG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8B21:
-#_858B21: db $06 ; 6 rows
-#_858B22: db $94, $93, $91, $97, $94, $97, $90 ; BPRTBTG
-#_858B29: db $94, $97, $93, $91, $90, $94, $93 ; BTPRGBP
-#_858B30: db $90, $93, $97, $93, $90, $97, $91 ; GPTPGTR
-#_858B37: db $90, $91, $90, $94, $90, $94, $91 ; GRGBGBR
-#_858B3E: db $91, $97, $94, $93, $97, $93, $90 ; RTBPTPG
-#_858B45: db $90, $94, $97, $90, $91, $91, $93 ; GBTGRRP
+|858B21| db $06 ; 6 rows
+|858B22| db $94, $93, $91, $97, $94, $97, $90 ; BPRTBTG
+|858B29| db $94, $97, $93, $91, $90, $94, $93 ; BTPRGBP
+|858B30| db $90, $93, $97, $93, $90, $97, $91 ; GPTPGTR
+|858B37| db $90, $91, $90, $94, $90, $94, $91 ; GRGBGBR
+|858B3E| db $91, $97, $94, $93, $97, $93, $90 ; RTBPTPG
+|858B45| db $90, $94, $97, $90, $91, $91, $93 ; GBTGRRP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8B4C:
-#_858B4C: db $06 ; 6 rows
-#_858B4D: db $91, $93, $94, $95, $93, $97, $95 ; RPBYPTY
-#_858B54: db $93, $95, $91, $94, $94, $91, $93 ; PYRBBRP
-#_858B5B: db $97, $94, $93, $94, $93, $95, $91 ; TBPBPYR
-#_858B62: db $97, $93, $95, $91, $97, $91, $95 ; TPYRTRY
-#_858B69: db $94, $97, $95, $93, $91, $97, $97 ; BTYPRTT
-#_858B70: db $91, $94, $91, $97, $95, $94, $93 ; RBRTYBP
+|858B4C| db $06 ; 6 rows
+|858B4D| db $91, $93, $94, $95, $93, $97, $95 ; RPBYPTY
+|858B54| db $93, $95, $91, $94, $94, $91, $93 ; PYRBBRP
+|858B5B| db $97, $94, $93, $94, $93, $95, $91 ; TBPBPYR
+|858B62| db $97, $93, $95, $91, $97, $91, $95 ; TPYRTRY
+|858B69| db $94, $97, $95, $93, $91, $97, $97 ; BTYPRTT
+|858B70| db $91, $94, $91, $97, $95, $94, $93 ; RBRTYBP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8B77:
-#_858B77: db $08 ; 8 rows
-#_858B78: db $00, $00, $00, $00, $92, $00, $92 ; ....W.W
-#_858B7F: db $95, $00, $95, $00, $93, $92, $93 ; Y.Y.PWP
-#_858B86: db $94, $95, $94, $00, $91, $93, $91 ; BYB.RPR
-#_858B8D: db $92, $94, $92, $00, $94, $91, $94 ; WBW.BRB
-#_858B94: db $91, $92, $91, $00, $95, $94, $95 ; RWR.YBY
-#_858B9B: db $93, $91, $93, $00, $91, $95, $91 ; PRP.RYR
-#_858BA2: db $95, $93, $95, $00, $92, $91, $92 ; YPY.WRW
-#_858BA9: db $94, $95, $94, $00, $93, $92, $93 ; BYB.PWP
+|858B77| db $08 ; 8 rows
+|858B78| db $00, $00, $00, $00, $92, $00, $92 ; ....W.W
+|858B7F| db $95, $00, $95, $00, $93, $92, $93 ; Y.Y.PWP
+|858B86| db $94, $95, $94, $00, $91, $93, $91 ; BYB.RPR
+|858B8D| db $92, $94, $92, $00, $94, $91, $94 ; WBW.BRB
+|858B94| db $91, $92, $91, $00, $95, $94, $95 ; RWR.YBY
+|858B9B| db $93, $91, $93, $00, $91, $95, $91 ; PRP.RYR
+|858BA2| db $95, $93, $95, $00, $92, $91, $92 ; YPY.WRW
+|858BA9| db $94, $95, $94, $00, $93, $92, $93 ; BYB.PWP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8BB0:
-#_858BB0: db $08 ; 8 rows
-#_858BB1: db $00, $00, $00, $92, $00, $00, $00 ; ...W...
-#_858BB8: db $00, $00, $91, $97, $91, $00, $00 ; ..RTR..
-#_858BBF: db $00, $91, $97, $92, $97, $91, $00 ; .RTWTR.
-#_858BC6: db $95, $94, $92, $91, $92, $94, $95 ; YBWRWBY
-#_858BCD: db $94, $95, $91, $97, $91, $95, $94 ; BYRTRYB
-#_858BD4: db $95, $94, $97, $94, $97, $94, $95 ; YBTBTBY
-#_858BDB: db $94, $92, $94, $95, $94, $92, $94 ; BWBYBWB
-#_858BE2: db $92, $91, $95, $91, $95, $91, $92 ; WRYRYRW
+|858BB0| db $08 ; 8 rows
+|858BB1| db $00, $00, $00, $92, $00, $00, $00 ; ...W...
+|858BB8| db $00, $00, $91, $97, $91, $00, $00 ; ..RTR..
+|858BBF| db $00, $91, $97, $92, $97, $91, $00 ; .RTWTR.
+|858BC6| db $95, $94, $92, $91, $92, $94, $95 ; YBWRWBY
+|858BCD| db $94, $95, $91, $97, $91, $95, $94 ; BYRTRYB
+|858BD4| db $95, $94, $97, $94, $97, $94, $95 ; YBTBTBY
+|858BDB| db $94, $92, $94, $95, $94, $92, $94 ; BWBYBWB
+|858BE2| db $92, $91, $95, $91, $95, $91, $92 ; WRYRYRW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8BE9:
-#_858BE9: db $0A ; 10 rows
-#_858BEA: db $93, $00, $00, $00, $00, $00, $93 ; P.....P
-#_858BF1: db $90, $00, $00, $00, $00, $00, $90 ; G.....G
-#_858BF8: db $93, $00, $00, $00, $00, $00, $93 ; P.....P
-#_858BFF: db $91, $91, $00, $00, $00, $91, $91 ; RR...RR
-#_858C06: db $94, $90, $00, $94, $00, $90, $94 ; BG.B.GB
-#_858C0D: db $91, $94, $00, $91, $00, $94, $91 ; RB.R.BR
-#_858C14: db $91, $97, $91, $97, $94, $97, $91 ; RTRTBTR
-#_858C1B: db $97, $93, $97, $90, $97, $93, $97 ; TPTGTPT
-#_858C22: db $93, $97, $90, $97, $90, $97, $93 ; PTGTGTP
-#_858C29: db $94, $90, $94, $94, $94, $90, $94 ; BGBBBGB
+|858BE9| db $0A ; 10 rows
+|858BEA| db $93, $00, $00, $00, $00, $00, $93 ; P.....P
+|858BF1| db $90, $00, $00, $00, $00, $00, $90 ; G.....G
+|858BF8| db $93, $00, $00, $00, $00, $00, $93 ; P.....P
+|858BFF| db $91, $91, $00, $00, $00, $91, $91 ; RR...RR
+|858C06| db $94, $90, $00, $94, $00, $90, $94 ; BG.B.GB
+|858C0D| db $91, $94, $00, $91, $00, $94, $91 ; RB.R.BR
+|858C14| db $91, $97, $91, $97, $94, $97, $91 ; RTRTBTR
+|858C1B| db $97, $93, $97, $90, $97, $93, $97 ; TPTGTPT
+|858C22| db $93, $97, $90, $97, $90, $97, $93 ; PTGTGTP
+|858C29| db $94, $90, $94, $94, $94, $90, $94 ; BGBBBGB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8C30:
-#_858C30: db $0A ; 10 rows
-#_858C31: db $00, $00, $00, $93, $00, $00, $00 ; ...P...
-#_858C38: db $00, $00, $00, $93, $00, $00, $00 ; ...P...
-#_858C3F: db $00, $00, $94, $94, $94, $00, $00 ; ..BBB..
-#_858C46: db $00, $00, $97, $97, $97, $00, $00 ; ..TTT..
-#_858C4D: db $00, $91, $95, $91, $95, $91, $00 ; .RYRYR.
-#_858C54: db $00, $91, $95, $91, $95, $91, $00 ; .RYRYR.
-#_858C5B: db $95, $93, $91, $91, $91, $93, $95 ; YPRRRPY
-#_858C62: db $93, $97, $97, $95, $97, $97, $93 ; PTTYTTP
-#_858C69: db $97, $93, $94, $91, $94, $93, $97 ; TPBRBPT
-#_858C70: db $93, $94, $91, $95, $91, $94, $93 ; PBRYRBP
+|858C30| db $0A ; 10 rows
+|858C31| db $00, $00, $00, $93, $00, $00, $00 ; ...P...
+|858C38| db $00, $00, $00, $93, $00, $00, $00 ; ...P...
+|858C3F| db $00, $00, $94, $94, $94, $00, $00 ; ..BBB..
+|858C46| db $00, $00, $97, $97, $97, $00, $00 ; ..TTT..
+|858C4D| db $00, $91, $95, $91, $95, $91, $00 ; .RYRYR.
+|858C54| db $00, $91, $95, $91, $95, $91, $00 ; .RYRYR.
+|858C5B| db $95, $93, $91, $91, $91, $93, $95 ; YPRRRPY
+|858C62| db $93, $97, $97, $95, $97, $97, $93 ; PTTYTTP
+|858C69| db $97, $93, $94, $91, $94, $93, $97 ; TPBRBPT
+|858C70| db $93, $94, $91, $95, $91, $94, $93 ; PBRYRBP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8C77:
-#_858C77: db $08 ; 8 rows
-#_858C78: db $90, $92, $94, $95, $95, $90, $93 ; GWBYYGP
-#_858C7F: db $92, $93, $93, $94, $90, $94, $93 ; WPPBGBP
-#_858C86: db $90, $92, $92, $92, $93, $90, $94 ; GWWWPGB
-#_858C8D: db $93, $93, $95, $92, $93, $92, $94 ; PPYWPWB
-#_858C94: db $94, $94, $95, $95, $94, $95, $92 ; BBYYBYW
-#_858C9B: db $95, $90, $92, $93, $90, $94, $90 ; YGWPGBG
-#_858CA2: db $95, $92, $93, $94, $90, $95, $95 ; YWPBGYY
-#_858CA9: db $90, $93, $92, $90, $94, $93, $90 ; GPWGBPG
+|858C77| db $08 ; 8 rows
+|858C78| db $90, $92, $94, $95, $95, $90, $93 ; GWBYYGP
+|858C7F| db $92, $93, $93, $94, $90, $94, $93 ; WPPBGBP
+|858C86| db $90, $92, $92, $92, $93, $90, $94 ; GWWWPGB
+|858C8D| db $93, $93, $95, $92, $93, $92, $94 ; PPYWPWB
+|858C94| db $94, $94, $95, $95, $94, $95, $92 ; BBYYBYW
+|858C9B| db $95, $90, $92, $93, $90, $94, $90 ; YGWPGBG
+|858CA2| db $95, $92, $93, $94, $90, $95, $95 ; YWPBGYY
+|858CA9| db $90, $93, $92, $90, $94, $93, $90 ; GPWGBPG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8CB0:
-#_858CB0: db $08 ; 8 rows
-#_858CB1: db $90, $90, $94, $95, $97, $97, $95 ; GGBYTTY
-#_858CB8: db $97, $94, $92, $95, $90, $92, $95 ; TBWYGWY
-#_858CBF: db $97, $95, $92, $90, $94, $94, $92 ; TYWGBBW
-#_858CC6: db $95, $92, $94, $90, $94, $90, $94 ; YWBGBGB
-#_858CCD: db $90, $90, $97, $95, $94, $97, $95 ; GGTYBTY
-#_858CD4: db $97, $95, $90, $92, $92, $94, $97 ; TYGWWBT
-#_858CDB: db $92, $94, $95, $97, $95, $95, $90 ; WBYTYYG
-#_858CE2: db $92, $97, $92, $90, $92, $97, $95 ; WTWGWTY
+|858CB0| db $08 ; 8 rows
+|858CB1| db $90, $90, $94, $95, $97, $97, $95 ; GGBYTTY
+|858CB8| db $97, $94, $92, $95, $90, $92, $95 ; TBWYGWY
+|858CBF| db $97, $95, $92, $90, $94, $94, $92 ; TYWGBBW
+|858CC6| db $95, $92, $94, $90, $94, $90, $94 ; YWBGBGB
+|858CCD| db $90, $90, $97, $95, $94, $97, $95 ; GGTYBTY
+|858CD4| db $97, $95, $90, $92, $92, $94, $97 ; TYGWWBT
+|858CDB| db $92, $94, $95, $97, $95, $95, $90 ; WBYTYYG
+|858CE2| db $92, $97, $92, $90, $92, $97, $95 ; WTWGWTY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8CE9:
-#_858CE9: db $03 ; 3 rows
-#_858CEA: db $92, $93, $95, $94, $92, $95, $91 ; WPYBWYR
-#_858CF1: db $91, $95, $92, $93, $91, $94, $93 ; RYWPRBP
-#_858CF8: db $93, $94, $91, $95, $92, $95, $94 ; PBRYWYB
+|858CE9| db $03 ; 3 rows
+|858CEA| db $92, $93, $95, $94, $92, $95, $91 ; WPYBWYR
+|858CF1| db $91, $95, $92, $93, $91, $94, $93 ; RYWPRBP
+|858CF8| db $93, $94, $91, $95, $92, $95, $94 ; PBRYWYB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8CFF:
-#_858CFF: db $03 ; 3 rows
-#_858D00: db $90, $97, $94, $95, $90, $93, $95 ; GTBYGPY
-#_858D07: db $93, $94, $90, $97, $94, $93, $94 ; PBGTBPB
-#_858D0E: db $97, $95, $93, $95, $93, $97, $90 ; TYPYPTG
+|858CFF| db $03 ; 3 rows
+|858D00| db $90, $97, $94, $95, $90, $93, $95 ; GTBYGPY
+|858D07| db $93, $94, $90, $97, $94, $93, $94 ; PBGTBPB
+|858D0E| db $97, $95, $93, $95, $93, $97, $90 ; TYPYPTG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8D15:
-#_858D15: db $08 ; 8 rows
-#_858D16: db $92, $94, $00, $00, $00, $00, $00 ; WB.....
-#_858D1D: db $92, $95, $00, $00, $00, $00, $00 ; WY.....
-#_858D24: db $90, $97, $00, $00, $95, $90, $00 ; GT..YG.
-#_858D2B: db $97, $94, $00, $00, $94, $92, $00 ; TB..BW.
-#_858D32: db $95, $90, $00, $00, $97, $90, $00 ; YG..TG.
-#_858D39: db $94, $97, $00, $00, $94, $94, $00 ; BT..BB.
-#_858D40: db $92, $95, $00, $00, $95, $97, $00 ; WY..YT.
-#_858D47: db $90, $97, $00, $00, $92, $95, $00 ; GT..WY.
+|858D15| db $08 ; 8 rows
+|858D16| db $92, $94, $00, $00, $00, $00, $00 ; WB.....
+|858D1D| db $92, $95, $00, $00, $00, $00, $00 ; WY.....
+|858D24| db $90, $97, $00, $00, $95, $90, $00 ; GT..YG.
+|858D2B| db $97, $94, $00, $00, $94, $92, $00 ; TB..BW.
+|858D32| db $95, $90, $00, $00, $97, $90, $00 ; YG..TG.
+|858D39| db $94, $97, $00, $00, $94, $94, $00 ; BT..BB.
+|858D40| db $92, $95, $00, $00, $95, $97, $00 ; WY..YT.
+|858D47| db $90, $97, $00, $00, $92, $95, $00 ; GT..WY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8D4E:
-#_858D4E: db $08 ; 8 rows
-#_858D4F: db $91, $00, $00, $00, $00, $97, $00 ; R....T.
-#_858D56: db $95, $00, $00, $00, $00, $94, $00 ; Y....B.
-#_858D5D: db $93, $00, $97, $97, $00, $93, $00 ; P.TT.P.
-#_858D64: db $97, $00, $94, $91, $00, $95, $00 ; T.BR.Y.
-#_858D6B: db $95, $00, $97, $93, $00, $91, $00 ; Y.TP.R.
-#_858D72: db $94, $00, $95, $91, $00, $93, $00 ; B.YR.P.
-#_858D79: db $91, $00, $94, $93, $00, $95, $00 ; R.BP.Y.
-#_858D80: db $93, $00, $97, $94, $00, $94, $00 ; P.TB.B.
+|858D4E| db $08 ; 8 rows
+|858D4F| db $91, $00, $00, $00, $00, $97, $00 ; R....T.
+|858D56| db $95, $00, $00, $00, $00, $94, $00 ; Y....B.
+|858D5D| db $93, $00, $97, $97, $00, $93, $00 ; P.TT.P.
+|858D64| db $97, $00, $94, $91, $00, $95, $00 ; T.BR.Y.
+|858D6B| db $95, $00, $97, $93, $00, $91, $00 ; Y.TP.R.
+|858D72| db $94, $00, $95, $91, $00, $93, $00 ; B.YR.P.
+|858D79| db $91, $00, $94, $93, $00, $95, $00 ; R.BP.Y.
+|858D80| db $93, $00, $97, $94, $00, $94, $00 ; P.TB.B.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8D87:
-#_858D87: db $05 ; 5 rows
-#_858D88: db $92, $94, $97, $97, $94, $92, $95 ; WBTTBWY
-#_858D8F: db $97, $95, $92, $94, $95, $97, $95 ; TYWBYTY
-#_858D96: db $97, $94, $97, $92, $97, $92, $94 ; TBTWTWB
-#_858D9D: db $92, $95, $94, $95, $94, $92, $94 ; WYBYBWB
-#_858DA4: db $95, $92, $92, $94, $95, $92, $97 ; YWWBYWT
+|858D87| db $05 ; 5 rows
+|858D88| db $92, $94, $97, $97, $94, $92, $95 ; WBTTBWY
+|858D8F| db $97, $95, $92, $94, $95, $97, $95 ; TYWBYTY
+|858D96| db $97, $94, $97, $92, $97, $92, $94 ; TBTWTWB
+|858D9D| db $92, $95, $94, $95, $94, $92, $94 ; WYBYBWB
+|858DA4| db $95, $92, $92, $94, $95, $92, $97 ; YWWBYWT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8DAB:
-#_858DAB: db $05 ; 5 rows
-#_858DAC: db $97, $93, $97, $94, $93, $95, $97 ; TPTBPYT
-#_858DB3: db $93, $94, $93, $94, $93, $93, $94 ; PBPBPPB
-#_858DBA: db $94, $95, $93, $93, $97, $95, $93 ; BYPPTYP
-#_858DC1: db $95, $93, $97, $95, $97, $94, $97 ; YPTYTBT
-#_858DC8: db $93, $94, $95, $97, $93, $95, $93 ; PBYTPYP
+|858DAB| db $05 ; 5 rows
+|858DAC| db $97, $93, $97, $94, $93, $95, $97 ; TPTBPYT
+|858DB3| db $93, $94, $93, $94, $93, $93, $94 ; PBPBPPB
+|858DBA| db $94, $95, $93, $93, $97, $95, $93 ; BYPPTYP
+|858DC1| db $95, $93, $97, $95, $97, $94, $97 ; YPTYTBT
+|858DC8| db $93, $94, $95, $97, $93, $95, $93 ; PBYTPYP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8DCF:
-#_858DCF: db $05 ; 5 rows
-#_858DD0: db $94, $90, $96, $96, $95, $97, $97 ; BGKKYTT
-#_858DD7: db $90, $95, $94, $96, $95, $90, $94 ; GYBKYGB
-#_858DDE: db $96, $94, $96, $90, $97, $97, $90 ; KBKGTTG
-#_858DE5: db $95, $90, $90, $94, $90, $95, $97 ; YGGBGYT
-#_858DEC: db $90, $94, $96, $95, $97, $94, $96 ; GBKYTBK
+|858DCF| db $05 ; 5 rows
+|858DD0| db $94, $90, $96, $96, $95, $97, $97 ; BGKKYTT
+|858DD7| db $90, $95, $94, $96, $95, $90, $94 ; GYBKYGB
+|858DDE| db $96, $94, $96, $90, $97, $97, $90 ; KBKGTTG
+|858DE5| db $95, $90, $90, $94, $90, $95, $97 ; YGGBGYT
+|858DEC| db $90, $94, $96, $95, $97, $94, $96 ; GBKYTBK
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8DF3:
-#_858DF3: db $05 ; 5 rows
-#_858DF4: db $96, $95, $91, $95, $91, $97, $94 ; KYRYRTB
-#_858DFB: db $97, $91, $94, $96, $94, $91, $97 ; TRBKBRT
-#_858E02: db $95, $94, $91, $97, $91, $94, $96 ; YBRTRBK
-#_858E09: db $91, $95, $96, $91, $97, $94, $91 ; RYKRTBR
-#_858E10: db $97, $96, $91, $96, $94, $95, $95 ; TKRKBYY
+|858DF3| db $05 ; 5 rows
+|858DF4| db $96, $95, $91, $95, $91, $97, $94 ; KYRYRTB
+|858DFB| db $97, $91, $94, $96, $94, $91, $97 ; TRBKBRT
+|858E02| db $95, $94, $91, $97, $91, $94, $96 ; YBRTRBK
+|858E09| db $91, $95, $96, $91, $97, $94, $91 ; RYKRTBR
+|858E10| db $97, $96, $91, $96, $94, $95, $95 ; TKRKBYY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8E17:
-#_858E17: db $05 ; 5 rows
-#_858E18: db $95, $97, $93, $90, $95, $94, $95 ; YTPGYBY
-#_858E1F: db $95, $94, $93, $95, $90, $93, $90 ; YBPYGPG
-#_858E26: db $90, $90, $93, $94, $97, $93, $94 ; GGPBTPB
-#_858E2D: db $94, $97, $90, $97, $95, $97, $97 ; BTGTYTT
-#_858E34: db $93, $93, $93, $94, $90, $90, $90 ; PPPBGGG
+|858E17| db $05 ; 5 rows
+|858E18| db $95, $97, $93, $90, $95, $94, $95 ; YTPGYBY
+|858E1F| db $95, $94, $93, $95, $90, $93, $90 ; YBPYGPG
+|858E26| db $90, $90, $93, $94, $97, $93, $94 ; GGPBTPB
+|858E2D| db $94, $97, $90, $97, $95, $97, $97 ; BTGTYTT
+|858E34| db $93, $93, $93, $94, $90, $90, $90 ; PPPBGGG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8E3B:
-#_858E3B: db $05 ; 5 rows
-#_858E3C: db $97, $97, $94, $91, $94, $95, $91 ; TTBRBYR
-#_858E43: db $94, $93, $97, $93, $95, $97, $91 ; BPTPYTR
-#_858E4A: db $95, $91, $95, $94, $93, $91, $93 ; YRYBPRP
-#_858E51: db $91, $94, $97, $93, $97, $91, $93 ; RBTPTRP
-#_858E58: db $95, $91, $91, $93, $94, $93, $95 ; YRRPBPY
+|858E3B| db $05 ; 5 rows
+|858E3C| db $97, $97, $94, $91, $94, $95, $91 ; TTBRBYR
+|858E43| db $94, $93, $97, $93, $95, $97, $91 ; BPTPYTR
+|858E4A| db $95, $91, $95, $94, $93, $91, $93 ; YRYBPRP
+|858E51| db $91, $94, $97, $93, $97, $91, $93 ; RBTPTRP
+|858E58| db $95, $91, $91, $93, $94, $93, $95 ; YRRPBPY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8E5F:
-#_858E5F: db $0A ; 10 rows
-#_858E60: db $00, $00, $97, $00, $92, $00, $00 ; ..T.W..
-#_858E67: db $00, $00, $95, $00, $97, $00, $00 ; ..Y.T..
-#_858E6E: db $00, $00, $91, $00, $92, $00, $00 ; ..R.W..
-#_858E75: db $00, $00, $94, $00, $95, $00, $00 ; ..B.Y..
-#_858E7C: db $00, $00, $95, $92, $97, $00, $00 ; ..YWT..
-#_858E83: db $00, $00, $91, $94, $91, $00, $00 ; ..RBR..
-#_858E8A: db $97, $95, $97, $95, $97, $91, $94 ; TYTYTRB
-#_858E91: db $94, $97, $91, $92, $95, $91, $95 ; BTRWYRY
-#_858E98: db $94, $91, $94, $91, $92, $97, $97 ; BRBRWTT
-#_858E9F: db $92, $92, $94, $92, $97, $95, $91 ; WWBWTYR
+|858E5F| db $0A ; 10 rows
+|858E60| db $00, $00, $97, $00, $92, $00, $00 ; ..T.W..
+|858E67| db $00, $00, $95, $00, $97, $00, $00 ; ..Y.T..
+|858E6E| db $00, $00, $91, $00, $92, $00, $00 ; ..R.W..
+|858E75| db $00, $00, $94, $00, $95, $00, $00 ; ..B.Y..
+|858E7C| db $00, $00, $95, $92, $97, $00, $00 ; ..YWT..
+|858E83| db $00, $00, $91, $94, $91, $00, $00 ; ..RBR..
+|858E8A| db $97, $95, $97, $95, $97, $91, $94 ; TYTYTRB
+|858E91| db $94, $97, $91, $92, $95, $91, $95 ; BTRWYRY
+|858E98| db $94, $91, $94, $91, $92, $97, $97 ; BRBRWTT
+|858E9F| db $92, $92, $94, $92, $97, $95, $91 ; WWBWTYR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8EA6:
-#_858EA6: db $0A ; 10 rows
-#_858EA7: db $00, $92, $00, $00, $00, $95, $00 ; .W...Y.
-#_858EAE: db $00, $94, $00, $00, $00, $94, $00 ; .B...B.
-#_858EB5: db $00, $91, $00, $00, $00, $91, $00 ; .R...R.
-#_858EBC: db $00, $90, $00, $00, $00, $94, $00 ; .G...B.
-#_858EC3: db $00, $92, $00, $95, $00, $90, $00 ; .W.Y.G.
-#_858ECA: db $00, $91, $00, $90, $00, $95, $00 ; .R.G.Y.
-#_858ED1: db $94, $91, $95, $91, $92, $94, $92 ; BRYRWBW
-#_858ED8: db $95, $90, $91, $92, $94, $90, $92 ; YGRWBGW
-#_858EDF: db $90, $94, $95, $91, $95, $94, $95 ; GBYRYBY
-#_858EE6: db $92, $91, $90, $92, $94, $91, $90 ; WRGWBRG
+|858EA6| db $0A ; 10 rows
+|858EA7| db $00, $92, $00, $00, $00, $95, $00 ; .W...Y.
+|858EAE| db $00, $94, $00, $00, $00, $94, $00 ; .B...B.
+|858EB5| db $00, $91, $00, $00, $00, $91, $00 ; .R...R.
+|858EBC| db $00, $90, $00, $00, $00, $94, $00 ; .G...B.
+|858EC3| db $00, $92, $00, $95, $00, $90, $00 ; .W.Y.G.
+|858ECA| db $00, $91, $00, $90, $00, $95, $00 ; .R.G.Y.
+|858ED1| db $94, $91, $95, $91, $92, $94, $92 ; BRYRWBW
+|858ED8| db $95, $90, $91, $92, $94, $90, $92 ; YGRWBGW
+|858EDF| db $90, $94, $95, $91, $95, $94, $95 ; GBYRYBY
+|858EE6| db $92, $91, $90, $92, $94, $91, $90 ; WRGWBRG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8EED:
-#_858EED: db $07 ; 7 rows
-#_858EEE: db $90, $95, $91, $97, $91, $95, $90 ; GYRTRYG
-#_858EF5: db $95, $91, $97, $93, $97, $91, $95 ; YRTPTRY
-#_858EFC: db $91, $97, $93, $90, $93, $97, $91 ; RTPGPTR
-#_858F03: db $97, $93, $90, $95, $90, $93, $97 ; TPGYGPT
-#_858F0A: db $91, $97, $93, $90, $93, $97, $91 ; RTPGPTR
-#_858F11: db $95, $91, $97, $93, $97, $91, $95 ; YRTPTRY
-#_858F18: db $90, $95, $91, $97, $91, $95, $90 ; GYRTRYG
+|858EED| db $07 ; 7 rows
+|858EEE| db $90, $95, $91, $97, $91, $95, $90 ; GYRTRYG
+|858EF5| db $95, $91, $97, $93, $97, $91, $95 ; YRTPTRY
+|858EFC| db $91, $97, $93, $90, $93, $97, $91 ; RTPGPTR
+|858F03| db $97, $93, $90, $95, $90, $93, $97 ; TPGYGPT
+|858F0A| db $91, $97, $93, $90, $93, $97, $91 ; RTPGPTR
+|858F11| db $95, $91, $97, $93, $97, $91, $95 ; YRTPTRY
+|858F18| db $90, $95, $91, $97, $91, $95, $90 ; GYRTRYG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8F1F:
-#_858F1F: db $07 ; 7 rows
-#_858F20: db $95, $94, $95, $94, $95, $94, $95 ; YBYBYBY
-#_858F27: db $90, $93, $90, $93, $90, $93, $90 ; GPGPGPG
-#_858F2E: db $92, $93, $92, $90, $92, $94, $92 ; WPWGWBW
-#_858F35: db $90, $90, $93, $94, $92, $93, $93 ; GGPBWPP
-#_858F3C: db $93, $95, $90, $94, $95, $92, $94 ; PYGBYWB
-#_858F43: db $95, $93, $93, $90, $90, $94, $90 ; YPPGGBG
-#_858F4A: db $94, $92, $95, $94, $95, $92, $93 ; BWYBYWP
+|858F1F| db $07 ; 7 rows
+|858F20| db $95, $94, $95, $94, $95, $94, $95 ; YBYBYBY
+|858F27| db $90, $93, $90, $93, $90, $93, $90 ; GPGPGPG
+|858F2E| db $92, $93, $92, $90, $92, $94, $92 ; WPWGWBW
+|858F35| db $90, $90, $93, $94, $92, $93, $93 ; GGPBWPP
+|858F3C| db $93, $95, $90, $94, $95, $92, $94 ; PYGBYWB
+|858F43| db $95, $93, $93, $90, $90, $94, $90 ; YPPGGBG
+|858F4A| db $94, $92, $95, $94, $95, $92, $93 ; BWYBYWP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8F51:
-#_858F51: db $08 ; 8 rows
-#_858F52: db $93, $00, $00, $00, $00, $00, $93 ; P.....P
-#_858F59: db $92, $93, $00, $00, $00, $93, $92 ; WP...PW
-#_858F60: db $91, $92, $93, $95, $93, $92, $91 ; RWPYPWR
-#_858F67: db $94, $91, $92, $93, $92, $91, $94 ; BRWPWRB
-#_858F6E: db $95, $94, $91, $92, $91, $94, $95 ; YBRWRBY
-#_858F75: db $94, $95, $94, $91, $94, $95, $94 ; BYBRBYB
-#_858F7C: db $93, $94, $95, $94, $95, $94, $93 ; PBYBYBP
-#_858F83: db $92, $93, $94, $95, $94, $93, $92 ; WPBYBPW
+|858F51| db $08 ; 8 rows
+|858F52| db $93, $00, $00, $00, $00, $00, $93 ; P.....P
+|858F59| db $92, $93, $00, $00, $00, $93, $92 ; WP...PW
+|858F60| db $91, $92, $93, $95, $93, $92, $91 ; RWPYPWR
+|858F67| db $94, $91, $92, $93, $92, $91, $94 ; BRWPWRB
+|858F6E| db $95, $94, $91, $92, $91, $94, $95 ; YBRWRBY
+|858F75| db $94, $95, $94, $91, $94, $95, $94 ; BYBRBYB
+|858F7C| db $93, $94, $95, $94, $95, $94, $93 ; PBYBYBP
+|858F83| db $92, $93, $94, $95, $94, $93, $92 ; WPBYBPW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8F8A:
-#_858F8A: db $08 ; 8 rows
-#_858F8B: db $91, $95, $90, $00, $94, $93, $90 ; RYG.BPG
-#_858F92: db $95, $94, $91, $00, $95, $94, $93 ; YBR.YBP
-#_858F99: db $93, $91, $93, $00, $93, $91, $94 ; PRP.PRB
-#_858FA0: db $90, $95, $91, $00, $95, $90, $95 ; GYR.YGY
-#_858FA7: db $93, $94, $95, $00, $94, $93, $91 ; PBY.BPR
-#_858FAE: db $94, $90, $91, $00, $91, $95, $93 ; BGR.RYP
-#_858FB5: db $90, $93, $95, $00, $90, $94, $91 ; GPY.GBR
-#_858FBC: db $91, $94, $90, $00, $95, $90, $94 ; RBG.YGB
+|858F8A| db $08 ; 8 rows
+|858F8B| db $91, $95, $90, $00, $94, $93, $90 ; RYG.BPG
+|858F92| db $95, $94, $91, $00, $95, $94, $93 ; YBR.YBP
+|858F99| db $93, $91, $93, $00, $93, $91, $94 ; PRP.PRB
+|858FA0| db $90, $95, $91, $00, $95, $90, $95 ; GYR.YGY
+|858FA7| db $93, $94, $95, $00, $94, $93, $91 ; PBY.BPR
+|858FAE| db $94, $90, $91, $00, $91, $95, $93 ; BGR.RYP
+|858FB5| db $90, $93, $95, $00, $90, $94, $91 ; GPY.GBR
+|858FBC| db $91, $94, $90, $00, $95, $90, $94 ; RBG.YGB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData8FC3:
-#_858FC3: db $09 ; 9 rows
-#_858FC4: db $91, $97, $00, $90, $91, $97, $95 ; RT.GRTY
-#_858FCB: db $95, $90, $00, $97, $95, $95, $90 ; YG.TYYG
-#_858FD2: db $91, $93, $00, $93, $91, $97, $93 ; RP.PRTP
-#_858FD9: db $90, $91, $00, $90, $91, $90, $91 ; GR.GRGR
-#_858FE0: db $97, $95, $00, $97, $93, $97, $93 ; TY.TPTP
-#_858FE7: db $93, $90, $00, $95, $91, $90, $97 ; PG.YRGT
-#_858FEE: db $97, $91, $00, $93, $95, $93, $95 ; TR.PYPY
-#_858FF5: db $95, $97, $00, $90, $97, $91, $90 ; YT.GTRG
-#_858FFC: db $90, $93, $00, $95, $93, $93, $95 ; GP.YPPY
+|858FC3| db $09 ; 9 rows
+|858FC4| db $91, $97, $00, $90, $91, $97, $95 ; RT.GRTY
+|858FCB| db $95, $90, $00, $97, $95, $95, $90 ; YG.TYYG
+|858FD2| db $91, $93, $00, $93, $91, $97, $93 ; RP.PRTP
+|858FD9| db $90, $91, $00, $90, $91, $90, $91 ; GR.GRGR
+|858FE0| db $97, $95, $00, $97, $93, $97, $93 ; TY.TPTP
+|858FE7| db $93, $90, $00, $95, $91, $90, $97 ; PG.YRGT
+|858FEE| db $97, $91, $00, $93, $95, $93, $95 ; TR.PYPY
+|858FF5| db $95, $97, $00, $90, $97, $91, $90 ; YT.GTRG
+|858FFC| db $90, $93, $00, $95, $93, $93, $95 ; GP.YPPY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9003:
-#_859003: db $0A ; 10 rows
-#_859004: db $93, $00, $00, $00, $00, $00, $91 ; P.....R
-#_85900B: db $91, $00, $00, $00, $00, $00, $94 ; R.....B
-#_859012: db $92, $95, $00, $00, $00, $92, $95 ; WY...WY
-#_859019: db $91, $94, $00, $00, $00, $94, $91 ; RB...BR
-#_859020: db $93, $91, $00, $93, $92, $95, $93 ; PR.PWYP
-#_859027: db $94, $93, $95, $92, $94, $95, $94 ; BPYWBYB
-#_85902E: db $92, $95, $93, $94, $93, $91, $91 ; WYPBPRR
-#_859035: db $93, $94, $91, $95, $93, $92, $92 ; PBRYPWW
-#_85903C: db $95, $93, $92, $91, $94, $91, $95 ; YPWRBRY
-#_859043: db $92, $91, $94, $93, $95, $94, $93 ; WRBPYBP
+|859003| db $0A ; 10 rows
+|859004| db $93, $00, $00, $00, $00, $00, $91 ; P.....R
+|85900B| db $91, $00, $00, $00, $00, $00, $94 ; R.....B
+|859012| db $92, $95, $00, $00, $00, $92, $95 ; WY...WY
+|859019| db $91, $94, $00, $00, $00, $94, $91 ; RB...BR
+|859020| db $93, $91, $00, $93, $92, $95, $93 ; PR.PWYP
+|859027| db $94, $93, $95, $92, $94, $95, $94 ; BPYWBYB
+|85902E| db $92, $95, $93, $94, $93, $91, $91 ; WYPBPRR
+|859035| db $93, $94, $91, $95, $93, $92, $92 ; PBRYPWW
+|85903C| db $95, $93, $92, $91, $94, $91, $95 ; YPWRBRY
+|859043| db $92, $91, $94, $93, $95, $94, $93 ; WRBPYBP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData904A:
-#_85904A: db $0B ; 11 rows
-#_85904B: db $94, $00, $00, $00, $00, $00, $92 ; B.....W
-#_859052: db $90, $00, $00, $00, $00, $00, $93 ; G.....P
-#_859059: db $95, $90, $00, $00, $00, $95, $90 ; YG...YG
-#_859060: db $95, $93, $00, $00, $00, $90, $93 ; YP...GP
-#_859067: db $92, $94, $93, $94, $95, $90, $94 ; WBPBYGB
-#_85906E: db $90, $92, $95, $92, $93, $93, $92 ; GWYWPPW
-#_859075: db $93, $94, $93, $92, $94, $90, $95 ; PBPWBGY
-#_85907C: db $95, $92, $95, $90, $93, $95, $94 ; YWYGPYB
-#_859083: db $94, $90, $93, $95, $92, $94, $93 ; BGPYWBP
-#_85908A: db $92, $94, $92, $92, $90, $92, $90 ; WBWWGWG
-#_859091: db $93, $90, $95, $90, $95, $94, $95 ; PGYGYBY
+|85904A| db $0B ; 11 rows
+|85904B| db $94, $00, $00, $00, $00, $00, $92 ; B.....W
+|859052| db $90, $00, $00, $00, $00, $00, $93 ; G.....P
+|859059| db $95, $90, $00, $00, $00, $95, $90 ; YG...YG
+|859060| db $95, $93, $00, $00, $00, $90, $93 ; YP...GP
+|859067| db $92, $94, $93, $94, $95, $90, $94 ; WBPBYGB
+|85906E| db $90, $92, $95, $92, $93, $93, $92 ; GWYWPPW
+|859075| db $93, $94, $93, $92, $94, $90, $95 ; PBPWBGY
+|85907C| db $95, $92, $95, $90, $93, $95, $94 ; YWYGPYB
+|859083| db $94, $90, $93, $95, $92, $94, $93 ; BGPYWBP
+|85908A| db $92, $94, $92, $92, $90, $92, $90 ; WBWWGWG
+|859091| db $93, $90, $95, $90, $95, $94, $95 ; PGYGYBY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9098:
-#_859098: db $0B ; 11 rows
-#_859099: db $93, $94, $00, $00, $91, $97, $94 ; PB..RTB
-#_8590A0: db $97, $93, $00, $00, $93, $97, $91 ; TP..PTR
-#_8590A7: db $94, $90, $00, $00, $94, $90, $93 ; BG..BGP
-#_8590AE: db $93, $97, $00, $00, $93, $91, $97 ; PT..PRT
-#_8590B5: db $90, $93, $00, $00, $97, $93, $90 ; GP..TPG
-#_8590BC: db $90, $94, $00, $00, $90, $94, $90 ; GB..GBG
-#_8590C3: db $97, $91, $00, $94, $93, $91, $94 ; TR.BPRB
-#_8590CA: db $91, $97, $00, $93, $90, $97, $93 ; RT.PGTP
-#_8590D1: db $90, $94, $00, $91, $97, $94, $91 ; GB.RTBR
-#_8590D8: db $97, $97, $00, $94, $90, $93, $91 ; TT.BGPR
-#_8590DF: db $91, $91, $00, $97, $94, $91, $90 ; RR.TBRG
+|859098| db $0B ; 11 rows
+|859099| db $93, $94, $00, $00, $91, $97, $94 ; PB..RTB
+|8590A0| db $97, $93, $00, $00, $93, $97, $91 ; TP..PTR
+|8590A7| db $94, $90, $00, $00, $94, $90, $93 ; BG..BGP
+|8590AE| db $93, $97, $00, $00, $93, $91, $97 ; PT..PRT
+|8590B5| db $90, $93, $00, $00, $97, $93, $90 ; GP..TPG
+|8590BC| db $90, $94, $00, $00, $90, $94, $90 ; GB..GBG
+|8590C3| db $97, $91, $00, $94, $93, $91, $94 ; TR.BPRB
+|8590CA| db $91, $97, $00, $93, $90, $97, $93 ; RT.PGTP
+|8590D1| db $90, $94, $00, $91, $97, $94, $91 ; GB.RTBR
+|8590D8| db $97, $97, $00, $94, $90, $93, $91 ; TT.BGPR
+|8590DF| db $91, $91, $00, $97, $94, $91, $90 ; RR.TBRG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData90E6:
-#_8590E6: db $04 ; 4 rows
-#_8590E7: db $93, $91, $97, $90, $94, $91, $97 ; PRTGBRT
-#_8590EE: db $94, $90, $95, $91, $97, $93, $95 ; BGYRTPY
-#_8590F5: db $90, $94, $91, $95, $93, $97, $90 ; GBRYPTG
-#_8590FC: db $94, $90, $95, $91, $97, $93, $94 ; BGYRTPB
+|8590E6| db $04 ; 4 rows
+|8590E7| db $93, $91, $97, $90, $94, $91, $97 ; PRTGBRT
+|8590EE| db $94, $90, $95, $91, $97, $93, $95 ; BGYRTPY
+|8590F5| db $90, $94, $91, $95, $93, $97, $90 ; GBRYPTG
+|8590FC| db $94, $90, $95, $91, $97, $93, $94 ; BGYRTPB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9103:
-#_859103: db $04 ; 4 rows
-#_859104: db $93, $95, $90, $91, $93, $95, $92 ; PYGRPYW
-#_85910B: db $90, $92, $94, $95, $94, $90, $90 ; GWBYBGG
-#_859112: db $93, $91, $92, $94, $93, $93, $95 ; PRWBPPY
-#_859119: db $95, $91, $90, $91, $92, $94, $95 ; YRGRWBY
+|859103| db $04 ; 4 rows
+|859104| db $93, $95, $90, $91, $93, $95, $92 ; PYGRPYW
+|85910B| db $90, $92, $94, $95, $94, $90, $90 ; GWBYBGG
+|859112| db $93, $91, $92, $94, $93, $93, $95 ; PRWBPPY
+|859119| db $95, $91, $90, $91, $92, $94, $95 ; YRGRWBY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9120:
-#_859120: db $08 ; 8 rows
-#_859121: db $95, $90, $00, $94, $00, $00, $00 ; YG.B...
-#_859128: db $92, $94, $00, $91, $00, $00, $00 ; WB.R...
-#_85912F: db $91, $95, $00, $92, $00, $00, $00 ; RY.W...
-#_859136: db $92, $97, $00, $90, $00, $00, $00 ; WT.G...
-#_85913D: db $92, $91, $00, $97, $00, $95, $00 ; WR.T.Y.
-#_859144: db $90, $97, $00, $91, $00, $90, $00 ; GT.R.G.
-#_85914B: db $91, $94, $00, $97, $00, $94, $00 ; RB.T.B.
-#_859152: db $95, $90, $00, $94, $00, $92, $00 ; YG.B.W.
+|859120| db $08 ; 8 rows
+|859121| db $95, $90, $00, $94, $00, $00, $00 ; YG.B...
+|859128| db $92, $94, $00, $91, $00, $00, $00 ; WB.R...
+|85912F| db $91, $95, $00, $92, $00, $00, $00 ; RY.W...
+|859136| db $92, $97, $00, $90, $00, $00, $00 ; WT.G...
+|85913D| db $92, $91, $00, $97, $00, $95, $00 ; WR.T.Y.
+|859144| db $90, $97, $00, $91, $00, $90, $00 ; GT.R.G.
+|85914B| db $91, $94, $00, $97, $00, $94, $00 ; RB.T.B.
+|859152| db $95, $90, $00, $94, $00, $92, $00 ; YG.B.W.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9159:
-#_859159: db $08 ; 8 rows
-#_85915A: db $00, $90, $00, $97, $00, $91, $00 ; .G.T.R.
-#_859161: db $00, $91, $00, $90, $00, $93, $00 ; .R.G.P.
-#_859168: db $00, $95, $00, $95, $00, $94, $00 ; .Y.Y.B.
-#_85916F: db $00, $97, $00, $94, $00, $97, $00 ; .T.B.T.
-#_859176: db $00, $91, $00, $93, $95, $93, $00 ; .R.PYP.
-#_85917D: db $00, $94, $00, $97, $90, $95, $00 ; .B.TGY.
-#_859184: db $00, $94, $00, $93, $93, $90, $00 ; .B.PPG.
-#_85918B: db $00, $91, $00, $90, $94, $95, $00 ; .R.GBY.
+|859159| db $08 ; 8 rows
+|85915A| db $00, $90, $00, $97, $00, $91, $00 ; .G.T.R.
+|859161| db $00, $91, $00, $90, $00, $93, $00 ; .R.G.P.
+|859168| db $00, $95, $00, $95, $00, $94, $00 ; .Y.Y.B.
+|85916F| db $00, $97, $00, $94, $00, $97, $00 ; .T.B.T.
+|859176| db $00, $91, $00, $93, $95, $93, $00 ; .R.PYP.
+|85917D| db $00, $94, $00, $97, $90, $95, $00 ; .B.TGY.
+|859184| db $00, $94, $00, $93, $93, $90, $00 ; .B.PPG.
+|85918B| db $00, $91, $00, $90, $94, $95, $00 ; .R.GBY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9192:
-#_859192: db $05 ; 5 rows
-#_859193: db $97, $94, $97, $93, $95, $91, $94 ; TBTPYRB
-#_85919A: db $94, $90, $90, $94, $90, $95, $91 ; BGGBGYR
-#_8591A1: db $95, $93, $95, $90, $91, $97, $93 ; YPYGRTP
-#_8591A8: db $93, $95, $90, $91, $91, $95, $95 ; PYGRRYY
-#_8591AF: db $97, $97, $97, $91, $94, $94, $90 ; TTTRBBG
+|859192| db $05 ; 5 rows
+|859193| db $97, $94, $97, $93, $95, $91, $94 ; TBTPYRB
+|85919A| db $94, $90, $90, $94, $90, $95, $91 ; BGGBGYR
+|8591A1| db $95, $93, $95, $90, $91, $97, $93 ; YPYGRTP
+|8591A8| db $93, $95, $90, $91, $91, $95, $95 ; PYGRRYY
+|8591AF| db $97, $97, $97, $91, $94, $94, $90 ; TTTRBBG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData91B6:
-#_8591B6: db $05 ; 5 rows
-#_8591B7: db $94, $94, $97, $95, $97, $95, $90 ; BBTYTYG
-#_8591BE: db $97, $90, $93, $93, $92, $92, $95 ; TGPPWWY
-#_8591C5: db $97, $95, $90, $94, $92, $92, $90 ; TYGBWWG
-#_8591CC: db $95, $94, $97, $90, $97, $94, $92 ; YBTGTBW
-#_8591D3: db $93, $93, $93, $94, $95, $93, $92 ; PPPBYPW
+|8591B6| db $05 ; 5 rows
+|8591B7| db $94, $94, $97, $95, $97, $95, $90 ; BBTYTYG
+|8591BE| db $97, $90, $93, $93, $92, $92, $95 ; TGPPWWY
+|8591C5| db $97, $95, $90, $94, $92, $92, $90 ; TYGBWWG
+|8591CC| db $95, $94, $97, $90, $97, $94, $92 ; YBTGTBW
+|8591D3| db $93, $93, $93, $94, $95, $93, $92 ; PPPBYPW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData91DA:
-#_8591DA: db $06 ; 6 rows
-#_8591DB: db $92, $96, $93, $97, $92, $96, $91 ; WKPTWKR
-#_8591E2: db $96, $97, $93, $96, $91, $97, $91 ; KTPKRTR
-#_8591E9: db $92, $97, $92, $96, $91, $96, $97 ; WTWKRKT
-#_8591F0: db $91, $93, $91, $96, $93, $92, $93 ; RPRKPWP
-#_8591F7: db $93, $97, $96, $97, $96, $97, $92 ; PTKTKTW
-#_8591FE: db $97, $96, $93, $97, $92, $96, $97 ; TKPTWKT
+|8591DA| db $06 ; 6 rows
+|8591DB| db $92, $96, $93, $97, $92, $96, $91 ; WKPTWKR
+|8591E2| db $96, $97, $93, $96, $91, $97, $91 ; KTPKRTR
+|8591E9| db $92, $97, $92, $96, $91, $96, $97 ; WTWKRKT
+|8591F0| db $91, $93, $91, $96, $93, $92, $93 ; RPRKPWP
+|8591F7| db $93, $97, $96, $97, $96, $97, $92 ; PTKTKTW
+|8591FE| db $97, $96, $93, $97, $92, $96, $97 ; TKPTWKT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9205:
-#_859205: db $08 ; 8 rows
-#_859206: db $93, $92, $00, $96, $97, $00, $92 ; PW.KT.W
-#_85920D: db $91, $93, $00, $97, $96, $00, $91 ; RP.TK.R
-#_859214: db $93, $92, $00, $96, $97, $00, $92 ; PW.KT.W
-#_85921B: db $91, $93, $00, $97, $96, $00, $91 ; RP.TK.R
-#_859222: db $93, $92, $00, $96, $97, $00, $92 ; PW.KT.W
-#_859229: db $91, $93, $00, $97, $96, $00, $91 ; RP.TK.R
-#_859230: db $93, $92, $00, $96, $97, $00, $92 ; PW.KT.W
-#_859237: db $91, $93, $00, $97, $96, $00, $91 ; RP.TK.R
+|859205| db $08 ; 8 rows
+|859206| db $93, $92, $00, $96, $97, $00, $92 ; PW.KT.W
+|85920D| db $91, $93, $00, $97, $96, $00, $91 ; RP.TK.R
+|859214| db $93, $92, $00, $96, $97, $00, $92 ; PW.KT.W
+|85921B| db $91, $93, $00, $97, $96, $00, $91 ; RP.TK.R
+|859222| db $93, $92, $00, $96, $97, $00, $92 ; PW.KT.W
+|859229| db $91, $93, $00, $97, $96, $00, $91 ; RP.TK.R
+|859230| db $93, $92, $00, $96, $97, $00, $92 ; PW.KT.W
+|859237| db $91, $93, $00, $97, $96, $00, $91 ; RP.TK.R
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData923E:
-#_85923E: db $06 ; 6 rows
-#_85923F: db $90, $97, $91, $97, $93, $97, $91 ; GTRTPTR
-#_859246: db $97, $95, $93, $95, $95, $95, $93 ; TYPYYYP
-#_85924D: db $91, $97, $90, $97, $97, $97, $90 ; RTGTTTG
-#_859254: db $90, $95, $97, $95, $90, $95, $95 ; GYTYGYY
-#_85925B: db $91, $97, $93, $97, $93, $97, $93 ; RTPTPTP
-#_859262: db $93, $95, $90, $91, $90, $91, $91 ; PYGRGRR
+|85923E| db $06 ; 6 rows
+|85923F| db $90, $97, $91, $97, $93, $97, $91 ; GTRTPTR
+|859246| db $97, $95, $93, $95, $95, $95, $93 ; TYPYYYP
+|85924D| db $91, $97, $90, $97, $97, $97, $90 ; RTGTTTG
+|859254| db $90, $95, $97, $95, $90, $95, $95 ; GYTYGYY
+|85925B| db $91, $97, $93, $97, $93, $97, $93 ; RTPTPTP
+|859262| db $93, $95, $90, $91, $90, $91, $91 ; PYGRGRR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9269:
-#_859269: db $08 ; 8 rows
-#_85926A: db $90, $95, $00, $95, $97, $00, $97 ; GY.YT.T
-#_859271: db $93, $91, $00, $90, $91, $00, $93 ; PR.GR.P
-#_859278: db $90, $95, $00, $95, $97, $00, $97 ; GY.YT.T
-#_85927F: db $93, $91, $00, $90, $91, $00, $93 ; PR.GR.P
-#_859286: db $90, $95, $00, $95, $97, $00, $97 ; GY.YT.T
-#_85928D: db $93, $91, $00, $90, $91, $00, $93 ; PR.GR.P
-#_859294: db $90, $95, $00, $95, $97, $00, $97 ; GY.YT.T
-#_85929B: db $93, $91, $00, $90, $91, $00, $93 ; PR.GR.P
+|859269| db $08 ; 8 rows
+|85926A| db $90, $95, $00, $95, $97, $00, $97 ; GY.YT.T
+|859271| db $93, $91, $00, $90, $91, $00, $93 ; PR.GR.P
+|859278| db $90, $95, $00, $95, $97, $00, $97 ; GY.YT.T
+|85927F| db $93, $91, $00, $90, $91, $00, $93 ; PR.GR.P
+|859286| db $90, $95, $00, $95, $97, $00, $97 ; GY.YT.T
+|85928D| db $93, $91, $00, $90, $91, $00, $93 ; PR.GR.P
+|859294| db $90, $95, $00, $95, $97, $00, $97 ; GY.YT.T
+|85929B| db $93, $91, $00, $90, $91, $00, $93 ; PR.GR.P
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData92A2:
-#_8592A2: db $06 ; 6 rows
-#_8592A3: db $95, $94, $94, $96, $96, $95, $97 ; YBBKKYT
-#_8592AA: db $95, $91, $90, $97, $91, $96, $97 ; YRGTRKT
-#_8592B1: db $91, $90, $96, $90, $97, $91, $95 ; RGKGTRY
-#_8592B8: db $94, $97, $91, $94, $94, $90, $91 ; BTRBBGR
-#_8592BF: db $97, $91, $95, $96, $90, $95, $91 ; TRYKGYR
-#_8592C6: db $91, $90, $90, $90, $94, $97, $96 ; RGGGBTK
+|8592A2| db $06 ; 6 rows
+|8592A3| db $95, $94, $94, $96, $96, $95, $97 ; YBBKKYT
+|8592AA| db $95, $91, $90, $97, $91, $96, $97 ; YRGTRKT
+|8592B1| db $91, $90, $96, $90, $97, $91, $95 ; RGKGTRY
+|8592B8| db $94, $97, $91, $94, $94, $90, $91 ; BTRBBGR
+|8592BF| db $97, $91, $95, $96, $90, $95, $91 ; TRYKGYR
+|8592C6| db $91, $90, $90, $90, $94, $97, $96 ; RGGGBTK
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData92CD:
-#_8592CD: db $06 ; 6 rows
-#_8592CE: db $96, $91, $95, $95, $90, $96, $90 ; KRYYGKG
-#_8592D5: db $97, $97, $97, $96, $94, $90, $91 ; TTTKBGR
-#_8592DC: db $90, $91, $94, $91, $94, $95, $91 ; GRBRBYR
-#_8592E3: db $91, $96, $95, $90, $91, $94, $91 ; RKYGRBR
-#_8592EA: db $90, $97, $90, $95, $96, $91, $96 ; GTGYKRK
-#_8592F1: db $96, $94, $94, $97, $95, $90, $97 ; KBBTYGT
+|8592CD| db $06 ; 6 rows
+|8592CE| db $96, $91, $95, $95, $90, $96, $90 ; KRYYGKG
+|8592D5| db $97, $97, $97, $96, $94, $90, $91 ; TTTKBGR
+|8592DC| db $90, $91, $94, $91, $94, $95, $91 ; GRBRBYR
+|8592E3| db $91, $96, $95, $90, $91, $94, $91 ; RKYGRBR
+|8592EA| db $90, $97, $90, $95, $96, $91, $96 ; GTGYKRK
+|8592F1| db $96, $94, $94, $97, $95, $90, $97 ; KBBTYGT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData92F8:
-#_8592F8: db $0A ; 10 rows
-#_8592F9: db $91, $00, $97, $00, $93, $00, $00 ; R.T.P..
-#_859300: db $94, $00, $93, $00, $92, $00, $00 ; B.P.W..
-#_859307: db $91, $00, $92, $00, $97, $00, $00 ; R.W.T..
-#_85930E: db $93, $00, $95, $00, $95, $00, $00 ; P.Y.Y..
-#_859315: db $93, $00, $91, $00, $93, $00, $00 ; P.R.P..
-#_85931C: db $94, $91, $94, $95, $91, $93, $97 ; BRBYRPT
-#_859323: db $97, $92, $91, $95, $91, $97, $91 ; TWRYRTR
-#_85932A: db $97, $92, $95, $91, $94, $94, $97 ; TWYRBBT
-#_859331: db $91, $93, $91, $95, $97, $94, $93 ; RPRYTBP
-#_859338: db $95, $94, $97, $93, $92, $92, $95 ; YBTPWWY
+|8592F8| db $0A ; 10 rows
+|8592F9| db $91, $00, $97, $00, $93, $00, $00 ; R.T.P..
+|859300| db $94, $00, $93, $00, $92, $00, $00 ; B.P.W..
+|859307| db $91, $00, $92, $00, $97, $00, $00 ; R.W.T..
+|85930E| db $93, $00, $95, $00, $95, $00, $00 ; P.Y.Y..
+|859315| db $93, $00, $91, $00, $93, $00, $00 ; P.R.P..
+|85931C| db $94, $91, $94, $95, $91, $93, $97 ; BRBYRPT
+|859323| db $97, $92, $91, $95, $91, $97, $91 ; TWRYRTR
+|85932A| db $97, $92, $95, $91, $94, $94, $97 ; TWYRBBT
+|859331| db $91, $93, $91, $95, $97, $94, $93 ; RPRYTBP
+|859338| db $95, $94, $97, $93, $92, $92, $95 ; YBTPWWY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData933F:
-#_85933F: db $0A ; 10 rows
-#_859340: db $00, $93, $00, $00, $00, $95, $00 ; .P...Y.
-#_859347: db $00, $92, $00, $00, $00, $91, $00 ; .W...R.
-#_85934E: db $00, $93, $00, $00, $00, $97, $00 ; .P...T.
-#_859355: db $00, $94, $00, $00, $00, $93, $00 ; .B...P.
-#_85935C: db $00, $95, $91, $95, $94, $92, $00 ; .YRYBW.
-#_859363: db $00, $94, $94, $91, $97, $95, $00 ; .BBRTY.
-#_85936A: db $91, $93, $92, $92, $95, $91, $91 ; RPWWYRR
-#_859371: db $93, $95, $97, $94, $93, $92, $97 ; PYTBPWT
-#_859378: db $94, $95, $97, $91, $94, $97, $93 ; BYTRBTP
-#_85937F: db $91, $92, $93, $94, $95, $97, $92 ; RWPBYTW
+|85933F| db $0A ; 10 rows
+|859340| db $00, $93, $00, $00, $00, $95, $00 ; .P...Y.
+|859347| db $00, $92, $00, $00, $00, $91, $00 ; .W...R.
+|85934E| db $00, $93, $00, $00, $00, $97, $00 ; .P...T.
+|859355| db $00, $94, $00, $00, $00, $93, $00 ; .B...P.
+|85935C| db $00, $95, $91, $95, $94, $92, $00 ; .YRYBW.
+|859363| db $00, $94, $94, $91, $97, $95, $00 ; .BBRTY.
+|85936A| db $91, $93, $92, $92, $95, $91, $91 ; RPWWYRR
+|859371| db $93, $95, $97, $94, $93, $92, $97 ; PYTBPWT
+|859378| db $94, $95, $97, $91, $94, $97, $93 ; BYTRBTP
+|85937F| db $91, $92, $93, $94, $95, $97, $92 ; RWPBYTW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9386:
-#_859386: db $0A ; 10 rows
-#_859387: db $93, $00, $00, $00, $00, $00, $94 ; P.....B
-#_85938E: db $90, $00, $00, $00, $00, $00, $95 ; G.....Y
-#_859395: db $93, $00, $00, $00, $00, $00, $97 ; P.....T
-#_85939C: db $91, $00, $91, $94, $95, $00, $94 ; R.RBY.B
-#_8593A3: db $90, $93, $93, $95, $97, $94, $95 ; GPPYTBY
-#_8593AA: db $93, $90, $91, $90, $94, $95, $97 ; PGRGBYT
-#_8593B1: db $91, $93, $90, $97, $95, $97, $94 ; RPGTYTB
-#_8593B8: db $90, $91, $93, $94, $97, $94, $95 ; GRPBTBY
-#_8593BF: db $93, $90, $91, $91, $94, $95, $97 ; PGRRBYT
-#_8593C6: db $91, $93, $90, $93, $95, $97, $94 ; RPGPYTB
+|859386| db $0A ; 10 rows
+|859387| db $93, $00, $00, $00, $00, $00, $94 ; P.....B
+|85938E| db $90, $00, $00, $00, $00, $00, $95 ; G.....Y
+|859395| db $93, $00, $00, $00, $00, $00, $97 ; P.....T
+|85939C| db $91, $00, $91, $94, $95, $00, $94 ; R.RBY.B
+|8593A3| db $90, $93, $93, $95, $97, $94, $95 ; GPPYTBY
+|8593AA| db $93, $90, $91, $90, $94, $95, $97 ; PGRGBYT
+|8593B1| db $91, $93, $90, $97, $95, $97, $94 ; RPGTYTB
+|8593B8| db $90, $91, $93, $94, $97, $94, $95 ; GRPBTBY
+|8593BF| db $93, $90, $91, $91, $94, $95, $97 ; PGRRBYT
+|8593C6| db $91, $93, $90, $93, $95, $97, $94 ; RPGPYTB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData93CD:
-#_8593CD: db $0A ; 10 rows
-#_8593CE: db $00, $00, $94, $00, $97, $00, $00 ; ..B.T..
-#_8593D5: db $00, $00, $97, $00, $95, $00, $00 ; ..T.Y..
-#_8593DC: db $94, $00, $95, $00, $94, $00, $95 ; B.Y.B.Y
-#_8593E3: db $97, $00, $90, $00, $93, $00, $97 ; T.G.P.T
-#_8593EA: db $97, $95, $92, $90, $94, $90, $92 ; TYWGBGW
-#_8593F1: db $93, $92, $93, $94, $93, $97, $93 ; PWPBPTP
-#_8593F8: db $95, $97, $93, $90, $92, $94, $90 ; YTPGWBG
-#_8593FF: db $93, $92, $95, $95, $90, $92, $97 ; PWYYGWT
-#_859406: db $95, $97, $90, $94, $92, $95, $90 ; YTGBWYG
-#_85940D: db $90, $92, $93, $94, $95, $97, $94 ; GWPBYTB
+|8593CD| db $0A ; 10 rows
+|8593CE| db $00, $00, $94, $00, $97, $00, $00 ; ..B.T..
+|8593D5| db $00, $00, $97, $00, $95, $00, $00 ; ..T.Y..
+|8593DC| db $94, $00, $95, $00, $94, $00, $95 ; B.Y.B.Y
+|8593E3| db $97, $00, $90, $00, $93, $00, $97 ; T.G.P.T
+|8593EA| db $97, $95, $92, $90, $94, $90, $92 ; TYWGBGW
+|8593F1| db $93, $92, $93, $94, $93, $97, $93 ; PWPBPTP
+|8593F8| db $95, $97, $93, $90, $92, $94, $90 ; YTPGWBG
+|8593FF| db $93, $92, $95, $95, $90, $92, $97 ; PWYYGWT
+|859406| db $95, $97, $90, $94, $92, $95, $90 ; YTGBWYG
+|85940D| db $90, $92, $93, $94, $95, $97, $94 ; GWPBYTB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9414:
-#_859414: db $0A ; 10 rows
-#_859415: db $90, $00, $94, $00, $92, $00, $97 ; G.B.W.T
-#_85941C: db $92, $00, $97, $00, $93, $00, $93 ; W.T.P.P
-#_859423: db $95, $00, $90, $95, $94, $00, $92 ; Y.GYB.W
-#_85942A: db $93, $00, $95, $93, $90, $00, $94 ; P.YPG.B
-#_859431: db $97, $93, $93, $97, $95, $95, $90 ; TPPTYYG
-#_859438: db $92, $90, $97, $92, $93, $90, $95 ; WGTWPGY
-#_85943F: db $94, $95, $92, $94, $97, $94, $93 ; BYWBTBP
-#_859446: db $90, $97, $94, $90, $92, $93, $97 ; GTBGWPT
-#_85944D: db $95, $92, $90, $95, $94, $92, $92 ; YWGYBWW
-#_859454: db $93, $94, $95, $93, $90, $97, $94 ; PBYPGTB
+|859414| db $0A ; 10 rows
+|859415| db $90, $00, $94, $00, $92, $00, $97 ; G.B.W.T
+|85941C| db $92, $00, $97, $00, $93, $00, $93 ; W.T.P.P
+|859423| db $95, $00, $90, $95, $94, $00, $92 ; Y.GYB.W
+|85942A| db $93, $00, $95, $93, $90, $00, $94 ; P.YPG.B
+|859431| db $97, $93, $93, $97, $95, $95, $90 ; TPPTYYG
+|859438| db $92, $90, $97, $92, $93, $90, $95 ; WGTWPGY
+|85943F| db $94, $95, $92, $94, $97, $94, $93 ; BYWBTBP
+|859446| db $90, $97, $94, $90, $92, $93, $97 ; GTBGWPT
+|85944D| db $95, $92, $90, $95, $94, $92, $92 ; YWGYBWW
+|859454| db $93, $94, $95, $93, $90, $97, $94 ; PBYPGTB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData945B:
-#_85945B: db $09 ; 9 rows
-#_85945C: db $91, $90, $00, $00, $00, $97, $97 ; RG...TT
-#_859463: db $91, $90, $95, $97, $95, $93, $95 ; RGYTYPY
-#_85946A: db $95, $93, $94, $91, $97, $95, $94 ; YPBRTYB
-#_859471: db $94, $95, $93, $95, $90, $95, $97 ; BYPYGYT
-#_859478: db $90, $93, $94, $90, $93, $94, $94 ; GPBGPBB
-#_85947F: db $94, $90, $97, $94, $97, $91, $97 ; BGTBTRT
-#_859486: db $97, $94, $91, $93, $94, $90, $93 ; TBRPBGP
-#_85948D: db $91, $97, $90, $97, $90, $97, $90 ; RTGTGTG
-#_859494: db $93, $91, $93, $91, $91, $93, $91 ; PRPRRPR
+|85945B| db $09 ; 9 rows
+|85945C| db $91, $90, $00, $00, $00, $97, $97 ; RG...TT
+|859463| db $91, $90, $95, $97, $95, $93, $95 ; RGYTYPY
+|85946A| db $95, $93, $94, $91, $97, $95, $94 ; YPBRTYB
+|859471| db $94, $95, $93, $95, $90, $95, $97 ; BYPYGYT
+|859478| db $90, $93, $94, $90, $93, $94, $94 ; GPBGPBB
+|85947F| db $94, $90, $97, $94, $97, $91, $97 ; BGTBTRT
+|859486| db $97, $94, $91, $93, $94, $90, $93 ; TBRPBGP
+|85948D| db $91, $97, $90, $97, $90, $97, $90 ; RTGTGTG
+|859494| db $93, $91, $93, $91, $91, $93, $91 ; PRPRRPR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData949B:
-#_85949B: db $0A ; 10 rows
-#_85949C: db $00, $90, $00, $00, $00, $95, $00 ; .G...Y.
-#_8594A3: db $91, $94, $00, $00, $00, $94, $90 ; RB...BG
-#_8594AA: db $95, $93, $90, $91, $97, $95, $93 ; YPGRTYP
-#_8594B1: db $93, $94, $97, $93, $90, $91, $97 ; PBTPGRT
-#_8594B8: db $90, $94, $94, $90, $94, $94, $91 ; GBBGBBR
-#_8594BF: db $94, $93, $93, $97, $93, $93, $94 ; BPPTPPB
-#_8594C6: db $93, $95, $95, $91, $95, $95, $93 ; PYYRYYP
-#_8594CD: db $95, $91, $91, $94, $91, $91, $95 ; YRRBRRY
-#_8594D4: db $91, $97, $97, $93, $97, $97, $91 ; RTTPTTR
-#_8594DB: db $97, $90, $90, $95, $90, $90, $97 ; TGGYGGT
+|85949B| db $0A ; 10 rows
+|85949C| db $00, $90, $00, $00, $00, $95, $00 ; .G...Y.
+|8594A3| db $91, $94, $00, $00, $00, $94, $90 ; RB...BG
+|8594AA| db $95, $93, $90, $91, $97, $95, $93 ; YPGRTYP
+|8594B1| db $93, $94, $97, $93, $90, $91, $97 ; PBTPGRT
+|8594B8| db $90, $94, $94, $90, $94, $94, $91 ; GBBGBBR
+|8594BF| db $94, $93, $93, $97, $93, $93, $94 ; BPPTPPB
+|8594C6| db $93, $95, $95, $91, $95, $95, $93 ; PYYRYYP
+|8594CD| db $95, $91, $91, $94, $91, $91, $95 ; YRRBRRY
+|8594D4| db $91, $97, $97, $93, $97, $97, $91 ; RTTPTTR
+|8594DB| db $97, $90, $90, $95, $90, $90, $97 ; TGGYGGT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData94E2:
-#_8594E2: db $0B ; 11 rows
-#_8594E3: db $92, $00, $00, $00, $00, $00, $90 ; W.....G
-#_8594EA: db $92, $00, $00, $00, $00, $90, $92 ; W....GW
-#_8594F1: db $95, $00, $00, $00, $91, $94, $94 ; Y...RBB
-#_8594F8: db $91, $00, $00, $97, $97, $91, $95 ; R..TTRY
-#_8594FF: db $90, $00, $00, $94, $92, $90, $90 ; G..BWGG
-#_859506: db $94, $00, $00, $92, $95, $91, $97 ; B..WYRT
-#_85950D: db $90, $95, $97, $95, $94, $92, $92 ; GYTYBWW
-#_859514: db $94, $91, $92, $91, $91, $94, $91 ; BRWRRBR
-#_85951B: db $91, $97, $90, $90, $92, $97, $95 ; RTGGWTY
-#_859522: db $95, $95, $94, $94, $95, $91, $94 ; YYBBYRB
-#_859529: db $97, $94, $92, $97, $97, $95, $97 ; TBWTTYT
+|8594E2| db $0B ; 11 rows
+|8594E3| db $92, $00, $00, $00, $00, $00, $90 ; W.....G
+|8594EA| db $92, $00, $00, $00, $00, $90, $92 ; W....GW
+|8594F1| db $95, $00, $00, $00, $91, $94, $94 ; Y...RBB
+|8594F8| db $91, $00, $00, $97, $97, $91, $95 ; R..TTRY
+|8594FF| db $90, $00, $00, $94, $92, $90, $90 ; G..BWGG
+|859506| db $94, $00, $00, $92, $95, $91, $97 ; B..WYRT
+|85950D| db $90, $95, $97, $95, $94, $92, $92 ; GYTYBWW
+|859514| db $94, $91, $92, $91, $91, $94, $91 ; BRWRRBR
+|85951B| db $91, $97, $90, $90, $92, $97, $95 ; RTGGWTY
+|859522| db $95, $95, $94, $94, $95, $91, $94 ; YYBBYRB
+|859529| db $97, $94, $92, $97, $97, $95, $97 ; TBWTTYT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9530:
-#_859530: db $0B ; 11 rows
-#_859531: db $00, $90, $00, $00, $93, $00, $00 ; .G..P..
-#_859538: db $00, $95, $00, $00, $95, $00, $00 ; .Y..Y..
-#_85953F: db $00, $93, $00, $00, $92, $00, $00 ; .P..W..
-#_859546: db $00, $95, $00, $00, $93, $00, $00 ; .Y..P..
-#_85954D: db $00, $92, $00, $00, $90, $00, $00 ; .W..G..
-#_859554: db $00, $91, $00, $00, $95, $00, $00 ; .R..Y..
-#_85955B: db $00, $90, $00, $00, $94, $00, $00 ; .G..B..
-#_859562: db $00, $91, $00, $00, $93, $00, $00 ; .R..P..
-#_859569: db $90, $95, $00, $00, $91, $93, $00 ; GY..RP.
-#_859570: db $94, $93, $00, $00, $94, $92, $00 ; BP..BW.
-#_859577: db $95, $90, $00, $00, $92, $94, $00 ; YG..WB.
+|859530| db $0B ; 11 rows
+|859531| db $00, $90, $00, $00, $93, $00, $00 ; .G..P..
+|859538| db $00, $95, $00, $00, $95, $00, $00 ; .Y..Y..
+|85953F| db $00, $93, $00, $00, $92, $00, $00 ; .P..W..
+|859546| db $00, $95, $00, $00, $93, $00, $00 ; .Y..P..
+|85954D| db $00, $92, $00, $00, $90, $00, $00 ; .W..G..
+|859554| db $00, $91, $00, $00, $95, $00, $00 ; .R..Y..
+|85955B| db $00, $90, $00, $00, $94, $00, $00 ; .G..B..
+|859562| db $00, $91, $00, $00, $93, $00, $00 ; .R..P..
+|859569| db $90, $95, $00, $00, $91, $93, $00 ; GY..RP.
+|859570| db $94, $93, $00, $00, $94, $92, $00 ; BP..BW.
+|859577| db $95, $90, $00, $00, $92, $94, $00 ; YG..WB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData957E:
-#_85957E: db $0A ; 10 rows
-#_85957F: db $00, $90, $00, $00, $00, $91, $00 ; .G...R.
-#_859586: db $00, $93, $00, $94, $00, $94, $00 ; .P.B.B.
-#_85958D: db $00, $91, $00, $94, $00, $95, $00 ; .R.B.Y.
-#_859594: db $00, $93, $00, $92, $00, $92, $00 ; .P.W.W.
-#_85959B: db $00, $94, $00, $93, $00, $94, $00 ; .B.P.B.
-#_8595A2: db $00, $95, $00, $91, $00, $95, $00 ; .Y.R.Y.
-#_8595A9: db $00, $93, $00, $92, $00, $90, $00 ; .P.W.G.
-#_8595B0: db $00, $90, $00, $95, $00, $95, $00 ; .G.Y.Y.
-#_8595B7: db $00, $95, $00, $90, $00, $91, $00 ; .Y.G.R.
-#_8595BE: db $00, $92, $00, $93, $00, $90, $00 ; .W.P.G.
+|85957E| db $0A ; 10 rows
+|85957F| db $00, $90, $00, $00, $00, $91, $00 ; .G...R.
+|859586| db $00, $93, $00, $94, $00, $94, $00 ; .P.B.B.
+|85958D| db $00, $91, $00, $94, $00, $95, $00 ; .R.B.Y.
+|859594| db $00, $93, $00, $92, $00, $92, $00 ; .P.W.W.
+|85959B| db $00, $94, $00, $93, $00, $94, $00 ; .B.P.B.
+|8595A2| db $00, $95, $00, $91, $00, $95, $00 ; .Y.R.Y.
+|8595A9| db $00, $93, $00, $92, $00, $90, $00 ; .P.W.G.
+|8595B0| db $00, $90, $00, $95, $00, $95, $00 ; .G.Y.Y.
+|8595B7| db $00, $95, $00, $90, $00, $91, $00 ; .Y.G.R.
+|8595BE| db $00, $92, $00, $93, $00, $90, $00 ; .W.P.G.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData95C5:
-#_8595C5: db $06 ; 6 rows
-#_8595C6: db $00, $97, $00, $00, $00, $91, $00 ; .T...R.
-#_8595CD: db $00, $90, $91, $95, $90, $93, $00 ; .GRYGP.
-#_8595D4: db $91, $93, $97, $94, $90, $95, $97 ; RPTBGYT
-#_8595DB: db $93, $94, $90, $95, $91, $93, $94 ; PBGYRPB
-#_8595E2: db $93, $91, $94, $94, $97, $95, $90 ; PRBBTYG
-#_8595E9: db $97, $90, $95, $90, $94, $93, $91 ; TGYGBPR
+|8595C5| db $06 ; 6 rows
+|8595C6| db $00, $97, $00, $00, $00, $91, $00 ; .T...R.
+|8595CD| db $00, $90, $91, $95, $90, $93, $00 ; .GRYGP.
+|8595D4| db $91, $93, $97, $94, $90, $95, $97 ; RPTBGYT
+|8595DB| db $93, $94, $90, $95, $91, $93, $94 ; PBGYRPB
+|8595E2| db $93, $91, $94, $94, $97, $95, $90 ; PRBBTYG
+|8595E9| db $97, $90, $95, $90, $94, $93, $91 ; TGYGBPR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData95F0:
-#_8595F0: db $07 ; 7 rows
-#_8595F1: db $00, $00, $93, $00, $94, $00, $00 ; ..P.B..
-#_8595F8: db $00, $00, $94, $00, $93, $00, $00 ; ..B.P..
-#_8595FF: db $00, $00, $95, $91, $95, $00, $00 ; ..YRY..
-#_859606: db $91, $90, $93, $97, $90, $97, $95 ; RGPTGTY
-#_85960D: db $94, $95, $97, $94, $93, $91, $90 ; BYTBPRG
-#_859614: db $90, $93, $91, $90, $95, $97, $94 ; GPRGYTB
-#_85961B: db $95, $95, $97, $94, $93, $91, $97 ; YYTBPRT
+|8595F0| db $07 ; 7 rows
+|8595F1| db $00, $00, $93, $00, $94, $00, $00 ; ..P.B..
+|8595F8| db $00, $00, $94, $00, $93, $00, $00 ; ..B.P..
+|8595FF| db $00, $00, $95, $91, $95, $00, $00 ; ..YRY..
+|859606| db $91, $90, $93, $97, $90, $97, $95 ; RGPTGTY
+|85960D| db $94, $95, $97, $94, $93, $91, $90 ; BYTBPRG
+|859614| db $90, $93, $91, $90, $95, $97, $94 ; GPRGYTB
+|85961B| db $95, $95, $97, $94, $93, $91, $97 ; YYTBPRT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9622:
-#_859622: db $06 ; 6 rows
-#_859623: db $93, $94, $92, $93, $90, $91, $90 ; PBWPGRG
-#_85962A: db $91, $95, $90, $91, $94, $95, $94 ; RYGRBYB
-#_859631: db $92, $94, $92, $95, $92, $91, $93 ; WBWYWRP
-#_859638: db $95, $93, $91, $93, $90, $94, $95 ; YPRPGBY
-#_85963F: db $93, $90, $94, $92, $95, $93, $90 ; PGBWYPG
-#_859646: db $91, $92, $95, $90, $94, $92, $91 ; RWYGBWR
+|859622| db $06 ; 6 rows
+|859623| db $93, $94, $92, $93, $90, $91, $90 ; PBWPGRG
+|85962A| db $91, $95, $90, $91, $94, $95, $94 ; RYGRBYB
+|859631| db $92, $94, $92, $95, $92, $91, $93 ; WBWYWRP
+|859638| db $95, $93, $91, $93, $90, $94, $95 ; YPRPGBY
+|85963F| db $93, $90, $94, $92, $95, $93, $90 ; PGBWYPG
+|859646| db $91, $92, $95, $90, $94, $92, $91 ; RWYGBWR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData964D:
-#_85964D: db $06 ; 6 rows
-#_85964E: db $91, $95, $93, $94, $92, $93, $92 ; RYPBWPW
-#_859655: db $93, $92, $90, $95, $94, $90, $94 ; PWGYBGB
-#_85965C: db $95, $91, $95, $91, $92, $91, $93 ; YRYRWRP
-#_859663: db $94, $92, $94, $90, $93, $95, $91 ; BWBGPYR
-#_85966A: db $93, $90, $95, $92, $94, $90, $94 ; PGYWBGB
-#_859671: db $91, $92, $91, $90, $93, $95, $90 ; RWRGPYG
+|85964D| db $06 ; 6 rows
+|85964E| db $91, $95, $93, $94, $92, $93, $92 ; RYPBWPW
+|859655| db $93, $92, $90, $95, $94, $90, $94 ; PWGYBGB
+|85965C| db $95, $91, $95, $91, $92, $91, $93 ; YRYRWRP
+|859663| db $94, $92, $94, $90, $93, $95, $91 ; BWBGPYR
+|85966A| db $93, $90, $95, $92, $94, $90, $94 ; PGYWBGB
+|859671| db $91, $92, $91, $90, $93, $95, $90 ; RWRGPYG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9678:
-#_859678: db $0B ; 11 rows
-#_859679: db $90, $00, $00, $00, $00, $00, $00 ; G......
-#_859680: db $95, $97, $00, $00, $00, $00, $00 ; YT.....
-#_859687: db $94, $94, $00, $00, $00, $00, $00 ; BB.....
-#_85968E: db $90, $97, $95, $00, $00, $00, $00 ; GTY....
-#_859695: db $95, $93, $93, $00, $00, $00, $00 ; YPP....
-#_85969C: db $93, $97, $93, $94, $00, $00, $00 ; PTPB...
-#_8596A3: db $90, $91, $97, $95, $00, $00, $00 ; GRTY...
-#_8596AA: db $91, $94, $91, $94, $93, $00, $00 ; RBRBP..
-#_8596B1: db $95, $97, $97, $91, $91, $00, $00 ; YTTRR..
-#_8596B8: db $90, $93, $90, $95, $94, $91, $00 ; GPGYBR.
-#_8596BF: db $94, $95, $91, $93, $95, $97, $90 ; BYRPYTG
+|859678| db $0B ; 11 rows
+|859679| db $90, $00, $00, $00, $00, $00, $00 ; G......
+|859680| db $95, $97, $00, $00, $00, $00, $00 ; YT.....
+|859687| db $94, $94, $00, $00, $00, $00, $00 ; BB.....
+|85968E| db $90, $97, $95, $00, $00, $00, $00 ; GTY....
+|859695| db $95, $93, $93, $00, $00, $00, $00 ; YPP....
+|85969C| db $93, $97, $93, $94, $00, $00, $00 ; PTPB...
+|8596A3| db $90, $91, $97, $95, $00, $00, $00 ; GRTY...
+|8596AA| db $91, $94, $91, $94, $93, $00, $00 ; RBRBP..
+|8596B1| db $95, $97, $97, $91, $91, $00, $00 ; YTTRR..
+|8596B8| db $90, $93, $90, $95, $94, $91, $00 ; GPGYBR.
+|8596BF| db $94, $95, $91, $93, $95, $97, $90 ; BYRPYTG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData96C6:
-#_8596C6: db $08 ; 8 rows
-#_8596C7: db $90, $00, $00, $95, $00, $00, $91 ; G..Y..R
-#_8596CE: db $91, $00, $00, $94, $00, $00, $95 ; R..B..Y
-#_8596D5: db $94, $00, $90, $93, $94, $00, $94 ; B.GPB.B
-#_8596DC: db $93, $00, $91, $90, $94, $00, $95 ; P.RGB.Y
-#_8596E3: db $97, $90, $95, $94, $97, $91, $90 ; TGYBTRG
-#_8596EA: db $93, $94, $91, $97, $95, $93, $97 ; PBRTYPT
-#_8596F1: db $97, $93, $95, $95, $90, $94, $91 ; TPYYGBR
-#_8596F8: db $97, $91, $90, $93, $97, $93, $90 ; TRGPTPG
+|8596C6| db $08 ; 8 rows
+|8596C7| db $90, $00, $00, $95, $00, $00, $91 ; G..Y..R
+|8596CE| db $91, $00, $00, $94, $00, $00, $95 ; R..B..Y
+|8596D5| db $94, $00, $90, $93, $94, $00, $94 ; B.GPB.B
+|8596DC| db $93, $00, $91, $90, $94, $00, $95 ; P.RGB.Y
+|8596E3| db $97, $90, $95, $94, $97, $91, $90 ; TGYBTRG
+|8596EA| db $93, $94, $91, $97, $95, $93, $97 ; PBRTYPT
+|8596F1| db $97, $93, $95, $95, $90, $94, $91 ; TPYYGBR
+|8596F8| db $97, $91, $90, $93, $97, $93, $90 ; TRGPTPG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData96FF:
-#_8596FF: db $06 ; 6 rows
-#_859700: db $93, $95, $95, $93, $91, $94, $90 ; PYYPRBG
-#_859707: db $94, $92, $91, $95, $94, $91, $92 ; BWRYBRW
-#_85970E: db $92, $94, $95, $90, $93, $92, $95 ; WBYGPWY
-#_859715: db $95, $90, $94, $92, $95, $92, $95 ; YGBWYWY
-#_85971C: db $93, $93, $90, $94, $91, $95, $93 ; PPGBRYP
-#_859723: db $90, $95, $91, $94, $95, $91, $90 ; GYRBYRG
+|8596FF| db $06 ; 6 rows
+|859700| db $93, $95, $95, $93, $91, $94, $90 ; PYYPRBG
+|859707| db $94, $92, $91, $95, $94, $91, $92 ; BWRYBRW
+|85970E| db $92, $94, $95, $90, $93, $92, $95 ; WBYGPWY
+|859715| db $95, $90, $94, $92, $95, $92, $95 ; YGBWYWY
+|85971C| db $93, $93, $90, $94, $91, $95, $93 ; PPGBRYP
+|859723| db $90, $95, $91, $94, $95, $91, $90 ; GYRBYRG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData972A:
-#_85972A: db $06 ; 6 rows
-#_85972B: db $93, $92, $94, $91, $95, $93, $93 ; PWBRYPP
-#_859732: db $90, $94, $90, $95, $91, $95, $92 ; GBGYRYW
-#_859739: db $92, $95, $91, $90, $94, $93, $94 ; WYRGBPB
-#_859740: db $92, $92, $95, $94, $90, $95, $94 ; WWYBGYB
-#_859747: db $94, $93, $91, $90, $92, $91, $90 ; BPRGWRG
-#_85974E: db $91, $94, $91, $94, $95, $93, $94 ; RBRBYPB
+|85972A| db $06 ; 6 rows
+|85972B| db $93, $92, $94, $91, $95, $93, $93 ; PWBRYPP
+|859732| db $90, $94, $90, $95, $91, $95, $92 ; GBGYRYW
+|859739| db $92, $95, $91, $90, $94, $93, $94 ; WYRGBPB
+|859740| db $92, $92, $95, $94, $90, $95, $94 ; WWYBGYB
+|859747| db $94, $93, $91, $90, $92, $91, $90 ; BPRGWRG
+|85974E| db $91, $94, $91, $94, $95, $93, $94 ; RBRBYPB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9755:
-#_859755: db $09 ; 9 rows
-#_859756: db $93, $00, $00, $00, $00, $00, $90 ; P.....G
-#_85975D: db $97, $00, $00, $00, $00, $90, $95 ; T....GY
-#_859764: db $90, $00, $00, $00, $93, $95, $97 ; G...PYT
-#_85976B: db $94, $00, $00, $93, $90, $95, $93 ; B..PGYP
-#_859772: db $93, $00, $90, $94, $95, $90, $97 ; P.GBYGT
-#_859779: db $97, $93, $94, $93, $97, $93, $90 ; TPBPTPG
-#_859780: db $90, $94, $90, $95, $97, $94, $94 ; GBGYTBB
-#_859787: db $97, $95, $93, $94, $97, $94, $90 ; TYPBTBG
-#_85978E: db $95, $97, $90, $97, $94, $95, $93 ; YTGTBYP
+|859755| db $09 ; 9 rows
+|859756| db $93, $00, $00, $00, $00, $00, $90 ; P.....G
+|85975D| db $97, $00, $00, $00, $00, $90, $95 ; T....GY
+|859764| db $90, $00, $00, $00, $93, $95, $97 ; G...PYT
+|85976B| db $94, $00, $00, $93, $90, $95, $93 ; B..PGYP
+|859772| db $93, $00, $90, $94, $95, $90, $97 ; P.GBYGT
+|859779| db $97, $93, $94, $93, $97, $93, $90 ; TPBPTPG
+|859780| db $90, $94, $90, $95, $97, $94, $94 ; GBGYTBB
+|859787| db $97, $95, $93, $94, $97, $94, $90 ; TYPBTBG
+|85978E| db $95, $97, $90, $97, $94, $95, $93 ; YTGTBYP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9795:
-#_859795: db $09 ; 9 rows
-#_859796: db $93, $00, $00, $00, $00, $00, $94 ; P.....B
-#_85979D: db $91, $97, $00, $00, $00, $00, $91 ; RT....R
-#_8597A4: db $95, $93, $95, $00, $00, $00, $93 ; YPY...P
-#_8597AB: db $93, $91, $91, $93, $00, $00, $97 ; PRRP..T
-#_8597B2: db $97, $95, $93, $97, $95, $00, $91 ; TYPTY.R
-#_8597B9: db $94, $94, $91, $91, $93, $91, $94 ; BBRRPRB
-#_8597C0: db $97, $93, $94, $95, $93, $94, $97 ; TPBYPBT
-#_8597C7: db $93, $91, $97, $95, $94, $97, $94 ; PRTYBTB
-#_8597CE: db $91, $94, $94, $97, $95, $94, $97 ; RBBTYBT
+|859795| db $09 ; 9 rows
+|859796| db $93, $00, $00, $00, $00, $00, $94 ; P.....B
+|85979D| db $91, $97, $00, $00, $00, $00, $91 ; RT....R
+|8597A4| db $95, $93, $95, $00, $00, $00, $93 ; YPY...P
+|8597AB| db $93, $91, $91, $93, $00, $00, $97 ; PRRP..T
+|8597B2| db $97, $95, $93, $97, $95, $00, $91 ; TYPTY.R
+|8597B9| db $94, $94, $91, $91, $93, $91, $94 ; BBRRPRB
+|8597C0| db $97, $93, $94, $95, $93, $94, $97 ; TPBYPBT
+|8597C7| db $93, $91, $97, $95, $94, $97, $94 ; PRTYBTB
+|8597CE| db $91, $94, $94, $97, $95, $94, $97 ; RBBTYBT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData97D5:
-#_8597D5: db $09 ; 9 rows
-#_8597D6: db $92, $93, $00, $00, $00, $94, $97 ; WP...BT
-#_8597DD: db $94, $95, $00, $00, $00, $92, $93 ; BY...WP
-#_8597E4: db $97, $92, $00, $00, $00, $92, $97 ; TW...WT
-#_8597EB: db $95, $93, $00, $00, $00, $93, $95 ; YP...PY
-#_8597F2: db $92, $94, $00, $00, $00, $97, $92 ; WB...TW
-#_8597F9: db $93, $95, $00, $00, $00, $95, $93 ; PY...YP
-#_859800: db $94, $92, $94, $92, $94, $92, $94 ; BWBWBWB
-#_859807: db $97, $93, $95, $93, $95, $93, $97 ; TPYPYPT
-#_85980E: db $92, $94, $92, $97, $92, $94, $92 ; WBWTWBW
+|8597D5| db $09 ; 9 rows
+|8597D6| db $92, $93, $00, $00, $00, $94, $97 ; WP...BT
+|8597DD| db $94, $95, $00, $00, $00, $92, $93 ; BY...WP
+|8597E4| db $97, $92, $00, $00, $00, $92, $97 ; TW...WT
+|8597EB| db $95, $93, $00, $00, $00, $93, $95 ; YP...PY
+|8597F2| db $92, $94, $00, $00, $00, $97, $92 ; WB...TW
+|8597F9| db $93, $95, $00, $00, $00, $95, $93 ; PY...YP
+|859800| db $94, $92, $94, $92, $94, $92, $94 ; BWBWBWB
+|859807| db $97, $93, $95, $93, $95, $93, $97 ; TPYPYPT
+|85980E| db $92, $94, $92, $97, $92, $94, $92 ; WBWTWBW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9815:
-#_859815: db $09 ; 9 rows
-#_859816: db $92, $93, $00, $92, $95, $93, $00 ; WP.WYP.
-#_85981D: db $97, $95, $00, $93, $94, $95, $00 ; TY.PBY.
-#_859824: db $92, $94, $00, $97, $92, $97, $00 ; WB.TWT.
-#_85982B: db $93, $92, $00, $92, $93, $92, $00 ; PW.WPW.
-#_859832: db $95, $93, $00, $93, $97, $93, $00 ; YP.PTP.
-#_859839: db $94, $95, $00, $94, $92, $94, $00 ; BY.BWB.
-#_859840: db $92, $93, $00, $97, $93, $95, $00 ; WP.TPY.
-#_859847: db $94, $92, $00, $92, $97, $92, $00 ; BW.WTW.
-#_85984E: db $93, $97, $00, $93, $95, $94, $00 ; PT.PYB.
+|859815| db $09 ; 9 rows
+|859816| db $92, $93, $00, $92, $95, $93, $00 ; WP.WYP.
+|85981D| db $97, $95, $00, $93, $94, $95, $00 ; TY.PBY.
+|859824| db $92, $94, $00, $97, $92, $97, $00 ; WB.TWT.
+|85982B| db $93, $92, $00, $92, $93, $92, $00 ; PW.WPW.
+|859832| db $95, $93, $00, $93, $97, $93, $00 ; YP.PTP.
+|859839| db $94, $95, $00, $94, $92, $94, $00 ; BY.BWB.
+|859840| db $92, $93, $00, $97, $93, $95, $00 ; WP.TPY.
+|859847| db $94, $92, $00, $92, $97, $92, $00 ; BW.WTW.
+|85984E| db $93, $97, $00, $93, $95, $94, $00 ; PT.PYB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9855:
-#_859855: db $08 ; 8 rows
-#_859856: db $97, $94, $95, $93, $94, $91, $93 ; TBYPBRP
-#_85985D: db $91, $93, $93, $97, $95, $90, $97 ; RPPTYGT
-#_859864: db $94, $95, $94, $90, $95, $94, $93 ; BYBGYBP
-#_85986B: db $95, $90, $91, $97, $97, $93, $91 ; YGRTTPR
-#_859872: db $91, $93, $95, $93, $90, $93, $97 ; RPYPGPT
-#_859879: db $90, $91, $97, $91, $94, $91, $90 ; GRTRBRG
-#_859880: db $93, $94, $90, $97, $95, $94, $97 ; PBGTYBT
-#_859887: db $95, $90, $95, $94, $91, $90, $94 ; YGYBRGB
+|859855| db $08 ; 8 rows
+|859856| db $97, $94, $95, $93, $94, $91, $93 ; TBYPBRP
+|85985D| db $91, $93, $93, $97, $95, $90, $97 ; RPPTYGT
+|859864| db $94, $95, $94, $90, $95, $94, $93 ; BYBGYBP
+|85986B| db $95, $90, $91, $97, $97, $93, $91 ; YGRTTPR
+|859872| db $91, $93, $95, $93, $90, $93, $97 ; RPYPGPT
+|859879| db $90, $91, $97, $91, $94, $91, $90 ; GRTRBRG
+|859880| db $93, $94, $90, $97, $95, $94, $97 ; PBGTYBT
+|859887| db $95, $90, $95, $94, $91, $90, $94 ; YGYBRGB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData988E:
-#_85988E: db $08 ; 8 rows
-#_85988F: db $91, $97, $90, $95, $93, $93, $90 ; RTGYPPG
-#_859896: db $94, $95, $91, $90, $97, $91, $94 ; BYRGTRB
-#_85989D: db $97, $91, $93, $94, $95, $93, $91 ; TRPBYPR
-#_8598A4: db $93, $90, $91, $95, $97, $94, $90 ; PGRYTBG
-#_8598AB: db $95, $94, $90, $93, $90, $91, $95 ; YBGPGRY
-#_8598B2: db $97, $90, $91, $97, $94, $93, $93 ; TGRTBPP
-#_8598B9: db $94, $95, $93, $95, $95, $90, $94 ; BYPYYGB
-#_8598C0: db $95, $97, $94, $91, $97, $90, $97 ; YTBRTGT
+|85988E| db $08 ; 8 rows
+|85988F| db $91, $97, $90, $95, $93, $93, $90 ; RTGYPPG
+|859896| db $94, $95, $91, $90, $97, $91, $94 ; BYRGTRB
+|85989D| db $97, $91, $93, $94, $95, $93, $91 ; TRPBYPR
+|8598A4| db $93, $90, $91, $95, $97, $94, $90 ; PGRYTBG
+|8598AB| db $95, $94, $90, $93, $90, $91, $95 ; YBGPGRY
+|8598B2| db $97, $90, $91, $97, $94, $93, $93 ; TGRTBPP
+|8598B9| db $94, $95, $93, $95, $95, $90, $94 ; BYPYYGB
+|8598C0| db $95, $97, $94, $91, $97, $90, $97 ; YTBRTGT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData98C7:
-#_8598C7: db $0A ; 10 rows
-#_8598C8: db $95, $00, $00, $00, $00, $00, $91 ; Y.....R
-#_8598CF: db $90, $00, $00, $93, $00, $00, $92 ; G..P..W
-#_8598D6: db $93, $92, $00, $95, $00, $94, $94 ; PW.Y.BB
-#_8598DD: db $90, $91, $00, $90, $00, $95, $93 ; GR.G.YP
-#_8598E4: db $95, $93, $91, $91, $95, $90, $93 ; YPRRYGP
-#_8598EB: db $93, $94, $92, $95, $92, $94, $90 ; PBWYWBG
-#_8598F2: db $90, $94, $93, $90, $94, $92, $94 ; GBPGBWB
-#_8598F9: db $90, $91, $95, $93, $90, $91, $93 ; GRYPGRP
-#_859900: db $92, $93, $95, $91, $92, $93, $91 ; WPYRWPR
-#_859907: db $91, $90, $94, $92, $92, $91, $95 ; RGBWWRY
+|8598C7| db $0A ; 10 rows
+|8598C8| db $95, $00, $00, $00, $00, $00, $91 ; Y.....R
+|8598CF| db $90, $00, $00, $93, $00, $00, $92 ; G..P..W
+|8598D6| db $93, $92, $00, $95, $00, $94, $94 ; PW.Y.BB
+|8598DD| db $90, $91, $00, $90, $00, $95, $93 ; GR.G.YP
+|8598E4| db $95, $93, $91, $91, $95, $90, $93 ; YPRRYGP
+|8598EB| db $93, $94, $92, $95, $92, $94, $90 ; PBWYWBG
+|8598F2| db $90, $94, $93, $90, $94, $92, $94 ; GBPGBWB
+|8598F9| db $90, $91, $95, $93, $90, $91, $93 ; GRYPGRP
+|859900| db $92, $93, $95, $91, $92, $93, $91 ; WPYRWPR
+|859907| db $91, $90, $94, $92, $92, $91, $95 ; RGBWWRY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData990E:
-#_85990E: db $0B ; 11 rows
-#_85990F: db $90, $00, $00, $00, $00, $90, $92 ; G....GW
-#_859916: db $94, $00, $00, $00, $00, $94, $91 ; B....BR
-#_85991D: db $92, $94, $00, $00, $00, $94, $90 ; WB...BG
-#_859924: db $95, $91, $00, $00, $00, $92, $94 ; YR...WB
-#_85992B: db $93, $95, $91, $00, $00, $91, $95 ; PYR..RY
-#_859932: db $90, $94, $92, $00, $00, $90, $93 ; GBW..GP
-#_859939: db $92, $91, $95, $95, $00, $95, $90 ; WRYY.YG
-#_859940: db $91, $90, $93, $92, $00, $94, $91 ; RGPW.BR
-#_859947: db $93, $93, $94, $93, $92, $91, $93 ; PPBPWRP
-#_85994E: db $95, $92, $95, $90, $94, $92, $94 ; YWYGBWB
-#_859955: db $90, $93, $91, $95, $91, $93, $93 ; GPRYRPP
+|85990E| db $0B ; 11 rows
+|85990F| db $90, $00, $00, $00, $00, $90, $92 ; G....GW
+|859916| db $94, $00, $00, $00, $00, $94, $91 ; B....BR
+|85991D| db $92, $94, $00, $00, $00, $94, $90 ; WB...BG
+|859924| db $95, $91, $00, $00, $00, $92, $94 ; YR...WB
+|85992B| db $93, $95, $91, $00, $00, $91, $95 ; PYR..RY
+|859932| db $90, $94, $92, $00, $00, $90, $93 ; GBW..GP
+|859939| db $92, $91, $95, $95, $00, $95, $90 ; WRYY.YG
+|859940| db $91, $90, $93, $92, $00, $94, $91 ; RGPW.BR
+|859947| db $93, $93, $94, $93, $92, $91, $93 ; PPBPWRP
+|85994E| db $95, $92, $95, $90, $94, $92, $94 ; YWYGBWB
+|859955| db $90, $93, $91, $95, $91, $93, $93 ; GPRYRPP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData995C:
-#_85995C: db $0B ; 11 rows
-#_85995D: db $90, $00, $00, $00, $00, $00, $94 ; G.....B
-#_859964: db $92, $00, $00, $00, $00, $00, $95 ; W.....Y
-#_85996B: db $90, $91, $00, $00, $00, $92, $94 ; GR...WB
-#_859972: db $92, $93, $00, $91, $00, $94, $95 ; WP.R.BY
-#_859979: db $90, $91, $94, $92, $90, $92, $94 ; GRBWGWB
-#_859980: db $92, $93, $95, $91, $93, $94, $95 ; WPYRPBY
-#_859987: db $90, $91, $94, $92, $90, $92, $94 ; GRBWGWB
-#_85998E: db $92, $93, $95, $91, $93, $94, $95 ; WPYRPBY
-#_859995: db $90, $91, $94, $92, $90, $92, $94 ; GRBWGWB
-#_85999C: db $92, $93, $95, $91, $93, $94, $95 ; WPYRPBY
-#_8599A3: db $90, $91, $94, $92, $90, $92, $94 ; GRBWGWB
+|85995C| db $0B ; 11 rows
+|85995D| db $90, $00, $00, $00, $00, $00, $94 ; G.....B
+|859964| db $92, $00, $00, $00, $00, $00, $95 ; W.....Y
+|85996B| db $90, $91, $00, $00, $00, $92, $94 ; GR...WB
+|859972| db $92, $93, $00, $91, $00, $94, $95 ; WP.R.BY
+|859979| db $90, $91, $94, $92, $90, $92, $94 ; GRBWGWB
+|859980| db $92, $93, $95, $91, $93, $94, $95 ; WPYRPBY
+|859987| db $90, $91, $94, $92, $90, $92, $94 ; GRBWGWB
+|85998E| db $92, $93, $95, $91, $93, $94, $95 ; WPYRPBY
+|859995| db $90, $91, $94, $92, $90, $92, $94 ; GRBWGWB
+|85999C| db $92, $93, $95, $91, $93, $94, $95 ; WPYRPBY
+|8599A3| db $90, $91, $94, $92, $90, $92, $94 ; GRBWGWB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData99AA:
-#_8599AA: db $09 ; 9 rows
-#_8599AB: db $97, $91, $94, $90, $95, $97, $93 ; TRBGYTP
-#_8599B2: db $90, $95, $93, $95, $91, $94, $95 ; GYPYRBY
-#_8599B9: db $94, $97, $90, $93, $90, $97, $94 ; BTGPGTB
-#_8599C0: db $95, $91, $97, $90, $97, $91, $95 ; YRTGTRY
-#_8599C7: db $91, $95, $94, $93, $94, $95, $91 ; RYBPBYR
-#_8599CE: db $93, $90, $93, $90, $93, $90, $93 ; PGPGPGP
-#_8599D5: db $91, $95, $94, $93, $94, $95, $91 ; RYBPBYR
-#_8599DC: db $95, $91, $97, $90, $97, $91, $95 ; YRTGTRY
-#_8599E3: db $94, $97, $90, $93, $90, $97, $94 ; BTGPGTB
+|8599AA| db $09 ; 9 rows
+|8599AB| db $97, $91, $94, $90, $95, $97, $93 ; TRBGYTP
+|8599B2| db $90, $95, $93, $95, $91, $94, $95 ; GYPYRBY
+|8599B9| db $94, $97, $90, $93, $90, $97, $94 ; BTGPGTB
+|8599C0| db $95, $91, $97, $90, $97, $91, $95 ; YRTGTRY
+|8599C7| db $91, $95, $94, $93, $94, $95, $91 ; RYBPBYR
+|8599CE| db $93, $90, $93, $90, $93, $90, $93 ; PGPGPGP
+|8599D5| db $91, $95, $94, $93, $94, $95, $91 ; RYBPBYR
+|8599DC| db $95, $91, $97, $90, $97, $91, $95 ; YRTGTRY
+|8599E3| db $94, $97, $90, $93, $90, $97, $94 ; BTGPGTB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData99EA:
-#_8599EA: db $07 ; 7 rows
-#_8599EB: db $00, $00, $00, $95, $00, $00, $00 ; ...Y...
-#_8599F2: db $00, $91, $00, $92, $00, $97, $00 ; .R.W.T.
-#_8599F9: db $00, $90, $00, $93, $00, $94, $00 ; .G.P.B.
-#_859A00: db $91, $94, $92, $95, $90, $95, $93 ; RBWYGYP
-#_859A07: db $90, $95, $97, $93, $97, $91, $92 ; GYTPTRW
-#_859A0E: db $97, $93, $90, $94, $95, $93, $94 ; TPGBYPB
-#_859A15: db $92, $94, $91, $97, $92, $90, $91 ; WBRTWGR
+|8599EA| db $07 ; 7 rows
+|8599EB| db $00, $00, $00, $95, $00, $00, $00 ; ...Y...
+|8599F2| db $00, $91, $00, $92, $00, $97, $00 ; .R.W.T.
+|8599F9| db $00, $90, $00, $93, $00, $94, $00 ; .G.P.B.
+|859A00| db $91, $94, $92, $95, $90, $95, $93 ; RBWYGYP
+|859A07| db $90, $95, $97, $93, $97, $91, $92 ; GYTPTRW
+|859A0E| db $97, $93, $90, $94, $95, $93, $94 ; TPGBYPB
+|859A15| db $92, $94, $91, $97, $92, $90, $91 ; WBRTWGR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9A1C:
-#_859A1C: db $07 ; 7 rows
-#_859A1D: db $00, $00, $95, $00, $97, $00, $00 ; ..Y.T..
-#_859A24: db $00, $00, $92, $00, $91, $00, $00 ; ..W.R..
-#_859A2B: db $00, $94, $90, $00, $94, $93, $00 ; .BG.BP.
-#_859A32: db $93, $91, $93, $91, $97, $92, $93 ; PRPRTWP
-#_859A39: db $97, $90, $90, $94, $95, $95, $92 ; TGGBYYW
-#_859A40: db $97, $92, $95, $92, $94, $97, $90 ; TWYWBTG
-#_859A47: db $94, $93, $94, $91, $90, $91, $95 ; BPBRGRY
+|859A1C| db $07 ; 7 rows
+|859A1D| db $00, $00, $95, $00, $97, $00, $00 ; ..Y.T..
+|859A24| db $00, $00, $92, $00, $91, $00, $00 ; ..W.R..
+|859A2B| db $00, $94, $90, $00, $94, $93, $00 ; .BG.BP.
+|859A32| db $93, $91, $93, $91, $97, $92, $93 ; PRPRTWP
+|859A39| db $97, $90, $90, $94, $95, $95, $92 ; TGGBYYW
+|859A40| db $97, $92, $95, $92, $94, $97, $90 ; TWYWBTG
+|859A47| db $94, $93, $94, $91, $90, $91, $95 ; BPBRGRY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9A4E:
-#_859A4E: db $0B ; 11 rows
-#_859A4F: db $90, $00, $00, $00, $00, $95, $00 ; G....Y.
-#_859A56: db $92, $00, $00, $94, $00, $94, $00 ; W..B.B.
-#_859A5D: db $95, $00, $00, $91, $00, $93, $00 ; Y..R.P.
-#_859A64: db $92, $00, $00, $93, $00, $97, $00 ; W..P.T.
-#_859A6B: db $95, $00, $00, $97, $00, $91, $00 ; Y..T.R.
-#_859A72: db $97, $00, $00, $90, $00, $97, $00 ; T..G.T.
-#_859A79: db $94, $00, $00, $92, $00, $95, $00 ; B..W.Y.
-#_859A80: db $91, $00, $93, $90, $91, $90, $00 ; R.PGRG.
-#_859A87: db $97, $00, $94, $95, $94, $92, $00 ; T.BYBW.
-#_859A8E: db $93, $00, $91, $92, $93, $90, $00 ; P.RWPG.
-#_859A95: db $97, $93, $90, $95, $94, $91, $93 ; TPGYBRP
+|859A4E| db $0B ; 11 rows
+|859A4F| db $90, $00, $00, $00, $00, $95, $00 ; G....Y.
+|859A56| db $92, $00, $00, $94, $00, $94, $00 ; W..B.B.
+|859A5D| db $95, $00, $00, $91, $00, $93, $00 ; Y..R.P.
+|859A64| db $92, $00, $00, $93, $00, $97, $00 ; W..P.T.
+|859A6B| db $95, $00, $00, $97, $00, $91, $00 ; Y..T.R.
+|859A72| db $97, $00, $00, $90, $00, $97, $00 ; T..G.T.
+|859A79| db $94, $00, $00, $92, $00, $95, $00 ; B..W.Y.
+|859A80| db $91, $00, $93, $90, $91, $90, $00 ; R.PGRG.
+|859A87| db $97, $00, $94, $95, $94, $92, $00 ; T.BYBW.
+|859A8E| db $93, $00, $91, $92, $93, $90, $00 ; P.RWPG.
+|859A95| db $97, $93, $90, $95, $94, $91, $93 ; TPGYBRP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9A9C:
-#_859A9C: db $0A ; 10 rows
-#_859A9D: db $00, $95, $00, $97, $93, $00, $00 ; .Y.TP..
-#_859AA4: db $00, $97, $00, $91, $92, $00, $00 ; .T.RW..
-#_859AAB: db $00, $94, $00, $97, $93, $00, $00 ; .B.TP..
-#_859AB2: db $00, $95, $00, $91, $90, $00, $00 ; .Y.RG..
-#_859AB9: db $00, $91, $00, $97, $95, $00, $00 ; .R.TY..
-#_859AC0: db $00, $90, $00, $92, $93, $00, $00 ; .G.WP..
-#_859AC7: db $00, $94, $00, $92, $91, $00, $00 ; .B.WR..
-#_859ACE: db $97, $93, $94, $94, $95, $92, $97 ; TPBBYWT
-#_859AD5: db $92, $90, $91, $95, $90, $93, $93 ; WGRYGPP
-#_859ADC: db $94, $92, $90, $97, $94, $91, $95 ; BWGTBRY
+|859A9C| db $0A ; 10 rows
+|859A9D| db $00, $95, $00, $97, $93, $00, $00 ; .Y.TP..
+|859AA4| db $00, $97, $00, $91, $92, $00, $00 ; .T.RW..
+|859AAB| db $00, $94, $00, $97, $93, $00, $00 ; .B.TP..
+|859AB2| db $00, $95, $00, $91, $90, $00, $00 ; .Y.RG..
+|859AB9| db $00, $91, $00, $97, $95, $00, $00 ; .R.TY..
+|859AC0| db $00, $90, $00, $92, $93, $00, $00 ; .G.WP..
+|859AC7| db $00, $94, $00, $92, $91, $00, $00 ; .B.WR..
+|859ACE| db $97, $93, $94, $94, $95, $92, $97 ; TPBBYWT
+|859AD5| db $92, $90, $91, $95, $90, $93, $93 ; WGRYGPP
+|859ADC| db $94, $92, $90, $97, $94, $91, $95 ; BWGTBRY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9AE3:
-#_859AE3: db $09 ; 9 rows
-#_859AE4: db $00, $00, $93, $00, $92, $00, $00 ; ..P.W..
-#_859AEB: db $00, $00, $91, $00, $94, $00, $00 ; ..R.B..
-#_859AF2: db $00, $94, $97, $00, $90, $93, $00 ; .BT.GP.
-#_859AF9: db $93, $95, $91, $00, $91, $97, $92 ; PYR.RTW
-#_859B00: db $95, $90, $92, $93, $97, $90, $94 ; YGWPTGB
-#_859B07: db $97, $93, $94, $90, $91, $95, $95 ; TPBGRYY
-#_859B0E: db $92, $91, $93, $92, $95, $91, $90 ; WRPWYRG
-#_859B15: db $90, $97, $94, $94, $97, $92, $95 ; GTBBTWY
-#_859B1C: db $92, $93, $95, $90, $94, $97, $97 ; WPYGBTT
+|859AE3| db $09 ; 9 rows
+|859AE4| db $00, $00, $93, $00, $92, $00, $00 ; ..P.W..
+|859AEB| db $00, $00, $91, $00, $94, $00, $00 ; ..R.B..
+|859AF2| db $00, $94, $97, $00, $90, $93, $00 ; .BT.GP.
+|859AF9| db $93, $95, $91, $00, $91, $97, $92 ; PYR.RTW
+|859B00| db $95, $90, $92, $93, $97, $90, $94 ; YGWPTGB
+|859B07| db $97, $93, $94, $90, $91, $95, $95 ; TPBGRYY
+|859B0E| db $92, $91, $93, $92, $95, $91, $90 ; WRPWYRG
+|859B15| db $90, $97, $94, $94, $97, $92, $95 ; GTBBTWY
+|859B1C| db $92, $93, $95, $90, $94, $97, $97 ; WPYGBTT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9B23:
-#_859B23: db $09 ; 9 rows
-#_859B24: db $00, $95, $91, $00, $00, $91, $00 ; .YR..R.
-#_859B2B: db $94, $97, $92, $97, $00, $95, $93 ; BTWT.YP
-#_859B32: db $95, $90, $95, $91, $00, $92, $97 ; YGYR.WT
-#_859B39: db $90, $97, $91, $94, $00, $93, $94 ; GTRB.PB
-#_859B40: db $94, $93, $95, $97, $00, $92, $90 ; BPYT.WG
-#_859B47: db $92, $92, $91, $90, $00, $93, $94 ; WWRG.PB
-#_859B4E: db $91, $90, $94, $93, $00, $90, $93 ; RGBP.GP
-#_859B55: db $93, $95, $95, $90, $00, $92, $93 ; PYYG.WP
-#_859B5C: db $94, $97, $92, $97, $95, $90, $91 ; BTWTYGR
+|859B23| db $09 ; 9 rows
+|859B24| db $00, $95, $91, $00, $00, $91, $00 ; .YR..R.
+|859B2B| db $94, $97, $92, $97, $00, $95, $93 ; BTWT.YP
+|859B32| db $95, $90, $95, $91, $00, $92, $97 ; YGYR.WT
+|859B39| db $90, $97, $91, $94, $00, $93, $94 ; GTRB.PB
+|859B40| db $94, $93, $95, $97, $00, $92, $90 ; BPYT.WG
+|859B47| db $92, $92, $91, $90, $00, $93, $94 ; WWRG.PB
+|859B4E| db $91, $90, $94, $93, $00, $90, $93 ; RGBP.GP
+|859B55| db $93, $95, $95, $90, $00, $92, $93 ; PYYG.WP
+|859B5C| db $94, $97, $92, $97, $95, $90, $91 ; BTWTYGR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9B63:
-#_859B63: db $09 ; 9 rows
-#_859B64: db $95, $00, $00, $00, $00, $00, $96 ; Y.....K
-#_859B6B: db $97, $00, $00, $00, $00, $91, $96 ; T....RK
-#_859B72: db $90, $96, $00, $00, $95, $91, $97 ; GK..YRT
-#_859B79: db $94, $95, $00, $93, $97, $90, $95 ; BY.PTGY
-#_859B80: db $91, $97, $94, $93, $94, $90, $96 ; RTBPBGK
-#_859B87: db $96, $94, $90, $90, $95, $91, $91 ; KBGGYRR
-#_859B8E: db $93, $96, $95, $97, $93, $93, $94 ; PKYTPPB
-#_859B95: db $97, $91, $91, $95, $96, $90, $90 ; TRRYKGG
-#_859B9C: db $95, $94, $97, $93, $93, $94, $96 ; YBTPPBK
+|859B63| db $09 ; 9 rows
+|859B64| db $95, $00, $00, $00, $00, $00, $96 ; Y.....K
+|859B6B| db $97, $00, $00, $00, $00, $91, $96 ; T....RK
+|859B72| db $90, $96, $00, $00, $95, $91, $97 ; GK..YRT
+|859B79| db $94, $95, $00, $93, $97, $90, $95 ; BY.PTGY
+|859B80| db $91, $97, $94, $93, $94, $90, $96 ; RTBPBGK
+|859B87| db $96, $94, $90, $90, $95, $91, $91 ; KBGGYRR
+|859B8E| db $93, $96, $95, $97, $93, $93, $94 ; PKYTPPB
+|859B95| db $97, $91, $91, $95, $96, $90, $90 ; TRRYKGG
+|859B9C| db $95, $94, $97, $93, $93, $94, $96 ; YBTPPBK
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9BA3:
-#_859BA3: db $09 ; 9 rows
-#_859BA4: db $95, $00, $00, $00, $00, $00, $00 ; Y......
-#_859BAB: db $96, $00, $90, $91, $00, $00, $90 ; K.GR..G
-#_859BB2: db $95, $00, $93, $96, $00, $00, $91 ; Y.PK..R
-#_859BB9: db $97, $94, $91, $95, $93, $94, $96 ; TBRYPBK
-#_859BC0: db $94, $96, $97, $90, $96, $93, $91 ; BKTGKPR
-#_859BC7: db $91, $97, $93, $97, $90, $95, $93 ; RTPTGYP
-#_859BCE: db $97, $91, $95, $93, $97, $97, $95 ; TRYPTTY
-#_859BD5: db $93, $96, $90, $96, $91, $94, $90 ; PKGKRBG
-#_859BDC: db $95, $94, $97, $96, $94, $94, $94 ; YBTKBBB
+|859BA3| db $09 ; 9 rows
+|859BA4| db $95, $00, $00, $00, $00, $00, $00 ; Y......
+|859BAB| db $96, $00, $90, $91, $00, $00, $90 ; K.GR..G
+|859BB2| db $95, $00, $93, $96, $00, $00, $91 ; Y.PK..R
+|859BB9| db $97, $94, $91, $95, $93, $94, $96 ; TBRYPBK
+|859BC0| db $94, $96, $97, $90, $96, $93, $91 ; BKTGKPR
+|859BC7| db $91, $97, $93, $97, $90, $95, $93 ; RTPTGYP
+|859BCE| db $97, $91, $95, $93, $97, $97, $95 ; TRYPTTY
+|859BD5| db $93, $96, $90, $96, $91, $94, $90 ; PKGKRBG
+|859BDC| db $95, $94, $97, $96, $94, $94, $94 ; YBTKBBB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9BE3:
-#_859BE3: db $07 ; 7 rows
-#_859BE4: db $92, $97, $97, $95, $94, $95, $91 ; WTTYBYR
-#_859BEB: db $90, $95, $94, $90, $91, $91, $90 ; GYBGRRG
-#_859BF2: db $97, $97, $95, $94, $90, $95, $92 ; TTYBGYW
-#_859BF9: db $91, $94, $92, $92, $94, $95, $94 ; RBWWBYB
-#_859C00: db $91, $90, $92, $95, $91, $97, $90 ; RGWYRTG
-#_859C07: db $92, $92, $94, $95, $94, $90, $92 ; WWBYBGW
-#_859C0E: db $91, $97, $91, $90, $97, $92, $94 ; RTRGTWB
+|859BE3| db $07 ; 7 rows
+|859BE4| db $92, $97, $97, $95, $94, $95, $91 ; WTTYBYR
+|859BEB| db $90, $95, $94, $90, $91, $91, $90 ; GYBGRRG
+|859BF2| db $97, $97, $95, $94, $90, $95, $92 ; TTYBGYW
+|859BF9| db $91, $94, $92, $92, $94, $95, $94 ; RBWWBYB
+|859C00| db $91, $90, $92, $95, $91, $97, $90 ; RGWYRTG
+|859C07| db $92, $92, $94, $95, $94, $90, $92 ; WWBYBGW
+|859C0E| db $91, $97, $91, $90, $97, $92, $94 ; RTRGTWB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9C15:
-#_859C15: db $07 ; 7 rows
-#_859C16: db $91, $91, $94, $90, $92, $95, $97 ; RRBGWYT
-#_859C1D: db $94, $95, $94, $97, $95, $94, $97 ; BYBTYBT
-#_859C24: db $92, $92, $94, $90, $97, $92, $94 ; WWBGTWB
-#_859C2B: db $90, $92, $95, $95, $95, $92, $90 ; GWYYYWG
-#_859C32: db $90, $94, $91, $91, $92, $97, $92 ; GBRRWTW
-#_859C39: db $91, $97, $97, $97, $94, $90, $91 ; RTTTBGR
-#_859C40: db $91, $90, $95, $95, $90, $91, $91 ; RGYYGRR
+|859C15| db $07 ; 7 rows
+|859C16| db $91, $91, $94, $90, $92, $95, $97 ; RRBGWYT
+|859C1D| db $94, $95, $94, $97, $95, $94, $97 ; BYBTYBT
+|859C24| db $92, $92, $94, $90, $97, $92, $94 ; WWBGTWB
+|859C2B| db $90, $92, $95, $95, $95, $92, $90 ; GWYYYWG
+|859C32| db $90, $94, $91, $91, $92, $97, $92 ; GBRRWTW
+|859C39| db $91, $97, $97, $97, $94, $90, $91 ; RTTTBGR
+|859C40| db $91, $90, $95, $95, $90, $91, $91 ; RGYYGRR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9C47:
-#_859C47: db $06 ; 6 rows
-#_859C48: db $96, $97, $93, $97, $93, $96, $93 ; KTPTPKP
-#_859C4F: db $92, $92, $97, $96, $93, $96, $92 ; WWTKPKW
-#_859C56: db $93, $96, $93, $92, $97, $93, $97 ; PKPWTPT
-#_859C5D: db $92, $93, $96, $97, $92, $97, $93 ; WPKTWTP
-#_859C64: db $96, $93, $92, $97, $93, $97, $92 ; KPWTPTW
-#_859C6B: db $97, $92, $96, $97, $92, $96, $96 ; TWKTWKK
+|859C47| db $06 ; 6 rows
+|859C48| db $96, $97, $93, $97, $93, $96, $93 ; KTPTPKP
+|859C4F| db $92, $92, $97, $96, $93, $96, $92 ; WWTKPKW
+|859C56| db $93, $96, $93, $92, $97, $93, $97 ; PKPWTPT
+|859C5D| db $92, $93, $96, $97, $92, $97, $93 ; WPKTWTP
+|859C64| db $96, $93, $92, $97, $93, $97, $92 ; KPWTPTW
+|859C6B| db $97, $92, $96, $97, $92, $96, $96 ; TWKTWKK
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9C72:
-#_859C72: db $06 ; 6 rows
-#_859C73: db $93, $96, $92, $92, $93, $92, $97 ; PKWWPWT
-#_859C7A: db $96, $97, $97, $93, $97, $97, $92 ; KTTPTTW
-#_859C81: db $96, $93, $92, $96, $93, $92, $96 ; KPWKPWK
-#_859C88: db $96, $97, $93, $97, $92, $96, $93 ; KTPTWKP
-#_859C8F: db $92, $92, $96, $93, $96, $97, $92 ; WWKPKTW
-#_859C96: db $93, $97, $93, $96, $92, $92, $97 ; PTPKWWT
+|859C72| db $06 ; 6 rows
+|859C73| db $93, $96, $92, $92, $93, $92, $97 ; PKWWPWT
+|859C7A| db $96, $97, $97, $93, $97, $97, $92 ; KTTPTTW
+|859C81| db $96, $93, $92, $96, $93, $92, $96 ; KPWKPWK
+|859C88| db $96, $97, $93, $97, $92, $96, $93 ; KTPTWKP
+|859C8F| db $92, $92, $96, $93, $96, $97, $92 ; WWKPKTW
+|859C96| db $93, $97, $93, $96, $92, $92, $97 ; PTPKWWT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9C9D:
-#_859C9D: db $0B ; 11 rows
-#_859C9E: db $93, $00, $00, $00, $00, $00, $00 ; P......
-#_859CA5: db $90, $94, $00, $00, $00, $00, $00 ; GB.....
-#_859CAC: db $91, $95, $97, $00, $00, $00, $00 ; RYT....
-#_859CB3: db $92, $93, $90, $92, $00, $00, $00 ; WPGW...
-#_859CBA: db $90, $94, $91, $95, $93, $00, $00 ; GBRYP..
-#_859CC1: db $95, $92, $93, $97, $91, $92, $00 ; YWPTRW.
-#_859CC8: db $94, $93, $95, $90, $94, $95, $93 ; BPYGBYP
-#_859CCF: db $97, $90, $97, $93, $92, $90, $95 ; TGTPWGY
-#_859CD6: db $97, $91, $92, $97, $91, $94, $91 ; TRWTRBR
-#_859CDD: db $93, $94, $97, $94, $90, $95, $97 ; PBTBGYT
-#_859CE4: db $91, $95, $90, $92, $94, $91, $92 ; RYGWBRW
+|859C9D| db $0B ; 11 rows
+|859C9E| db $93, $00, $00, $00, $00, $00, $00 ; P......
+|859CA5| db $90, $94, $00, $00, $00, $00, $00 ; GB.....
+|859CAC| db $91, $95, $97, $00, $00, $00, $00 ; RYT....
+|859CB3| db $92, $93, $90, $92, $00, $00, $00 ; WPGW...
+|859CBA| db $90, $94, $91, $95, $93, $00, $00 ; GBRYP..
+|859CC1| db $95, $92, $93, $97, $91, $92, $00 ; YWPTRW.
+|859CC8| db $94, $93, $95, $90, $94, $95, $93 ; BPYGBYP
+|859CCF| db $97, $90, $97, $93, $92, $90, $95 ; TGTPWGY
+|859CD6| db $97, $91, $92, $97, $91, $94, $91 ; TRWTRBR
+|859CDD| db $93, $94, $97, $94, $90, $95, $97 ; PBTBGYT
+|859CE4| db $91, $95, $90, $92, $94, $91, $92 ; RYGWBRW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9CEB:
-#_859CEB: db $0B ; 11 rows
-#_859CEC: db $00, $00, $00, $00, $00, $00, $93 ; ......P
-#_859CF3: db $00, $00, $00, $00, $00, $94, $91 ; .....BR
-#_859CFA: db $00, $00, $00, $00, $95, $97, $92 ; ....YTW
-#_859D01: db $00, $00, $00, $93, $92, $90, $95 ; ...PWGY
-#_859D08: db $00, $00, $94, $91, $97, $91, $97 ; ..BRTRT
-#_859D0F: db $00, $90, $93, $92, $95, $97, $92 ; .GPWYTW
-#_859D16: db $91, $92, $95, $94, $90, $93, $94 ; RWYBGPB
-#_859D1D: db $90, $94, $93, $91, $93, $97, $91 ; GBPRPTR
-#_859D24: db $92, $91, $90, $97, $95, $92, $95 ; WRGTYWY
-#_859D2B: db $97, $94, $92, $94, $90, $94, $93 ; TBWBGBP
-#_859D32: db $90, $95, $95, $93, $91, $97, $90 ; GYYPRTG
+|859CEB| db $0B ; 11 rows
+|859CEC| db $00, $00, $00, $00, $00, $00, $93 ; ......P
+|859CF3| db $00, $00, $00, $00, $00, $94, $91 ; .....BR
+|859CFA| db $00, $00, $00, $00, $95, $97, $92 ; ....YTW
+|859D01| db $00, $00, $00, $93, $92, $90, $95 ; ...PWGY
+|859D08| db $00, $00, $94, $91, $97, $91, $97 ; ..BRTRT
+|859D0F| db $00, $90, $93, $92, $95, $97, $92 ; .GPWYTW
+|859D16| db $91, $92, $95, $94, $90, $93, $94 ; RWYBGPB
+|859D1D| db $90, $94, $93, $91, $93, $97, $91 ; GBPRPTR
+|859D24| db $92, $91, $90, $97, $95, $92, $95 ; WRGTYWY
+|859D2B| db $97, $94, $92, $94, $90, $94, $93 ; TBWBGBP
+|859D32| db $90, $95, $95, $93, $91, $97, $90 ; GYYPRTG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9D39:
-#_859D39: db $0A ; 10 rows
-#_859D3A: db $92, $00, $00, $93, $00, $00, $97 ; W..P..T
-#_859D41: db $93, $00, $00, $92, $00, $00, $95 ; P..W..Y
-#_859D48: db $90, $91, $00, $91, $00, $95, $94 ; GR.R.YB
-#_859D4F: db $91, $90, $92, $90, $94, $97, $97 ; RGWGBTT
-#_859D56: db $93, $92, $91, $93, $95, $94, $94 ; PWRPYBB
-#_859D5D: db $90, $91, $93, $92, $97, $95, $95 ; GRPWTYY
-#_859D64: db $92, $92, $90, $93, $94, $97, $94 ; WWGPBTB
-#_859D6B: db $91, $90, $93, $90, $97, $95, $97 ; RGPGTYT
-#_859D72: db $90, $93, $91, $93, $97, $94, $95 ; GPRPTBY
-#_859D79: db $91, $92, $90, $92, $95, $97, $94 ; RWGWYTB
+|859D39| db $0A ; 10 rows
+|859D3A| db $92, $00, $00, $93, $00, $00, $97 ; W..P..T
+|859D41| db $93, $00, $00, $92, $00, $00, $95 ; P..W..Y
+|859D48| db $90, $91, $00, $91, $00, $95, $94 ; GR.R.YB
+|859D4F| db $91, $90, $92, $90, $94, $97, $97 ; RGWGBTT
+|859D56| db $93, $92, $91, $93, $95, $94, $94 ; PWRPYBB
+|859D5D| db $90, $91, $93, $92, $97, $95, $95 ; GRPWTYY
+|859D64| db $92, $92, $90, $93, $94, $97, $94 ; WWGPBTB
+|859D6B| db $91, $90, $93, $90, $97, $95, $97 ; RGPGTYT
+|859D72| db $90, $93, $91, $93, $97, $94, $95 ; GPRPTBY
+|859D79| db $91, $92, $90, $92, $95, $97, $94 ; RWGWYTB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9D80:
-#_859D80: db $0B ; 11 rows
-#_859D81: db $00, $92, $00, $00, $00, $91, $00 ; .W...R.
-#_859D88: db $00, $97, $00, $00, $00, $97, $00 ; .T...T.
-#_859D8F: db $00, $95, $00, $00, $00, $92, $00 ; .Y...W.
-#_859D96: db $91, $94, $97, $00, $92, $94, $97 ; RBT.WBT
-#_859D9D: db $95, $90, $92, $00, $90, $92, $94 ; YGW.GWB
-#_859DA4: db $97, $91, $94, $00, $97, $90, $90 ; TRB.TGG
-#_859DAB: db $90, $95, $92, $00, $94, $95, $97 ; GYW.BYT
-#_859DB2: db $92, $91, $97, $91, $91, $92, $94 ; WRTRRWB
-#_859DB9: db $91, $97, $94, $90, $90, $95, $90 ; RTBGGYG
-#_859DC0: db $94, $91, $97, $92, $92, $94, $95 ; BRTWWBY
-#_859DC7: db $91, $94, $95, $90, $91, $90, $95 ; RBYGRGY
+|859D80| db $0B ; 11 rows
+|859D81| db $00, $92, $00, $00, $00, $91, $00 ; .W...R.
+|859D88| db $00, $97, $00, $00, $00, $97, $00 ; .T...T.
+|859D8F| db $00, $95, $00, $00, $00, $92, $00 ; .Y...W.
+|859D96| db $91, $94, $97, $00, $92, $94, $97 ; RBT.WBT
+|859D9D| db $95, $90, $92, $00, $90, $92, $94 ; YGW.GWB
+|859DA4| db $97, $91, $94, $00, $97, $90, $90 ; TRB.TGG
+|859DAB| db $90, $95, $92, $00, $94, $95, $97 ; GYW.BYT
+|859DB2| db $92, $91, $97, $91, $91, $92, $94 ; WRTRRWB
+|859DB9| db $91, $97, $94, $90, $90, $95, $90 ; RTBGGYG
+|859DC0| db $94, $91, $97, $92, $92, $94, $95 ; BRTWWBY
+|859DC7| db $91, $94, $95, $90, $91, $90, $95 ; RBYGRGY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9DCE:
-#_859DCE: db $09 ; 9 rows
-#_859DCF: db $91, $95, $00, $00, $00, $93, $91 ; RY...PR
-#_859DD6: db $95, $90, $97, $94, $95, $92, $97 ; YGTBYWT
-#_859DDD: db $90, $92, $94, $93, $93, $92, $94 ; GWBPPWB
-#_859DE4: db $97, $93, $91, $93, $97, $92, $90 ; TPRPTWG
-#_859DEB: db $93, $91, $92, $90, $90, $97, $95 ; PRWGGTY
-#_859DF2: db $91, $95, $97, $95, $94, $94, $92 ; RYTYBBW
-#_859DF9: db $90, $94, $93, $92, $92, $91, $93 ; GBPWWRP
-#_859E00: db $95, $97, $92, $97, $91, $95, $97 ; YTWTRYT
-#_859E07: db $90, $91, $90, $95, $91, $94, $94 ; GRGYRBB
+|859DCE| db $09 ; 9 rows
+|859DCF| db $91, $95, $00, $00, $00, $93, $91 ; RY...PR
+|859DD6| db $95, $90, $97, $94, $95, $92, $97 ; YGTBYWT
+|859DDD| db $90, $92, $94, $93, $93, $92, $94 ; GWBPPWB
+|859DE4| db $97, $93, $91, $93, $97, $92, $90 ; TPRPTWG
+|859DEB| db $93, $91, $92, $90, $90, $97, $95 ; PRWGGTY
+|859DF2| db $91, $95, $97, $95, $94, $94, $92 ; RYTYBBW
+|859DF9| db $90, $94, $93, $92, $92, $91, $93 ; GBPWWRP
+|859E00| db $95, $97, $92, $97, $91, $95, $97 ; YTWTRYT
+|859E07| db $90, $91, $90, $95, $91, $94, $94 ; GRGYRBB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9E0E:
-#_859E0E: db $09 ; 9 rows
-#_859E0F: db $91, $97, $94, $97, $92, $95, $94 ; RTBTWYB
-#_859E16: db $97, $93, $92, $93, $91, $91, $94 ; TPWPRRB
-#_859E1D: db $91, $90, $91, $95, $94, $90, $92 ; RGRYBGW
-#_859E24: db $91, $95, $95, $97, $92, $93, $97 ; RYYTWPT
-#_859E2B: db $92, $93, $90, $97, $90, $92, $93 ; WPGTGWP
-#_859E32: db $97, $92, $95, $90, $93, $94, $94 ; TWYGPBB
-#_859E39: db $91, $91, $97, $95, $94, $91, $93 ; RRTYBRP
-#_859E40: db $93, $90, $92, $93, $90, $92, $95 ; PGWPGWY
-#_859E47: db $97, $94, $94, $95, $95, $90, $90 ; TBBYYGG
+|859E0E| db $09 ; 9 rows
+|859E0F| db $91, $97, $94, $97, $92, $95, $94 ; RTBTWYB
+|859E16| db $97, $93, $92, $93, $91, $91, $94 ; TPWPRRB
+|859E1D| db $91, $90, $91, $95, $94, $90, $92 ; RGRYBGW
+|859E24| db $91, $95, $95, $97, $92, $93, $97 ; RYYTWPT
+|859E2B| db $92, $93, $90, $97, $90, $92, $93 ; WPGTGWP
+|859E32| db $97, $92, $95, $90, $93, $94, $94 ; TWYGPBB
+|859E39| db $91, $91, $97, $95, $94, $91, $93 ; RRTYBRP
+|859E40| db $93, $90, $92, $93, $90, $92, $95 ; PGWPGWY
+|859E47| db $97, $94, $94, $95, $95, $90, $90 ; TBBYYGG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9E4E:
-#_859E4E: db $0A ; 10 rows
-#_859E4F: db $97, $93, $00, $91, $00, $94, $91 ; TP.R.BR
-#_859E56: db $95, $95, $00, $92, $00, $97, $94 ; YY.W.TB
-#_859E5D: db $94, $91, $00, $94, $00, $91, $93 ; BR.B.RP
-#_859E64: db $93, $92, $97, $94, $93, $95, $91 ; PWTBPYR
-#_859E6B: db $90, $97, $90, $93, $92, $93, $92 ; GTGPWPW
-#_859E72: db $97, $92, $90, $90, $91, $90, $93 ; TWGGRGP
-#_859E79: db $91, $92, $94, $92, $95, $97, $97 ; RWBWYTT
-#_859E80: db $90, $94, $97, $95, $92, $95, $92 ; GBTYWYW
-#_859E87: db $93, $90, $90, $90, $91, $91, $95 ; PGGGRRY
-#_859E8E: db $93, $97, $95, $95, $94, $94, $90 ; PTYYBBG
+|859E4E| db $0A ; 10 rows
+|859E4F| db $97, $93, $00, $91, $00, $94, $91 ; TP.R.BR
+|859E56| db $95, $95, $00, $92, $00, $97, $94 ; YY.W.TB
+|859E5D| db $94, $91, $00, $94, $00, $91, $93 ; BR.B.RP
+|859E64| db $93, $92, $97, $94, $93, $95, $91 ; PWTBPYR
+|859E6B| db $90, $97, $90, $93, $92, $93, $92 ; GTGPWPW
+|859E72| db $97, $92, $90, $90, $91, $90, $93 ; TWGGRGP
+|859E79| db $91, $92, $94, $92, $95, $97, $97 ; RWBWYTT
+|859E80| db $90, $94, $97, $95, $92, $95, $92 ; GBTYWYW
+|859E87| db $93, $90, $90, $90, $91, $91, $95 ; PGGGRRY
+|859E8E| db $93, $97, $95, $95, $94, $94, $90 ; PTYYBBG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9E95:
-#_859E95: db $0B ; 11 rows
-#_859E96: db $90, $91, $00, $00, $00, $92, $94 ; GR...WB
-#_859E9D: db $97, $97, $00, $92, $00, $95, $97 ; TT.W.YT
-#_859EA4: db $91, $93, $00, $93, $00, $90, $94 ; RP.P.GB
-#_859EAB: db $94, $92, $00, $91, $00, $95, $94 ; BW.R.YB
-#_859EB2: db $93, $94, $00, $90, $00, $93, $92 ; PB.G.PW
-#_859EB9: db $92, $91, $00, $94, $00, $90, $91 ; WR.B.GR
-#_859EC0: db $95, $90, $00, $95, $00, $92, $97 ; YG.Y.WT
-#_859EC7: db $93, $91, $00, $97, $00, $97, $93 ; PR.T.TP
-#_859ECE: db $90, $92, $95, $95, $93, $94, $91 ; GWYYPBR
-#_859ED5: db $97, $94, $91, $90, $91, $92, $90 ; TBRGRWG
-#_859EDC: db $93, $97, $92, $94, $95, $90, $95 ; PTWBYGY
+|859E95| db $0B ; 11 rows
+|859E96| db $90, $91, $00, $00, $00, $92, $94 ; GR...WB
+|859E9D| db $97, $97, $00, $92, $00, $95, $97 ; TT.W.YT
+|859EA4| db $91, $93, $00, $93, $00, $90, $94 ; RP.P.GB
+|859EAB| db $94, $92, $00, $91, $00, $95, $94 ; BW.R.YB
+|859EB2| db $93, $94, $00, $90, $00, $93, $92 ; PB.G.PW
+|859EB9| db $92, $91, $00, $94, $00, $90, $91 ; WR.B.GR
+|859EC0| db $95, $90, $00, $95, $00, $92, $97 ; YG.Y.WT
+|859EC7| db $93, $91, $00, $97, $00, $97, $93 ; PR.T.TP
+|859ECE| db $90, $92, $95, $95, $93, $94, $91 ; GWYYPBR
+|859ED5| db $97, $94, $91, $90, $91, $92, $90 ; TBRGRWG
+|859EDC| db $93, $97, $92, $94, $95, $90, $95 ; PTWBYGY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9EE3:
-#_859EE3: db $0A ; 10 rows
-#_859EE4: db $93, $00, $97, $00, $94, $00, $90 ; P.T.B.G
-#_859EEB: db $93, $00, $97, $00, $94, $00, $90 ; P.T.B.G
-#_859EF2: db $97, $00, $93, $00, $91, $00, $92 ; T.P.R.W
-#_859EF9: db $92, $00, $95, $00, $95, $00, $94 ; W.Y.Y.B
-#_859F00: db $95, $94, $90, $92, $97, $93, $95 ; YBGWTPY
-#_859F07: db $91, $90, $91, $97, $93, $91, $92 ; RGRTPRW
-#_859F0E: db $94, $97, $94, $93, $90, $97, $91 ; BTBPGTR
-#_859F15: db $90, $93, $97, $91, $92, $92, $94 ; GPTRWWB
-#_859F1C: db $97, $95, $93, $95, $95, $94, $97 ; TYPYYBT
-#_859F23: db $90, $94, $92, $92, $91, $91, $93 ; GBWWRRP
+|859EE3| db $0A ; 10 rows
+|859EE4| db $93, $00, $97, $00, $94, $00, $90 ; P.T.B.G
+|859EEB| db $93, $00, $97, $00, $94, $00, $90 ; P.T.B.G
+|859EF2| db $97, $00, $93, $00, $91, $00, $92 ; T.P.R.W
+|859EF9| db $92, $00, $95, $00, $95, $00, $94 ; W.Y.Y.B
+|859F00| db $95, $94, $90, $92, $97, $93, $95 ; YBGWTPY
+|859F07| db $91, $90, $91, $97, $93, $91, $92 ; RGRTPRW
+|859F0E| db $94, $97, $94, $93, $90, $97, $91 ; BTBPGTR
+|859F15| db $90, $93, $97, $91, $92, $92, $94 ; GPTRWWB
+|859F1C| db $97, $95, $93, $95, $95, $94, $97 ; TYPYYBT
+|859F23| db $90, $94, $92, $92, $91, $91, $93 ; GBWWRRP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9F2A:
-#_859F2A: db $0A ; 10 rows
-#_859F2B: db $91, $00, $91, $00, $92, $00, $97 ; R.R.W.T
-#_859F32: db $90, $00, $97, $00, $94, $00, $93 ; G.T.B.P
-#_859F39: db $92, $00, $94, $00, $91, $00, $93 ; W.B.R.P
-#_859F40: db $94, $00, $95, $00, $95, $00, $92 ; B.Y.Y.W
-#_859F47: db $93, $95, $97, $93, $91, $90, $94 ; PYTPRGB
-#_859F4E: db $97, $90, $91, $90, $97, $90, $95 ; TGRGTGY
-#_859F55: db $94, $92, $97, $93, $94, $91, $90 ; BWTPBRG
-#_859F5C: db $95, $97, $90, $92, $93, $92, $95 ; YTGWPWY
-#_859F63: db $93, $94, $91, $93, $92, $94, $90 ; PBRPWBG
-#_859F6A: db $95, $91, $93, $90, $97, $95, $92 ; YRPGTYW
+|859F2A| db $0A ; 10 rows
+|859F2B| db $91, $00, $91, $00, $92, $00, $97 ; R.R.W.T
+|859F32| db $90, $00, $97, $00, $94, $00, $93 ; G.T.B.P
+|859F39| db $92, $00, $94, $00, $91, $00, $93 ; W.B.R.P
+|859F40| db $94, $00, $95, $00, $95, $00, $92 ; B.Y.Y.W
+|859F47| db $93, $95, $97, $93, $91, $90, $94 ; PYTPRGB
+|859F4E| db $97, $90, $91, $90, $97, $90, $95 ; TGRGTGY
+|859F55| db $94, $92, $97, $93, $94, $91, $90 ; BWTPBRG
+|859F5C| db $95, $97, $90, $92, $93, $92, $95 ; YTGWPWY
+|859F63| db $93, $94, $91, $93, $92, $94, $90 ; PBRPWBG
+|859F6A| db $95, $91, $93, $90, $97, $95, $92 ; YRPGTYW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9F71:
-#_859F71: db $0A ; 10 rows
-#_859F72: db $95, $94, $00, $97, $00, $94, $95 ; YB.T.BY
-#_859F79: db $92, $92, $00, $95, $00, $92, $94 ; WW.Y.WB
-#_859F80: db $95, $97, $00, $94, $00, $92, $93 ; YT.B.WP
-#_859F87: db $94, $92, $00, $97, $00, $93, $97 ; BW.T.PT
-#_859F8E: db $92, $93, $00, $93, $00, $97, $95 ; WP.P.TY
-#_859F95: db $92, $93, $00, $92, $00, $94, $92 ; WP.W.BW
-#_859F9C: db $93, $92, $00, $92, $00, $97, $93 ; PW.W.TP
-#_859FA3: db $97, $95, $00, $93, $00, $97, $92 ; TY.P.TW
-#_859FAA: db $94, $95, $94, $93, $94, $93, $94 ; BYBPBPB
-#_859FB1: db $95, $94, $97, $93, $95, $92, $95 ; YBTPYWY
+|859F71| db $0A ; 10 rows
+|859F72| db $95, $94, $00, $97, $00, $94, $95 ; YB.T.BY
+|859F79| db $92, $92, $00, $95, $00, $92, $94 ; WW.Y.WB
+|859F80| db $95, $97, $00, $94, $00, $92, $93 ; YT.B.WP
+|859F87| db $94, $92, $00, $97, $00, $93, $97 ; BW.T.PT
+|859F8E| db $92, $93, $00, $93, $00, $97, $95 ; WP.P.TY
+|859F95| db $92, $93, $00, $92, $00, $94, $92 ; WP.W.BW
+|859F9C| db $93, $92, $00, $92, $00, $97, $93 ; PW.W.TP
+|859FA3| db $97, $95, $00, $93, $00, $97, $92 ; TY.P.TW
+|859FAA| db $94, $95, $94, $93, $94, $93, $94 ; BYBPBPB
+|859FB1| db $95, $94, $97, $93, $95, $92, $95 ; YBTPYWY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9FB8:
-#_859FB8: db $0A ; 10 rows
-#_859FB9: db $93, $00, $95, $97, $94, $00, $93 ; P.YTB.P
-#_859FC0: db $97, $00, $92, $94, $92, $00, $93 ; T.WBW.P
-#_859FC7: db $97, $00, $92, $95, $95, $00, $97 ; T.WYY.T
-#_859FCE: db $94, $00, $93, $93, $97, $00, $94 ; B.PPT.B
-#_859FD5: db $93, $00, $95, $93, $92, $00, $92 ; P.YPW.W
-#_859FDC: db $94, $00, $92, $94, $93, $00, $94 ; B.WBP.B
-#_859FE3: db $92, $00, $94, $93, $94, $00, $95 ; W.BPB.Y
-#_859FEA: db $92, $00, $93, $94, $95, $00, $92 ; W.PBY.W
-#_859FF1: db $92, $95, $97, $97, $97, $93, $92 ; WYTTTPW
-#_859FF8: db $95, $94, $93, $95, $95, $94, $92 ; YBPYYBW
+|859FB8| db $0A ; 10 rows
+|859FB9| db $93, $00, $95, $97, $94, $00, $93 ; P.YTB.P
+|859FC0| db $97, $00, $92, $94, $92, $00, $93 ; T.WBW.P
+|859FC7| db $97, $00, $92, $95, $95, $00, $97 ; T.WYY.T
+|859FCE| db $94, $00, $93, $93, $97, $00, $94 ; B.PPT.B
+|859FD5| db $93, $00, $95, $93, $92, $00, $92 ; P.YPW.W
+|859FDC| db $94, $00, $92, $94, $93, $00, $94 ; B.WBP.B
+|859FE3| db $92, $00, $94, $93, $94, $00, $95 ; W.BPB.Y
+|859FEA| db $92, $00, $93, $94, $95, $00, $92 ; W.PBY.W
+|859FF1| db $92, $95, $97, $97, $97, $93, $92 ; WYTTTPW
+|859FF8| db $95, $94, $93, $95, $95, $94, $92 ; YBPYYBW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelData9FFF:
-#_859FFF: db $08 ; 8 rows
-#_85A000: db $91, $97, $94, $90, $93, $90, $92 ; RTBGPGW
-#_85A007: db $92, $91, $97, $93, $95, $95, $93 ; WRTPYYP
-#_85A00E: db $94, $95, $93, $95, $94, $95, $90 ; BYPYBYG
-#_85A015: db $95, $94, $95, $92, $97, $94, $97 ; YBYWTBT
-#_85A01C: db $92, $94, $92, $95, $91, $97, $90 ; WBWYRTG
-#_85A023: db $97, $94, $97, $97, $95, $91, $90 ; TBTTYRG
-#_85A02A: db $95, $93, $90, $97, $94, $93, $91 ; YPGTBPR
-#_85A031: db $91, $92, $97, $93, $92, $90, $93 ; RWTPWGP
+|859FFF| db $08 ; 8 rows
+|85A000| db $91, $97, $94, $90, $93, $90, $92 ; RTBGPGW
+|85A007| db $92, $91, $97, $93, $95, $95, $93 ; WRTPYYP
+|85A00E| db $94, $95, $93, $95, $94, $95, $90 ; BYPYBYG
+|85A015| db $95, $94, $95, $92, $97, $94, $97 ; YBYWTBT
+|85A01C| db $92, $94, $92, $95, $91, $97, $90 ; WBWYRTG
+|85A023| db $97, $94, $97, $97, $95, $91, $90 ; TBTTYRG
+|85A02A| db $95, $93, $90, $97, $94, $93, $91 ; YPGTBPR
+|85A031| db $91, $92, $97, $93, $92, $90, $93 ; RWTPWGP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA038:
-#_85A038: db $08 ; 8 rows
-#_85A039: db $97, $93, $94, $92, $95, $90, $91 ; TPBWYGR
-#_85A040: db $97, $90, $94, $91, $95, $93, $91 ; TGBRYPR
-#_85A047: db $97, $91, $94, $92, $95, $90, $92 ; TRBWYGW
-#_85A04E: db $90, $93, $92, $91, $92, $91, $92 ; GPWRWRW
-#_85A055: db $93, $94, $91, $97, $95, $93, $90 ; PBRTYPG
-#_85A05C: db $97, $90, $95, $93, $90, $94, $97 ; TGYPGBT
-#_85A063: db $94, $92, $91, $94, $97, $95, $93 ; BWRBTYP
-#_85A06A: db $95, $97, $93, $95, $92, $90, $94 ; YTPYWGB
+|85A038| db $08 ; 8 rows
+|85A039| db $97, $93, $94, $92, $95, $90, $91 ; TPBWYGR
+|85A040| db $97, $90, $94, $91, $95, $93, $91 ; TGBRYPR
+|85A047| db $97, $91, $94, $92, $95, $90, $92 ; TRBWYGW
+|85A04E| db $90, $93, $92, $91, $92, $91, $92 ; GPWRWRW
+|85A055| db $93, $94, $91, $97, $95, $93, $90 ; PBRTYPG
+|85A05C| db $97, $90, $95, $93, $90, $94, $97 ; TGYPGBT
+|85A063| db $94, $92, $91, $94, $97, $95, $93 ; BWRBTYP
+|85A06A| db $95, $97, $93, $95, $92, $90, $94 ; YTPYWGB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA071:
-#_85A071: db $08 ; 8 rows
-#_85A072: db $90, $97, $92, $00, $00, $97, $91 ; GTW..TR
-#_85A079: db $95, $93, $94, $00, $00, $94, $97 ; YPB..BT
-#_85A080: db $91, $92, $97, $94, $97, $90, $95 ; RWTBTGY
-#_85A087: db $94, $93, $93, $95, $94, $95, $91 ; BPPYBYR
-#_85A08E: db $93, $95, $90, $90, $93, $91, $92 ; PYGGPRW
-#_85A095: db $94, $91, $94, $97, $95, $93, $95 ; BRBTYPY
-#_85A09C: db $90, $95, $92, $92, $90, $94, $97 ; GYWWGBT
-#_85A0A3: db $93, $97, $91, $94, $91, $91, $92 ; PTRBRRW
+|85A071| db $08 ; 8 rows
+|85A072| db $90, $97, $92, $00, $00, $97, $91 ; GTW..TR
+|85A079| db $95, $93, $94, $00, $00, $94, $97 ; YPB..BT
+|85A080| db $91, $92, $97, $94, $97, $90, $95 ; RWTBTGY
+|85A087| db $94, $93, $93, $95, $94, $95, $91 ; BPPYBYR
+|85A08E| db $93, $95, $90, $90, $93, $91, $92 ; PYGGPRW
+|85A095| db $94, $91, $94, $97, $95, $93, $95 ; BRBTYPY
+|85A09C| db $90, $95, $92, $92, $90, $94, $97 ; GYWWGBT
+|85A0A3| db $93, $97, $91, $94, $91, $91, $92 ; PTRBRRW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA0AA:
-#_85A0AA: db $09 ; 9 rows
-#_85A0AB: db $00, $00, $92, $00, $95, $00, $00 ; ..W.Y..
-#_85A0B2: db $00, $00, $93, $00, $91, $00, $00 ; ..P.R..
-#_85A0B9: db $90, $95, $91, $97, $95, $94, $92 ; GYRTYBW
-#_85A0C0: db $94, $97, $94, $93, $90, $97, $95 ; BTBPGTY
-#_85A0C7: db $92, $97, $93, $91, $92, $94, $93 ; WTPRWBP
-#_85A0CE: db $93, $95, $90, $97, $95, $92, $97 ; PYGTYWT
-#_85A0D5: db $95, $91, $91, $94, $93, $90, $91 ; YRRBPGR
-#_85A0DC: db $94, $97, $95, $92, $94, $97, $94 ; BTYWBTB
-#_85A0E3: db $90, $90, $94, $97, $93, $95, $95 ; GGBTPYY
+|85A0AA| db $09 ; 9 rows
+|85A0AB| db $00, $00, $92, $00, $95, $00, $00 ; ..W.Y..
+|85A0B2| db $00, $00, $93, $00, $91, $00, $00 ; ..P.R..
+|85A0B9| db $90, $95, $91, $97, $95, $94, $92 ; GYRTYBW
+|85A0C0| db $94, $97, $94, $93, $90, $97, $95 ; BTBPGTY
+|85A0C7| db $92, $97, $93, $91, $92, $94, $93 ; WTPRWBP
+|85A0CE| db $93, $95, $90, $97, $95, $92, $97 ; PYGTYWT
+|85A0D5| db $95, $91, $91, $94, $93, $90, $91 ; YRRBPGR
+|85A0DC| db $94, $97, $95, $92, $94, $97, $94 ; BTYWBTB
+|85A0E3| db $90, $90, $94, $97, $93, $95, $95 ; GGBTPYY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA0EA:
-#_85A0EA: db $09 ; 9 rows
-#_85A0EB: db $90, $97, $93, $94, $90, $95, $91 ; GTPBGYR
-#_85A0F2: db $91, $93, $95, $91, $92, $93, $97 ; RPYRWPT
-#_85A0F9: db $94, $92, $90, $97, $93, $94, $90 ; BWGTPBG
-#_85A100: db $97, $95, $91, $93, $95, $91, $92 ; TYRPYRW
-#_85A107: db $95, $93, $94, $92, $90, $97, $93 ; YPBWGTP
-#_85A10E: db $93, $90, $97, $95, $91, $93, $95 ; PGTYRPY
-#_85A115: db $92, $94, $95, $93, $94, $92, $90 ; WBYPBWG
-#_85A11C: db $90, $91, $93, $90, $97, $95, $91 ; GRPGTYR
-#_85A123: db $91, $93, $92, $94, $95, $93, $94 ; RPWBYPB
+|85A0EA| db $09 ; 9 rows
+|85A0EB| db $90, $97, $93, $94, $90, $95, $91 ; GTPBGYR
+|85A0F2| db $91, $93, $95, $91, $92, $93, $97 ; RPYRWPT
+|85A0F9| db $94, $92, $90, $97, $93, $94, $90 ; BWGTPBG
+|85A100| db $97, $95, $91, $93, $95, $91, $92 ; TYRPYRW
+|85A107| db $95, $93, $94, $92, $90, $97, $93 ; YPBWGTP
+|85A10E| db $93, $90, $97, $95, $91, $93, $95 ; PGTYRPY
+|85A115| db $92, $94, $95, $93, $94, $92, $90 ; WBYPBWG
+|85A11C| db $90, $91, $93, $90, $97, $95, $91 ; GRPGTYR
+|85A123| db $91, $93, $92, $94, $95, $93, $94 ; RPWBYPB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA12A:
-#_85A12A: db $09 ; 9 rows
-#_85A12B: db $97, $94, $92, $90, $92, $93, $90 ; TBWGWPG
-#_85A132: db $95, $90, $93, $91, $92, $95, $92 ; YGPRWYW
-#_85A139: db $94, $97, $97, $94, $93, $94, $93 ; BTTBPBP
-#_85A140: db $92, $93, $91, $91, $97, $95, $92 ; WPRRTYW
-#_85A147: db $95, $97, $93, $90, $90, $91, $94 ; YTPGGRB
-#_85A14E: db $91, $94, $91, $92, $95, $97, $90 ; RBRWYTG
-#_85A155: db $97, $91, $95, $93, $90, $91, $91 ; TRYPGRR
-#_85A15C: db $95, $93, $97, $94, $90, $93, $95 ; YPTBGPY
-#_85A163: db $92, $92, $90, $95, $94, $97, $94 ; WWGYBTB
+|85A12A| db $09 ; 9 rows
+|85A12B| db $97, $94, $92, $90, $92, $93, $90 ; TBWGWPG
+|85A132| db $95, $90, $93, $91, $92, $95, $92 ; YGPRWYW
+|85A139| db $94, $97, $97, $94, $93, $94, $93 ; BTTBPBP
+|85A140| db $92, $93, $91, $91, $97, $95, $92 ; WPRRTYW
+|85A147| db $95, $97, $93, $90, $90, $91, $94 ; YTPGGRB
+|85A14E| db $91, $94, $91, $92, $95, $97, $90 ; RBRWYTG
+|85A155| db $97, $91, $95, $93, $90, $91, $91 ; TRYPGRR
+|85A15C| db $95, $93, $97, $94, $90, $93, $95 ; YPTBGPY
+|85A163| db $92, $92, $90, $95, $94, $97, $94 ; WWGYBTB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA16A:
-#_85A16A: db $0B ; 11 rows
-#_85A16B: db $93, $93, $00, $00, $00, $94, $93 ; PP...BP
-#_85A172: db $90, $94, $00, $00, $00, $92, $91 ; GB...WR
-#_85A179: db $92, $91, $00, $00, $00, $95, $97 ; WR...YT
-#_85A180: db $97, $97, $00, $97, $00, $91, $90 ; TT.T.RG
-#_85A187: db $90, $92, $00, $97, $00, $94, $94 ; GW.T.BB
-#_85A18E: db $93, $90, $00, $95, $00, $90, $95 ; PG.Y.GY
-#_85A195: db $93, $95, $00, $93, $00, $93, $91 ; PY.P.PR
-#_85A19C: db $90, $94, $00, $90, $00, $92, $95 ; GB.G.WY
-#_85A1A3: db $95, $92, $91, $92, $92, $90, $92 ; YWRWWGW
-#_85A1AA: db $94, $91, $93, $91, $95, $97, $97 ; BRPRYTT
-#_85A1B1: db $91, $93, $97, $94, $90, $95, $94 ; RPTBGYB
+|85A16A| db $0B ; 11 rows
+|85A16B| db $93, $93, $00, $00, $00, $94, $93 ; PP...BP
+|85A172| db $90, $94, $00, $00, $00, $92, $91 ; GB...WR
+|85A179| db $92, $91, $00, $00, $00, $95, $97 ; WR...YT
+|85A180| db $97, $97, $00, $97, $00, $91, $90 ; TT.T.RG
+|85A187| db $90, $92, $00, $97, $00, $94, $94 ; GW.T.BB
+|85A18E| db $93, $90, $00, $95, $00, $90, $95 ; PG.Y.GY
+|85A195| db $93, $95, $00, $93, $00, $93, $91 ; PY.P.PR
+|85A19C| db $90, $94, $00, $90, $00, $92, $95 ; GB.G.WY
+|85A1A3| db $95, $92, $91, $92, $92, $90, $92 ; YWRWWGW
+|85A1AA| db $94, $91, $93, $91, $95, $97, $97 ; BRPRYTT
+|85A1B1| db $91, $93, $97, $94, $90, $95, $94 ; RPTBGYB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA1B8:
-#_85A1B8: db $0A ; 10 rows
-#_85A1B9: db $93, $97, $94, $00, $00, $91, $90 ; PTB..RG
-#_85A1C0: db $91, $90, $92, $93, $00, $95, $92 ; RGWP.YW
-#_85A1C7: db $97, $95, $91, $90, $00, $93, $97 ; TYRG.PT
-#_85A1CE: db $92, $93, $97, $94, $00, $90, $94 ; WPTB.GB
-#_85A1D5: db $95, $94, $95, $95, $00, $92, $95 ; YBYY.WY
-#_85A1DC: db $91, $97, $93, $90, $00, $91, $90 ; RTPG.RG
-#_85A1E3: db $90, $92, $91, $97, $00, $94, $95 ; GWRT.BY
-#_85A1EA: db $97, $93, $90, $94, $00, $95, $93 ; TPGB.YP
-#_85A1F1: db $92, $91, $97, $92, $00, $92, $94 ; WRTW.WB
-#_85A1F8: db $94, $90, $93, $95, $00, $97, $91 ; BGPY.TR
+|85A1B8| db $0A ; 10 rows
+|85A1B9| db $93, $97, $94, $00, $00, $91, $90 ; PTB..RG
+|85A1C0| db $91, $90, $92, $93, $00, $95, $92 ; RGWP.YW
+|85A1C7| db $97, $95, $91, $90, $00, $93, $97 ; TYRG.PT
+|85A1CE| db $92, $93, $97, $94, $00, $90, $94 ; WPTB.GB
+|85A1D5| db $95, $94, $95, $95, $00, $92, $95 ; YBYY.WY
+|85A1DC| db $91, $97, $93, $90, $00, $91, $90 ; RTPG.RG
+|85A1E3| db $90, $92, $91, $97, $00, $94, $95 ; GWRT.BY
+|85A1EA| db $97, $93, $90, $94, $00, $95, $93 ; TPGB.YP
+|85A1F1| db $92, $91, $97, $92, $00, $92, $94 ; WRTW.WB
+|85A1F8| db $94, $90, $93, $95, $00, $97, $91 ; BGPY.TR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA1FF:
-#_85A1FF: db $08 ; 8 rows
-#_85A200: db $97, $90, $94, $93, $92, $97, $95 ; TGBPWTY
-#_85A207: db $94, $97, $93, $91, $94, $92, $95 ; BTPRBWY
-#_85A20E: db $95, $91, $92, $90, $91, $93, $97 ; YRWGRPT
-#_85A215: db $91, $92, $94, $95, $90, $97, $92 ; RWBYGTW
-#_85A21C: db $97, $93, $90, $94, $93, $97, $95 ; TPGBPTY
-#_85A223: db $93, $95, $94, $93, $97, $91, $90 ; PYBPTRG
-#_85A22A: db $90, $91, $95, $97, $90, $95, $92 ; GRYTGYW
-#_85A231: db $97, $92, $91, $90, $93, $92, $97 ; TWRGPWT
+|85A1FF| db $08 ; 8 rows
+|85A200| db $97, $90, $94, $93, $92, $97, $95 ; TGBPWTY
+|85A207| db $94, $97, $93, $91, $94, $92, $95 ; BTPRBWY
+|85A20E| db $95, $91, $92, $90, $91, $93, $97 ; YRWGRPT
+|85A215| db $91, $92, $94, $95, $90, $97, $92 ; RWBYGTW
+|85A21C| db $97, $93, $90, $94, $93, $97, $95 ; TPGBPTY
+|85A223| db $93, $95, $94, $93, $97, $91, $90 ; PYBPTRG
+|85A22A| db $90, $91, $95, $97, $90, $95, $92 ; GRYTGYW
+|85A231| db $97, $92, $91, $90, $93, $92, $97 ; TWRGPWT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA238:
-#_85A238: db $08 ; 8 rows
-#_85A239: db $97, $93, $91, $94, $94, $93, $97 ; TPRBBPT
-#_85A240: db $93, $90, $92, $91, $90, $92, $91 ; PGWRGWR
-#_85A247: db $90, $91, $94, $92, $93, $95, $92 ; GRBWPYW
-#_85A24E: db $91, $92, $93, $90, $94, $90, $95 ; RWPGBGY
-#_85A255: db $97, $90, $91, $95, $93, $95, $91 ; TGRYPYR
-#_85A25C: db $95, $94, $93, $90, $97, $94, $97 ; YBPGTBT
-#_85A263: db $95, $91, $95, $92, $94, $97, $95 ; YRYWBTY
-#_85A26A: db $90, $97, $94, $93, $97, $92, $92 ; GTBPTWW
+|85A238| db $08 ; 8 rows
+|85A239| db $97, $93, $91, $94, $94, $93, $97 ; TPRBBPT
+|85A240| db $93, $90, $92, $91, $90, $92, $91 ; PGWRGWR
+|85A247| db $90, $91, $94, $92, $93, $95, $92 ; GRBWPYW
+|85A24E| db $91, $92, $93, $90, $94, $90, $95 ; RWPGBGY
+|85A255| db $97, $90, $91, $95, $93, $95, $91 ; TGRYPYR
+|85A25C| db $95, $94, $93, $90, $97, $94, $97 ; YBPGTBT
+|85A263| db $95, $91, $95, $92, $94, $97, $95 ; YRYWBTY
+|85A26A| db $90, $97, $94, $93, $97, $92, $92 ; GTBPTWW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA271:
-#_85A271: db $0A ; 10 rows
-#_85A272: db $97, $00, $90, $93, $00, $00, $97 ; T.GP..T
-#_85A279: db $90, $00, $91, $97, $00, $00, $90 ; G.RT..G
-#_85A280: db $92, $00, $95, $94, $00, $00, $92 ; W.YB..W
-#_85A287: db $93, $94, $97, $90, $95, $94, $95 ; PBTGYBY
-#_85A28E: db $91, $95, $93, $91, $93, $97, $90 ; RYPRPTG
-#_85A295: db $94, $90, $92, $94, $92, $91, $94 ; BGWBWRB
-#_85A29C: db $92, $94, $95, $97, $95, $95, $93 ; WBYTYYP
-#_85A2A3: db $91, $93, $91, $93, $90, $94, $92 ; RPRPGBW
-#_85A2AA: db $97, $92, $90, $95, $91, $97, $91 ; TWGYRTR
-#_85A2B1: db $93, $95, $94, $92, $93, $92, $90 ; PYBWPWG
+|85A271| db $0A ; 10 rows
+|85A272| db $97, $00, $90, $93, $00, $00, $97 ; T.GP..T
+|85A279| db $90, $00, $91, $97, $00, $00, $90 ; G.RT..G
+|85A280| db $92, $00, $95, $94, $00, $00, $92 ; W.YB..W
+|85A287| db $93, $94, $97, $90, $95, $94, $95 ; PBTGYBY
+|85A28E| db $91, $95, $93, $91, $93, $97, $90 ; RYPRPTG
+|85A295| db $94, $90, $92, $94, $92, $91, $94 ; BGWBWRB
+|85A29C| db $92, $94, $95, $97, $95, $95, $93 ; WBYTYYP
+|85A2A3| db $91, $93, $91, $93, $90, $94, $92 ; RPRPGBW
+|85A2AA| db $97, $92, $90, $95, $91, $97, $91 ; TWGYRTR
+|85A2B1| db $93, $95, $94, $92, $93, $92, $90 ; PYBWPWG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA2B8:
-#_85A2B8: db $0A ; 10 rows
-#_85A2B9: db $90, $91, $00, $94, $97, $00, $95 ; GR.BT.Y
-#_85A2C0: db $92, $93, $00, $92, $90, $00, $91 ; WP.WG.R
-#_85A2C7: db $94, $97, $00, $93, $95, $00, $94 ; BT.PY.B
-#_85A2CE: db $97, $95, $00, $97, $91, $00, $93 ; TY.TR.P
-#_85A2D5: db $90, $92, $00, $93, $95, $00, $92 ; GW.PY.W
-#_85A2DC: db $93, $97, $91, $90, $94, $90, $95 ; PTRGBGY
-#_85A2E3: db $91, $94, $93, $95, $91, $93, $91 ; RBPYRPR
-#_85A2EA: db $95, $92, $90, $97, $90, $97, $94 ; YWGTGTB
-#_85A2F1: db $90, $97, $91, $92, $94, $92, $93 ; GTRWBWP
-#_85A2F8: db $94, $93, $95, $90, $92, $95, $97 ; BPYGWYT
+|85A2B8| db $0A ; 10 rows
+|85A2B9| db $90, $91, $00, $94, $97, $00, $95 ; GR.BT.Y
+|85A2C0| db $92, $93, $00, $92, $90, $00, $91 ; WP.WG.R
+|85A2C7| db $94, $97, $00, $93, $95, $00, $94 ; BT.PY.B
+|85A2CE| db $97, $95, $00, $97, $91, $00, $93 ; TY.TR.P
+|85A2D5| db $90, $92, $00, $93, $95, $00, $92 ; GW.PY.W
+|85A2DC| db $93, $97, $91, $90, $94, $90, $95 ; PTRGBGY
+|85A2E3| db $91, $94, $93, $95, $91, $93, $91 ; RBPYRPR
+|85A2EA| db $95, $92, $90, $97, $90, $97, $94 ; YWGTGTB
+|85A2F1| db $90, $97, $91, $92, $94, $92, $93 ; GTRWBWP
+|85A2F8| db $94, $93, $95, $90, $92, $95, $97 ; BPYGWYT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA2FF:
-#_85A2FF: db $0A ; 10 rows
-#_85A300: db $92, $00, $00, $00, $00, $90, $90 ; W....GG
-#_85A307: db $92, $93, $00, $00, $00, $94, $91 ; WP...BR
-#_85A30E: db $95, $95, $97, $00, $95, $97, $90 ; YYT.YTG
-#_85A315: db $92, $91, $93, $00, $97, $91, $94 ; WRP.TRB
-#_85A31C: db $94, $90, $97, $95, $93, $95, $90 ; BGTYPYG
-#_85A323: db $97, $95, $94, $93, $91, $94, $92 ; TYBPRBW
-#_85A32A: db $95, $92, $91, $94, $92, $90, $95 ; YWRBWGY
-#_85A331: db $92, $93, $97, $90, $97, $93, $91 ; WPTGTPR
-#_85A338: db $90, $95, $93, $91, $94, $90, $92 ; GYPRBGW
-#_85A33F: db $91, $97, $91, $95, $93, $94, $93 ; RTRYPBP
+|85A2FF| db $0A ; 10 rows
+|85A300| db $92, $00, $00, $00, $00, $90, $90 ; W....GG
+|85A307| db $92, $93, $00, $00, $00, $94, $91 ; WP...BR
+|85A30E| db $95, $95, $97, $00, $95, $97, $90 ; YYT.YTG
+|85A315| db $92, $91, $93, $00, $97, $91, $94 ; WRP.TRB
+|85A31C| db $94, $90, $97, $95, $93, $95, $90 ; BGTYPYG
+|85A323| db $97, $95, $94, $93, $91, $94, $92 ; TYBPRBW
+|85A32A| db $95, $92, $91, $94, $92, $90, $95 ; YWRBWGY
+|85A331| db $92, $93, $97, $90, $97, $93, $91 ; WPTGTPR
+|85A338| db $90, $95, $93, $91, $94, $90, $92 ; GYPRBGW
+|85A33F| db $91, $97, $91, $95, $93, $94, $93 ; RTRYPBP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA346:
-#_85A346: db $0A ; 10 rows
-#_85A347: db $93, $90, $93, $00, $00, $00, $91 ; PGP...R
-#_85A34E: db $97, $95, $97, $94, $91, $00, $92 ; TYTBR.W
-#_85A355: db $90, $97, $95, $92, $94, $00, $90 ; GTYWB.G
-#_85A35C: db $93, $93, $90, $95, $93, $00, $97 ; PPGYP.T
-#_85A363: db $94, $92, $94, $97, $91, $00, $90 ; BWBTR.G
-#_85A36A: db $92, $91, $95, $90, $92, $00, $95 ; WRYGW.Y
-#_85A371: db $93, $94, $91, $93, $94, $00, $91 ; PBRPB.R
-#_85A378: db $91, $97, $90, $94, $95, $00, $97 ; RTGBY.T
-#_85A37F: db $97, $94, $92, $91, $92, $91, $90 ; TBWRWRG
-#_85A386: db $93, $95, $92, $90, $95, $97, $93 ; PYWGYTP
+|85A346| db $0A ; 10 rows
+|85A347| db $93, $90, $93, $00, $00, $00, $91 ; PGP...R
+|85A34E| db $97, $95, $97, $94, $91, $00, $92 ; TYTBR.W
+|85A355| db $90, $97, $95, $92, $94, $00, $90 ; GTYWB.G
+|85A35C| db $93, $93, $90, $95, $93, $00, $97 ; PPGYP.T
+|85A363| db $94, $92, $94, $97, $91, $00, $90 ; BWBTR.G
+|85A36A| db $92, $91, $95, $90, $92, $00, $95 ; WRYGW.Y
+|85A371| db $93, $94, $91, $93, $94, $00, $91 ; PBRPB.R
+|85A378| db $91, $97, $90, $94, $95, $00, $97 ; RTGBY.T
+|85A37F| db $97, $94, $92, $91, $92, $91, $90 ; TBWRWRG
+|85A386| db $93, $95, $92, $90, $95, $97, $93 ; PYWGYTP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA38D:
-#_85A38D: db $0B ; 11 rows
-#_85A38E: db $91, $95, $00, $00, $00, $97, $91 ; RY...TR
-#_85A395: db $97, $90, $00, $00, $00, $95, $90 ; TG...YG
-#_85A39C: db $93, $94, $00, $00, $00, $92, $93 ; PB...WP
-#_85A3A3: db $94, $91, $00, $00, $00, $97, $94 ; BR...TB
-#_85A3AA: db $92, $97, $95, $00, $90, $91, $90 ; WTY.GRG
-#_85A3B1: db $92, $93, $97, $95, $94, $92, $93 ; WPTYBWP
-#_85A3B8: db $91, $94, $90, $92, $95, $95, $97 ; RBGWYYT
-#_85A3BF: db $95, $90, $93, $97, $91, $94, $90 ; YGPTRBG
-#_85A3C6: db $90, $92, $93, $92, $95, $93, $92 ; GWPWYPW
-#_85A3CD: db $97, $94, $91, $94, $90, $97, $94 ; TBRBGTB
-#_85A3D4: db $93, $91, $95, $93, $97, $92, $91 ; PRYPTWR
+|85A38D| db $0B ; 11 rows
+|85A38E| db $91, $95, $00, $00, $00, $97, $91 ; RY...TR
+|85A395| db $97, $90, $00, $00, $00, $95, $90 ; TG...YG
+|85A39C| db $93, $94, $00, $00, $00, $92, $93 ; PB...WP
+|85A3A3| db $94, $91, $00, $00, $00, $97, $94 ; BR...TB
+|85A3AA| db $92, $97, $95, $00, $90, $91, $90 ; WTY.GRG
+|85A3B1| db $92, $93, $97, $95, $94, $92, $93 ; WPTYBWP
+|85A3B8| db $91, $94, $90, $92, $95, $95, $97 ; RBGWYYT
+|85A3BF| db $95, $90, $93, $97, $91, $94, $90 ; YGPTRBG
+|85A3C6| db $90, $92, $93, $92, $95, $93, $92 ; GWPWYPW
+|85A3CD| db $97, $94, $91, $94, $90, $97, $94 ; TBRBGTB
+|85A3D4| db $93, $91, $95, $93, $97, $92, $91 ; PRYPTWR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA3DB:
-#_85A3DB: db $0B ; 11 rows
-#_85A3DC: db $92, $91, $00, $00, $95, $92, $93 ; WR..YWP
-#_85A3E3: db $97, $95, $00, $00, $91, $90, $93 ; TY..RGP
-#_85A3EA: db $94, $90, $00, $00, $93, $95, $97 ; BG..PYT
-#_85A3F1: db $91, $92, $94, $00, $97, $94, $92 ; RWB.TBW
-#_85A3F8: db $95, $97, $93, $00, $90, $91, $95 ; YTP.GRY
-#_85A3FF: db $93, $91, $90, $00, $93, $97, $92 ; PRG.PTW
-#_85A406: db $90, $94, $92, $00, $94, $95, $90 ; GBW.BYG
-#_85A40D: db $93, $95, $97, $00, $92, $97, $91 ; PYT.WTR
-#_85A414: db $94, $92, $91, $00, $95, $93, $94 ; BWR.YPB
-#_85A41B: db $97, $90, $93, $00, $91, $90, $97 ; TGP.RGT
-#_85A422: db $91, $95, $94, $00, $92, $94, $90 ; RYB.WBG
+|85A3DB| db $0B ; 11 rows
+|85A3DC| db $92, $91, $00, $00, $95, $92, $93 ; WR..YWP
+|85A3E3| db $97, $95, $00, $00, $91, $90, $93 ; TY..RGP
+|85A3EA| db $94, $90, $00, $00, $93, $95, $97 ; BG..PYT
+|85A3F1| db $91, $92, $94, $00, $97, $94, $92 ; RWB.TBW
+|85A3F8| db $95, $97, $93, $00, $90, $91, $95 ; YTP.GRY
+|85A3FF| db $93, $91, $90, $00, $93, $97, $92 ; PRG.PTW
+|85A406| db $90, $94, $92, $00, $94, $95, $90 ; GBW.BYG
+|85A40D| db $93, $95, $97, $00, $92, $97, $91 ; PYT.WTR
+|85A414| db $94, $92, $91, $00, $95, $93, $94 ; BWR.YPB
+|85A41B| db $97, $90, $93, $00, $91, $90, $97 ; TGP.RGT
+|85A422| db $91, $95, $94, $00, $92, $94, $90 ; RYB.WBG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA429:
-#_85A429: db $0A ; 10 rows
-#_85A42A: db $91, $93, $00, $00, $95, $94, $90 ; RP..YBG
-#_85A431: db $91, $90, $00, $92, $91, $92, $92 ; RG.WRWW
-#_85A438: db $90, $93, $00, $95, $93, $90, $93 ; GP.YPGP
-#_85A43F: db $97, $94, $00, $93, $94, $95, $97 ; TB.PBYT
-#_85A446: db $92, $97, $00, $90, $91, $94, $95 ; WT.GRBY
-#_85A44D: db $90, $95, $94, $97, $91, $97, $92 ; GYBTRTW
-#_85A454: db $94, $92, $92, $93, $97, $95, $90 ; BWWPTYG
-#_85A45B: db $95, $90, $95, $97, $90, $91, $93 ; YGYTGRP
-#_85A462: db $94, $91, $95, $94, $97, $92, $97 ; BRYBTWT
-#_85A469: db $93, $92, $91, $94, $93, $97, $91 ; PWRBPTR
+|85A429| db $0A ; 10 rows
+|85A42A| db $91, $93, $00, $00, $95, $94, $90 ; RP..YBG
+|85A431| db $91, $90, $00, $92, $91, $92, $92 ; RG.WRWW
+|85A438| db $90, $93, $00, $95, $93, $90, $93 ; GP.YPGP
+|85A43F| db $97, $94, $00, $93, $94, $95, $97 ; TB.PBYT
+|85A446| db $92, $97, $00, $90, $91, $94, $95 ; WT.GRBY
+|85A44D| db $90, $95, $94, $97, $91, $97, $92 ; GYBTRTW
+|85A454| db $94, $92, $92, $93, $97, $95, $90 ; BWWPTYG
+|85A45B| db $95, $90, $95, $97, $90, $91, $93 ; YGYTGRP
+|85A462| db $94, $91, $95, $94, $97, $92, $97 ; BRYBTWT
+|85A469| db $93, $92, $91, $94, $93, $97, $91 ; PWRBPTR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA470:
-#_85A470: db $0A ; 10 rows
-#_85A471: db $90, $95, $91, $00, $00, $91, $92 ; GYR..RW
-#_85A478: db $95, $97, $95, $97, $00, $92, $93 ; YTYT.WP
-#_85A47F: db $94, $95, $90, $91, $00, $93, $94 ; BYGR.PB
-#_85A486: db $90, $97, $93, $94, $00, $97, $90 ; GTPB.TG
-#_85A48D: db $95, $92, $91, $92, $00, $91, $95 ; YWRW.RY
-#_85A494: db $97, $91, $93, $90, $91, $93, $95 ; TRPGRPY
-#_85A49B: db $94, $90, $93, $92, $90, $97, $95 ; BGPWGTY
-#_85A4A2: db $93, $92, $97, $94, $97, $92, $93 ; PWTBTWP
-#_85A4A9: db $93, $90, $94, $92, $91, $94, $92 ; PGBWRBW
-#_85A4B0: db $91, $94, $97, $91, $94, $95, $90 ; RBTRBYG
+|85A470| db $0A ; 10 rows
+|85A471| db $90, $95, $91, $00, $00, $91, $92 ; GYR..RW
+|85A478| db $95, $97, $95, $97, $00, $92, $93 ; YTYT.WP
+|85A47F| db $94, $95, $90, $91, $00, $93, $94 ; BYGR.PB
+|85A486| db $90, $97, $93, $94, $00, $97, $90 ; GTPB.TG
+|85A48D| db $95, $92, $91, $92, $00, $91, $95 ; YWRW.RY
+|85A494| db $97, $91, $93, $90, $91, $93, $95 ; TRPGRPY
+|85A49B| db $94, $90, $93, $92, $90, $97, $95 ; BGPWGTY
+|85A4A2| db $93, $92, $97, $94, $97, $92, $93 ; PWTBTWP
+|85A4A9| db $93, $90, $94, $92, $91, $94, $92 ; PGBWRBW
+|85A4B0| db $91, $94, $97, $91, $94, $95, $90 ; RBTRBYG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA4B7:
-#_85A4B7: db $0B ; 11 rows
-#_85A4B8: db $91, $00, $00, $00, $00, $00, $94 ; R.....B
-#_85A4BF: db $91, $00, $97, $00, $93, $00, $92 ; R.T.P.W
-#_85A4C6: db $97, $00, $93, $00, $92, $00, $95 ; T.P.W.Y
-#_85A4CD: db $90, $00, $90, $00, $97, $00, $93 ; G.G.T.P
-#_85A4D4: db $91, $95, $92, $92, $95, $94, $94 ; RYWWYBB
-#_85A4DB: db $95, $97, $90, $94, $94, $95, $92 ; YTGBBYW
-#_85A4E2: db $91, $94, $93, $94, $93, $97, $94 ; RBPBPTB
-#_85A4E9: db $90, $95, $94, $90, $97, $91, $93 ; GYBGTRP
-#_85A4F0: db $94, $97, $91, $93, $95, $90, $91 ; BTRPYGR
-#_85A4F7: db $90, $95, $93, $91, $90, $92, $93 ; GYPRGWP
-#_85A4FE: db $97, $97, $90, $95, $92, $92, $92 ; TTGYWWW
+|85A4B7| db $0B ; 11 rows
+|85A4B8| db $91, $00, $00, $00, $00, $00, $94 ; R.....B
+|85A4BF| db $91, $00, $97, $00, $93, $00, $92 ; R.T.P.W
+|85A4C6| db $97, $00, $93, $00, $92, $00, $95 ; T.P.W.Y
+|85A4CD| db $90, $00, $90, $00, $97, $00, $93 ; G.G.T.P
+|85A4D4| db $91, $95, $92, $92, $95, $94, $94 ; RYWWYBB
+|85A4DB| db $95, $97, $90, $94, $94, $95, $92 ; YTGBBYW
+|85A4E2| db $91, $94, $93, $94, $93, $97, $94 ; RBPBPTB
+|85A4E9| db $90, $95, $94, $90, $97, $91, $93 ; GYBGTRP
+|85A4F0| db $94, $97, $91, $93, $95, $90, $91 ; BTRPYGR
+|85A4F7| db $90, $95, $93, $91, $90, $92, $93 ; GYPRGWP
+|85A4FE| db $97, $97, $90, $95, $92, $92, $92 ; TTGYWWW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA505:
-#_85A505: db $0B ; 11 rows
-#_85A506: db $92, $00, $90, $00, $97, $00, $95 ; W.G.T.Y
-#_85A50D: db $90, $00, $97, $00, $93, $00, $97 ; G.T.P.T
-#_85A514: db $93, $00, $94, $00, $94, $00, $91 ; P.B.B.R
-#_85A51B: db $91, $00, $91, $00, $95, $00, $93 ; R.R.Y.P
-#_85A522: db $90, $92, $94, $95, $94, $95, $97 ; GWBYBYT
-#_85A529: db $92, $93, $95, $92, $90, $97, $95 ; WPYWGTY
-#_85A530: db $91, $90, $94, $93, $94, $90, $93 ; RGBPBGP
-#_85A537: db $91, $97, $91, $97, $92, $91, $91 ; RTRTWRR
-#_85A53E: db $90, $93, $94, $92, $93, $94, $95 ; GPBWPBY
-#_85A545: db $95, $94, $92, $91, $90, $92, $92 ; YBWRGWW
-#_85A54C: db $93, $95, $97, $90, $97, $97, $95 ; PYTGTTY
+|85A505| db $0B ; 11 rows
+|85A506| db $92, $00, $90, $00, $97, $00, $95 ; W.G.T.Y
+|85A50D| db $90, $00, $97, $00, $93, $00, $97 ; G.T.P.T
+|85A514| db $93, $00, $94, $00, $94, $00, $91 ; P.B.B.R
+|85A51B| db $91, $00, $91, $00, $95, $00, $93 ; R.R.Y.P
+|85A522| db $90, $92, $94, $95, $94, $95, $97 ; GWBYBYT
+|85A529| db $92, $93, $95, $92, $90, $97, $95 ; WPYWGTY
+|85A530| db $91, $90, $94, $93, $94, $90, $93 ; RGBPBGP
+|85A537| db $91, $97, $91, $97, $92, $91, $91 ; RTRTWRR
+|85A53E| db $90, $93, $94, $92, $93, $94, $95 ; GPBWPBY
+|85A545| db $95, $94, $92, $91, $90, $92, $92 ; YBWRGWW
+|85A54C| db $93, $95, $97, $90, $97, $97, $95 ; PYTGTTY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA553:
-#_85A553: db $0A ; 10 rows
-#_85A554: db $97, $91, $90, $00, $00, $91, $90 ; TRG..RG
-#_85A55B: db $94, $93, $97, $00, $00, $92, $94 ; BPT..WB
-#_85A562: db $92, $94, $91, $00, $90, $93, $95 ; WBR.GPY
-#_85A569: db $95, $90, $95, $94, $92, $95, $93 ; YGYBWYP
-#_85A570: db $94, $92, $93, $97, $97, $95, $90 ; BWPTTYG
-#_85A577: db $97, $91, $91, $92, $90, $92, $95 ; TRRWGWY
-#_85A57E: db $93, $90, $95, $94, $97, $93, $97 ; PGYBTPT
-#_85A585: db $94, $91, $94, $90, $95, $92, $95 ; BRBGYWY
-#_85A58C: db $97, $97, $92, $93, $93, $94, $94 ; TTWPPBB
-#_85A593: db $91, $93, $94, $92, $90, $91, $91 ; RPBWGRR
+|85A553| db $0A ; 10 rows
+|85A554| db $97, $91, $90, $00, $00, $91, $90 ; TRG..RG
+|85A55B| db $94, $93, $97, $00, $00, $92, $94 ; BPT..WB
+|85A562| db $92, $94, $91, $00, $90, $93, $95 ; WBR.GPY
+|85A569| db $95, $90, $95, $94, $92, $95, $93 ; YGYBWYP
+|85A570| db $94, $92, $93, $97, $97, $95, $90 ; BWPTTYG
+|85A577| db $97, $91, $91, $92, $90, $92, $95 ; TRRWGWY
+|85A57E| db $93, $90, $95, $94, $97, $93, $97 ; PGYBTPT
+|85A585| db $94, $91, $94, $90, $95, $92, $95 ; BRBGYWY
+|85A58C| db $97, $97, $92, $93, $93, $94, $94 ; TTWPPBB
+|85A593| db $91, $93, $94, $92, $90, $91, $91 ; RPBWGRR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA59A:
-#_85A59A: db $0A ; 10 rows
-#_85A59B: db $97, $00, $00, $00, $97, $93, $92 ; T...TPW
-#_85A5A2: db $91, $94, $00, $00, $91, $94, $92 ; RB..RBW
-#_85A5A9: db $91, $90, $97, $95, $93, $95, $93 ; RGTYPYP
-#_85A5B0: db $92, $90, $92, $91, $94, $90, $90 ; WGWRBGG
-#_85A5B7: db $91, $94, $95, $92, $93, $92, $90 ; RBYWPWG
-#_85A5BE: db $95, $95, $93, $93, $91, $95, $92 ; YYPPRYW
-#_85A5C5: db $97, $91, $90, $94, $97, $97, $91 ; TRGBTTR
-#_85A5CC: db $94, $95, $94, $95, $92, $95, $90 ; BYBYWYG
-#_85A5D3: db $92, $91, $93, $90, $94, $93, $94 ; WRPGBPB
-#_85A5DA: db $92, $97, $92, $91, $97, $90, $93 ; WTWRTGP
+|85A59A| db $0A ; 10 rows
+|85A59B| db $97, $00, $00, $00, $97, $93, $92 ; T...TPW
+|85A5A2| db $91, $94, $00, $00, $91, $94, $92 ; RB..RBW
+|85A5A9| db $91, $90, $97, $95, $93, $95, $93 ; RGTYPYP
+|85A5B0| db $92, $90, $92, $91, $94, $90, $90 ; WGWRBGG
+|85A5B7| db $91, $94, $95, $92, $93, $92, $90 ; RBYWPWG
+|85A5BE| db $95, $95, $93, $93, $91, $95, $92 ; YYPPRYW
+|85A5C5| db $97, $91, $90, $94, $97, $97, $91 ; TRGBTTR
+|85A5CC| db $94, $95, $94, $95, $92, $95, $90 ; BYBYWYG
+|85A5D3| db $92, $91, $93, $90, $94, $93, $94 ; WRPGBPB
+|85A5DA| db $92, $97, $92, $91, $97, $90, $93 ; WTWRTGP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA5E1:
-#_85A5E1: db $0B ; 11 rows
-#_85A5E2: db $00, $93, $00, $00, $00, $97, $00 ; .P...T.
-#_85A5E9: db $00, $91, $00, $92, $00, $94, $00 ; .R.W.B.
-#_85A5F0: db $00, $97, $00, $95, $00, $93, $00 ; .T.Y.P.
-#_85A5F7: db $94, $93, $97, $91, $94, $90, $94 ; BPTRBGB
-#_85A5FE: db $93, $92, $90, $95, $90, $97, $97 ; PWGYGTT
-#_85A605: db $92, $91, $94, $93, $92, $91, $90 ; WRBPWRG
-#_85A60C: db $97, $95, $90, $97, $93, $90, $92 ; TYGTPGW
-#_85A613: db $95, $90, $93, $91, $95, $94, $91 ; YGPRYBR
-#_85A61A: db $92, $94, $91, $93, $97, $95, $93 ; WBRPTYP
-#_85A621: db $95, $92, $90, $94, $93, $93, $97 ; YWGBPPT
-#_85A628: db $94, $91, $90, $92, $92, $95, $91 ; BRGWWYR
+|85A5E1| db $0B ; 11 rows
+|85A5E2| db $00, $93, $00, $00, $00, $97, $00 ; .P...T.
+|85A5E9| db $00, $91, $00, $92, $00, $94, $00 ; .R.W.B.
+|85A5F0| db $00, $97, $00, $95, $00, $93, $00 ; .T.Y.P.
+|85A5F7| db $94, $93, $97, $91, $94, $90, $94 ; BPTRBGB
+|85A5FE| db $93, $92, $90, $95, $90, $97, $97 ; PWGYGTT
+|85A605| db $92, $91, $94, $93, $92, $91, $90 ; WRBPWRG
+|85A60C| db $97, $95, $90, $97, $93, $90, $92 ; TYGTPGW
+|85A613| db $95, $90, $93, $91, $95, $94, $91 ; YGPRYBR
+|85A61A| db $92, $94, $91, $93, $97, $95, $93 ; WBRPTYP
+|85A621| db $95, $92, $90, $94, $93, $93, $97 ; YWGBPPT
+|85A628| db $94, $91, $90, $92, $92, $95, $91 ; BRGWWYR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA62F:
-#_85A62F: db $0B ; 11 rows
-#_85A630: db $00, $00, $00, $00, $91, $95, $95 ; ....RYY
-#_85A637: db $00, $90, $92, $90, $94, $91, $90 ; .GWGBRG
-#_85A63E: db $00, $97, $95, $94, $90, $94, $95 ; .TYBGBY
-#_85A645: db $00, $91, $93, $92, $93, $92, $97 ; .RPWPWT
-#_85A64C: db $00, $94, $91, $93, $92, $90, $93 ; .BRPWGP
-#_85A653: db $00, $92, $97, $91, $93, $97, $94 ; .WTRPTB
-#_85A65A: db $00, $95, $90, $95, $94, $95, $90 ; .YGYBYG
-#_85A661: db $00, $97, $91, $94, $95, $92, $93 ; .TRBYWP
-#_85A668: db $00, $94, $93, $90, $97, $93, $90 ; .BPGTPG
-#_85A66F: db $00, $92, $94, $92, $93, $94, $92 ; .WBWPBW
-#_85A676: db $00, $91, $95, $91, $91, $97, $93 ; .RYRRTP
+|85A62F| db $0B ; 11 rows
+|85A630| db $00, $00, $00, $00, $91, $95, $95 ; ....RYY
+|85A637| db $00, $90, $92, $90, $94, $91, $90 ; .GWGBRG
+|85A63E| db $00, $97, $95, $94, $90, $94, $95 ; .TYBGBY
+|85A645| db $00, $91, $93, $92, $93, $92, $97 ; .RPWPWT
+|85A64C| db $00, $94, $91, $93, $92, $90, $93 ; .BRPWGP
+|85A653| db $00, $92, $97, $91, $93, $97, $94 ; .WTRPTB
+|85A65A| db $00, $95, $90, $95, $94, $95, $90 ; .YGYBYG
+|85A661| db $00, $97, $91, $94, $95, $92, $93 ; .TRBYWP
+|85A668| db $00, $94, $93, $90, $97, $93, $90 ; .BPGTPG
+|85A66F| db $00, $92, $94, $92, $93, $94, $92 ; .WBWPBW
+|85A676| db $00, $91, $95, $91, $91, $97, $93 ; .RYRRTP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA67D:
-#_85A67D: db $0B ; 11 rows
-#_85A67E: db $92, $00, $97, $00, $97, $00, $93 ; W.T.T.P
-#_85A685: db $90, $00, $94, $90, $94, $00, $91 ; G.BGB.R
-#_85A68C: db $91, $00, $95, $92, $90, $00, $95 ; R.YWG.Y
-#_85A693: db $92, $00, $97, $93, $97, $00, $93 ; W.TPT.P
-#_85A69A: db $90, $00, $94, $90, $94, $00, $91 ; G.BGB.R
-#_85A6A1: db $91, $00, $95, $92, $90, $00, $95 ; R.YWG.Y
-#_85A6A8: db $92, $93, $97, $93, $97, $92, $93 ; WPTPTWP
-#_85A6AF: db $90, $95, $94, $90, $94, $90, $91 ; GYBGBGR
-#_85A6B6: db $91, $93, $95, $92, $90, $92, $95 ; RPYWGWY
-#_85A6BD: db $92, $95, $97, $93, $97, $90, $93 ; WYTPTGP
-#_85A6C4: db $90, $93, $94, $95, $91, $92, $91 ; GPBYRWR
+|85A67D| db $0B ; 11 rows
+|85A67E| db $92, $00, $97, $00, $97, $00, $93 ; W.T.T.P
+|85A685| db $90, $00, $94, $90, $94, $00, $91 ; G.BGB.R
+|85A68C| db $91, $00, $95, $92, $90, $00, $95 ; R.YWG.Y
+|85A693| db $92, $00, $97, $93, $97, $00, $93 ; W.TPT.P
+|85A69A| db $90, $00, $94, $90, $94, $00, $91 ; G.BGB.R
+|85A6A1| db $91, $00, $95, $92, $90, $00, $95 ; R.YWG.Y
+|85A6A8| db $92, $93, $97, $93, $97, $92, $93 ; WPTPTWP
+|85A6AF| db $90, $95, $94, $90, $94, $90, $91 ; GYBGBGR
+|85A6B6| db $91, $93, $95, $92, $90, $92, $95 ; RPYWGWY
+|85A6BD| db $92, $95, $97, $93, $97, $90, $93 ; WYTPTGP
+|85A6C4| db $90, $93, $94, $95, $91, $92, $91 ; GPBYRWR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA6CB:
-#_85A6CB: db $0B ; 11 rows
-#_85A6CC: db $97, $00, $00, $00, $00, $97, $92 ; T....TW
-#_85A6D3: db $91, $93, $00, $91, $90, $95, $97 ; RP.RGYT
-#_85A6DA: db $90, $94, $00, $94, $91, $97, $93 ; GB.BRTP
-#_85A6E1: db $92, $97, $00, $97, $95, $90, $94 ; WT.TYGB
-#_85A6E8: db $91, $90, $00, $90, $95, $91, $92 ; RG.GYRW
-#_85A6EF: db $94, $95, $00, $92, $94, $93, $95 ; BY.WBPY
-#_85A6F6: db $93, $92, $00, $95, $93, $93, $90 ; PW.YPPG
-#_85A6FD: db $97, $90, $00, $90, $94, $91, $95 ; TG.GBRY
-#_85A704: db $95, $93, $00, $93, $93, $90, $92 ; YP.PPGW
-#_85A70B: db $94, $91, $00, $91, $95, $94, $97 ; BR.RYBT
-#_85A712: db $97, $92, $00, $94, $92, $92, $91 ; TW.BWWR
+|85A6CB| db $0B ; 11 rows
+|85A6CC| db $97, $00, $00, $00, $00, $97, $92 ; T....TW
+|85A6D3| db $91, $93, $00, $91, $90, $95, $97 ; RP.RGYT
+|85A6DA| db $90, $94, $00, $94, $91, $97, $93 ; GB.BRTP
+|85A6E1| db $92, $97, $00, $97, $95, $90, $94 ; WT.TYGB
+|85A6E8| db $91, $90, $00, $90, $95, $91, $92 ; RG.GYRW
+|85A6EF| db $94, $95, $00, $92, $94, $93, $95 ; BY.WBPY
+|85A6F6| db $93, $92, $00, $95, $93, $93, $90 ; PW.YPPG
+|85A6FD| db $97, $90, $00, $90, $94, $91, $95 ; TG.GBRY
+|85A704| db $95, $93, $00, $93, $93, $90, $92 ; YP.PPGW
+|85A70B| db $94, $91, $00, $91, $95, $94, $97 ; BR.RYBT
+|85A712| db $97, $92, $00, $94, $92, $92, $91 ; TW.BWWR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA719:
-#_85A719: db $0A ; 10 rows
-#_85A71A: db $91, $00, $97, $00, $93, $00, $90 ; R.T.P.G
-#_85A721: db $95, $00, $95, $00, $91, $00, $95 ; Y.Y.R.Y
-#_85A728: db $93, $90, $94, $93, $97, $90, $92 ; PGBPTGW
-#_85A72F: db $92, $94, $95, $97, $95, $91, $93 ; WBYTYRP
-#_85A736: db $94, $93, $92, $90, $94, $92, $90 ; BPWGBWG
-#_85A73D: db $93, $90, $91, $94, $97, $91, $94 ; PGRBTRB
-#_85A744: db $91, $93, $97, $95, $95, $97, $95 ; RPTYYTY
-#_85A74B: db $97, $94, $90, $92, $92, $90, $91 ; TBGWWGR
-#_85A752: db $92, $91, $93, $91, $95, $94, $93 ; WRPRYBP
-#_85A759: db $90, $95, $97, $94, $93, $97, $90 ; GYTBPTG
+|85A719| db $0A ; 10 rows
+|85A71A| db $91, $00, $97, $00, $93, $00, $90 ; R.T.P.G
+|85A721| db $95, $00, $95, $00, $91, $00, $95 ; Y.Y.R.Y
+|85A728| db $93, $90, $94, $93, $97, $90, $92 ; PGBPTGW
+|85A72F| db $92, $94, $95, $97, $95, $91, $93 ; WBYTYRP
+|85A736| db $94, $93, $92, $90, $94, $92, $90 ; BPWGBWG
+|85A73D| db $93, $90, $91, $94, $97, $91, $94 ; PGRBTRB
+|85A744| db $91, $93, $97, $95, $95, $97, $95 ; RPTYYTY
+|85A74B| db $97, $94, $90, $92, $92, $90, $91 ; TBGWWGR
+|85A752| db $92, $91, $93, $91, $95, $94, $93 ; WRPRYBP
+|85A759| db $90, $95, $97, $94, $93, $97, $90 ; GYTBPTG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA760:
-#_85A760: db $0A ; 10 rows
-#_85A761: db $00, $97, $00, $00, $95, $00, $91 ; .T..Y.R
-#_85A768: db $00, $91, $93, $90, $97, $00, $90 ; .RPGT.G
-#_85A76F: db $92, $95, $94, $93, $91, $92, $97 ; WYBPRWT
-#_85A776: db $97, $94, $91, $94, $97, $94, $93 ; TBRBTBP
-#_85A77D: db $90, $91, $95, $97, $90, $95, $97 ; GRYTGYT
-#_85A784: db $95, $94, $92, $90, $91, $95, $92 ; YBWGRYW
-#_85A78B: db $97, $93, $94, $92, $92, $90, $94 ; TPBWWGB
-#_85A792: db $93, $91, $90, $95, $90, $93, $91 ; PRGYGPR
-#_85A799: db $95, $97, $93, $93, $95, $90, $90 ; YTPPYGG
-#_85A7A0: db $94, $95, $91, $90, $97, $94, $93 ; BYRGTBP
+|85A760| db $0A ; 10 rows
+|85A761| db $00, $97, $00, $00, $95, $00, $91 ; .T..Y.R
+|85A768| db $00, $91, $93, $90, $97, $00, $90 ; .RPGT.G
+|85A76F| db $92, $95, $94, $93, $91, $92, $97 ; WYBPRWT
+|85A776| db $97, $94, $91, $94, $97, $94, $93 ; TBRBTBP
+|85A77D| db $90, $91, $95, $97, $90, $95, $97 ; GRYTGYT
+|85A784| db $95, $94, $92, $90, $91, $95, $92 ; YBWGRYW
+|85A78B| db $97, $93, $94, $92, $92, $90, $94 ; TPBWWGB
+|85A792| db $93, $91, $90, $95, $90, $93, $91 ; PRGYGPR
+|85A799| db $95, $97, $93, $93, $95, $90, $90 ; YTPPYGG
+|85A7A0| db $94, $95, $91, $90, $97, $94, $93 ; BYRGTBP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA7A7:
-#_85A7A7: db $07 ; 7 rows
-#_85A7A8: db $97, $97, $92, $97, $96, $97, $96 ; TTWTKTK
-#_85A7AF: db $97, $92, $96, $93, $97, $96, $97 ; TWKPTKT
-#_85A7B6: db $92, $97, $93, $92, $97, $93, $96 ; WTPWTPK
-#_85A7BD: db $93, $93, $96, $97, $92, $93, $97 ; PPKTWPT
-#_85A7C4: db $92, $92, $96, $97, $96, $92, $93 ; WWKTKWP
-#_85A7CB: db $92, $96, $96, $92, $97, $96, $93 ; WKKWTKP
-#_85A7D2: db $92, $93, $93, $93, $92, $97, $96 ; WPPPWTK
+|85A7A7| db $07 ; 7 rows
+|85A7A8| db $97, $97, $92, $97, $96, $97, $96 ; TTWTKTK
+|85A7AF| db $97, $92, $96, $93, $97, $96, $97 ; TWKPTKT
+|85A7B6| db $92, $97, $93, $92, $97, $93, $96 ; WTPWTPK
+|85A7BD| db $93, $93, $96, $97, $92, $93, $97 ; PPKTWPT
+|85A7C4| db $92, $92, $96, $97, $96, $92, $93 ; WWKTKWP
+|85A7CB| db $92, $96, $96, $92, $97, $96, $93 ; WKKWTKP
+|85A7D2| db $92, $93, $93, $93, $92, $97, $96 ; WPPPWTK
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA7D9:
-#_85A7D9: db $07 ; 7 rows
-#_85A7DA: db $97, $92, $93, $92, $92, $97, $96 ; TWPWWTK
-#_85A7E1: db $97, $93, $96, $97, $96, $92, $97 ; TPKTKWT
-#_85A7E8: db $96, $96, $97, $97, $97, $96, $92 ; KKTTTKW
-#_85A7EF: db $92, $97, $93, $93, $92, $93, $93 ; WTPPWPP
-#_85A7F6: db $97, $93, $96, $93, $96, $96, $92 ; TPKPKKW
-#_85A7FD: db $92, $96, $92, $92, $97, $93, $93 ; WKWWTPP
-#_85A804: db $92, $97, $97, $93, $93, $96, $96 ; WTTPPKK
+|85A7D9| db $07 ; 7 rows
+|85A7DA| db $97, $92, $93, $92, $92, $97, $96 ; TWPWWTK
+|85A7E1| db $97, $93, $96, $97, $96, $92, $97 ; TPKTKWT
+|85A7E8| db $96, $96, $97, $97, $97, $96, $92 ; KKTTTKW
+|85A7EF| db $92, $97, $93, $93, $92, $93, $93 ; WTPPWPP
+|85A7F6| db $97, $93, $96, $93, $96, $96, $92 ; TPKPKKW
+|85A7FD| db $92, $96, $92, $92, $97, $93, $93 ; WKWWTPP
+|85A804| db $92, $97, $97, $93, $93, $96, $96 ; WTTPPKK
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA80B:
-#_85A80B: db $08 ; 8 rows
-#_85A80C: db $95, $92, $95, $00, $94, $92, $92 ; YWY.BWW
-#_85A813: db $94, $91, $97, $00, $95, $91, $91 ; BRT.YRR
-#_85A81A: db $97, $90, $94, $00, $97, $90, $90 ; TGB.TGG
-#_85A821: db $95, $93, $95, $00, $94, $93, $93 ; YPY.BPP
-#_85A828: db $94, $92, $97, $00, $95, $92, $92 ; BWT.YWW
-#_85A82F: db $97, $91, $94, $00, $97, $91, $91 ; TRB.TRR
-#_85A836: db $95, $90, $95, $00, $94, $90, $90 ; YGY.BGG
-#_85A83D: db $94, $93, $97, $00, $95, $93, $93 ; BPT.YPP
+|85A80B| db $08 ; 8 rows
+|85A80C| db $95, $92, $95, $00, $94, $92, $92 ; YWY.BWW
+|85A813| db $94, $91, $97, $00, $95, $91, $91 ; BRT.YRR
+|85A81A| db $97, $90, $94, $00, $97, $90, $90 ; TGB.TGG
+|85A821| db $95, $93, $95, $00, $94, $93, $93 ; YPY.BPP
+|85A828| db $94, $92, $97, $00, $95, $92, $92 ; BWT.YWW
+|85A82F| db $97, $91, $94, $00, $97, $91, $91 ; TRB.TRR
+|85A836| db $95, $90, $95, $00, $94, $90, $90 ; YGY.BGG
+|85A83D| db $94, $93, $97, $00, $95, $93, $93 ; BPT.YPP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA844:
-#_85A844: db $08 ; 8 rows
-#_85A845: db $95, $95, $90, $00, $90, $97, $97 ; YYG.GTT
-#_85A84C: db $97, $97, $91, $00, $91, $94, $94 ; TTR.RBB
-#_85A853: db $94, $94, $92, $00, $92, $95, $95 ; BBW.WYY
-#_85A85A: db $95, $95, $93, $00, $93, $97, $97 ; YYP.PTT
-#_85A861: db $97, $97, $90, $00, $90, $94, $94 ; TTG.GBB
-#_85A868: db $94, $94, $91, $00, $91, $95, $95 ; BBR.RYY
-#_85A86F: db $95, $95, $92, $00, $92, $97, $97 ; YYW.WTT
-#_85A876: db $97, $97, $93, $00, $93, $94, $94 ; TTP.PBB
+|85A844| db $08 ; 8 rows
+|85A845| db $95, $95, $90, $00, $90, $97, $97 ; YYG.GTT
+|85A84C| db $97, $97, $91, $00, $91, $94, $94 ; TTR.RBB
+|85A853| db $94, $94, $92, $00, $92, $95, $95 ; BBW.WYY
+|85A85A| db $95, $95, $93, $00, $93, $97, $97 ; YYP.PTT
+|85A861| db $97, $97, $90, $00, $90, $94, $94 ; TTG.GBB
+|85A868| db $94, $94, $91, $00, $91, $95, $95 ; BBR.RYY
+|85A86F| db $95, $95, $92, $00, $92, $97, $97 ; YYW.WTT
+|85A876| db $97, $97, $93, $00, $93, $94, $94 ; TTP.PBB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA87D:
-#_85A87D: db $08 ; 8 rows
-#_85A87E: db $95, $90, $97, $94, $97, $91, $97 ; YGTBTRT
-#_85A885: db $90, $95, $94, $97, $93, $92, $91 ; GYBTPWR
-#_85A88C: db $97, $94, $91, $90, $94, $93, $92 ; TBRGBPW
-#_85A893: db $93, $91, $90, $95, $90, $94, $93 ; PRGYGBP
-#_85A89A: db $91, $92, $93, $94, $95, $92, $92 ; RWPBYWW
-#_85A8A1: db $92, $90, $97, $92, $94, $95, $92 ; WGTWBYW
-#_85A8A8: db $90, $97, $91, $95, $93, $91, $90 ; GTRYPRG
-#_85A8AF: db $97, $91, $93, $94, $95, $93, $95 ; TRPBYPY
+|85A87D| db $08 ; 8 rows
+|85A87E| db $95, $90, $97, $94, $97, $91, $97 ; YGTBTRT
+|85A885| db $90, $95, $94, $97, $93, $92, $91 ; GYBTPWR
+|85A88C| db $97, $94, $91, $90, $94, $93, $92 ; TBRGBPW
+|85A893| db $93, $91, $90, $95, $90, $94, $93 ; PRGYGBP
+|85A89A| db $91, $92, $93, $94, $95, $92, $92 ; RWPBYWW
+|85A8A1| db $92, $90, $97, $92, $94, $95, $92 ; WGTWBYW
+|85A8A8| db $90, $97, $91, $95, $93, $91, $90 ; GTRYPRG
+|85A8AF| db $97, $91, $93, $94, $95, $93, $95 ; TRPBYPY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA8B6:
-#_85A8B6: db $08 ; 8 rows
-#_85A8B7: db $97, $91, $93, $97, $92, $95, $95 ; TRPTWYY
-#_85A8BE: db $91, $97, $93, $90, $95, $92, $95 ; RTPGYWY
-#_85A8C5: db $94, $95, $90, $93, $91, $97, $92 ; BYGPRTW
-#_85A8CC: db $94, $90, $95, $91, $94, $93, $97 ; BGYRBPT
-#_85A8D3: db $90, $97, $91, $95, $93, $94, $94 ; GTRYPBB
-#_85A8DA: db $97, $92, $95, $93, $90, $93, $94 ; TWYPGPB
-#_85A8E1: db $92, $94, $92, $91, $92, $90, $93 ; WBWRWGP
-#_85A8E8: db $94, $90, $90, $92, $91, $91, $97 ; BGGWRRT
+|85A8B6| db $08 ; 8 rows
+|85A8B7| db $97, $91, $93, $97, $92, $95, $95 ; TRPTWYY
+|85A8BE| db $91, $97, $93, $90, $95, $92, $95 ; RTPGYWY
+|85A8C5| db $94, $95, $90, $93, $91, $97, $92 ; BYGPRTW
+|85A8CC| db $94, $90, $95, $91, $94, $93, $97 ; BGYRBPT
+|85A8D3| db $90, $97, $91, $95, $93, $94, $94 ; GTRYPBB
+|85A8DA| db $97, $92, $95, $93, $90, $93, $94 ; TWYPGPB
+|85A8E1| db $92, $94, $92, $91, $92, $90, $93 ; WBWRWGP
+|85A8E8| db $94, $90, $90, $92, $91, $91, $97 ; BGGWRRT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA8EF:
-#_85A8EF: db $0B ; 11 rows
-#_85A8F0: db $93, $00, $00, $00, $00, $00, $97 ; P.....T
-#_85A8F7: db $90, $00, $95, $91, $94, $00, $94 ; G.YRB.B
-#_85A8FE: db $93, $00, $97, $94, $92, $00, $97 ; P.TBW.T
-#_85A905: db $91, $00, $95, $93, $92, $00, $92 ; R.YPW.W
-#_85A90C: db $97, $90, $93, $90, $95, $97, $94 ; TGPGYTB
-#_85A913: db $92, $94, $91, $95, $90, $91, $93 ; WBRYGRP
-#_85A91A: db $93, $91, $90, $92, $93, $94, $91 ; PRGWPBR
-#_85A921: db $93, $92, $90, $92, $91, $95, $94 ; PWGWRYB
-#_85A928: db $97, $94, $91, $94, $90, $91, $95 ; TBRBGRY
-#_85A92F: db $91, $93, $97, $94, $95, $92, $90 ; RPTBYWG
-#_85A936: db $90, $95, $97, $90, $95, $95, $92 ; GYTGYYW
+|85A8EF| db $0B ; 11 rows
+|85A8F0| db $93, $00, $00, $00, $00, $00, $97 ; P.....T
+|85A8F7| db $90, $00, $95, $91, $94, $00, $94 ; G.YRB.B
+|85A8FE| db $93, $00, $97, $94, $92, $00, $97 ; P.TBW.T
+|85A905| db $91, $00, $95, $93, $92, $00, $92 ; R.YPW.W
+|85A90C| db $97, $90, $93, $90, $95, $97, $94 ; TGPGYTB
+|85A913| db $92, $94, $91, $95, $90, $91, $93 ; WBRYGRP
+|85A91A| db $93, $91, $90, $92, $93, $94, $91 ; PRGWPBR
+|85A921| db $93, $92, $90, $92, $91, $95, $94 ; PWGWRYB
+|85A928| db $97, $94, $91, $94, $90, $91, $95 ; TBRBGRY
+|85A92F| db $91, $93, $97, $94, $95, $92, $90 ; RPTBYWG
+|85A936| db $90, $95, $97, $90, $95, $95, $92 ; GYTGYYW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA93D:
-#_85A93D: db $0B ; 11 rows
-#_85A93E: db $00, $93, $00, $00, $00, $91, $00 ; .P...R.
-#_85A945: db $00, $90, $00, $97, $00, $94, $00 ; .G.T.B.
-#_85A94C: db $94, $93, $00, $90, $00, $91, $97 ; BP.G.RT
-#_85A953: db $93, $94, $90, $95, $93, $91, $95 ; PBGYPRY
-#_85A95A: db $91, $95, $92, $97, $91, $92, $92 ; RYWTRWW
-#_85A961: db $95, $92, $97, $92, $95, $94, $90 ; YWTWYBG
-#_85A968: db $90, $91, $93, $90, $97, $95, $91 ; GRPGTYR
-#_85A96F: db $92, $94, $91, $94, $92, $90, $94 ; WBRBWGB
-#_85A976: db $97, $92, $97, $95, $93, $97, $93 ; TWTYPTP
-#_85A97D: db $94, $90, $94, $90, $95, $94, $95 ; BGBGYBY
-#_85A984: db $91, $93, $91, $92, $93, $90, $91 ; RPRWPGR
+|85A93D| db $0B ; 11 rows
+|85A93E| db $00, $93, $00, $00, $00, $91, $00 ; .P...R.
+|85A945| db $00, $90, $00, $97, $00, $94, $00 ; .G.T.B.
+|85A94C| db $94, $93, $00, $90, $00, $91, $97 ; BP.G.RT
+|85A953| db $93, $94, $90, $95, $93, $91, $95 ; PBGYPRY
+|85A95A| db $91, $95, $92, $97, $91, $92, $92 ; RYWTRWW
+|85A961| db $95, $92, $97, $92, $95, $94, $90 ; YWTWYBG
+|85A968| db $90, $91, $93, $90, $97, $95, $91 ; GRPGTYR
+|85A96F| db $92, $94, $91, $94, $92, $90, $94 ; WBRBWGB
+|85A976| db $97, $92, $97, $95, $93, $97, $93 ; TWTYPTP
+|85A97D| db $94, $90, $94, $90, $95, $94, $95 ; BGBGYBY
+|85A984| db $91, $93, $91, $92, $93, $90, $91 ; RPRWPGR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA98B:
-#_85A98B: db $0B ; 11 rows
-#_85A98C: db $90, $95, $00, $00, $00, $95, $94 ; GY...YB
-#_85A993: db $94, $97, $00, $00, $00, $93, $91 ; BT...PR
-#_85A99A: db $95, $95, $90, $00, $97, $90, $95 ; YYG.TGY
-#_85A9A1: db $90, $92, $97, $00, $91, $92, $97 ; GWT.RWT
-#_85A9A8: db $91, $97, $93, $00, $90, $91, $90 ; RTP.GRG
-#_85A9AF: db $95, $90, $91, $00, $95, $94, $93 ; YGR.YBP
-#_85A9B6: db $97, $93, $94, $94, $92, $93, $91 ; TPBBWPR
-#_85A9BD: db $92, $97, $90, $91, $91, $95, $92 ; WTGRRYW
-#_85A9C4: db $93, $91, $92, $92, $93, $94, $93 ; PRWWPBP
-#_85A9CB: db $91, $90, $94, $97, $90, $92, $95 ; RGBTGWY
-#_85A9D2: db $95, $93, $97, $93, $92, $95, $97 ; YPTPWYT
+|85A98B| db $0B ; 11 rows
+|85A98C| db $90, $95, $00, $00, $00, $95, $94 ; GY...YB
+|85A993| db $94, $97, $00, $00, $00, $93, $91 ; BT...PR
+|85A99A| db $95, $95, $90, $00, $97, $90, $95 ; YYG.TGY
+|85A9A1| db $90, $92, $97, $00, $91, $92, $97 ; GWT.RWT
+|85A9A8| db $91, $97, $93, $00, $90, $91, $90 ; RTP.GRG
+|85A9AF| db $95, $90, $91, $00, $95, $94, $93 ; YGR.YBP
+|85A9B6| db $97, $93, $94, $94, $92, $93, $91 ; TPBBWPR
+|85A9BD| db $92, $97, $90, $91, $91, $95, $92 ; WTGRRYW
+|85A9C4| db $93, $91, $92, $92, $93, $94, $93 ; PRWWPBP
+|85A9CB| db $91, $90, $94, $97, $90, $92, $95 ; RGBTGWY
+|85A9D2| db $95, $93, $97, $93, $92, $95, $97 ; YPTPWYT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataA9D9:
-#_85A9D9: db $0B ; 11 rows
-#_85A9DA: db $95, $92, $00, $00, $00, $94, $97 ; YW...BT
-#_85A9E1: db $91, $95, $00, $90, $00, $91, $94 ; RY.G.RB
-#_85A9E8: db $90, $92, $00, $93, $00, $92, $90 ; GW.P.WG
-#_85A9EF: db $93, $94, $00, $95, $00, $91, $95 ; PB.Y.RY
-#_85A9F6: db $92, $90, $00, $92, $00, $93, $97 ; WG.W.PT
-#_85A9FD: db $94, $91, $92, $94, $91, $90, $94 ; BRWBRGB
-#_85AA04: db $90, $95, $97, $93, $94, $95, $91 ; GYTPBYR
-#_85AA0B: db $92, $94, $93, $90, $97, $91, $92 ; WBPGTRW
-#_85AA12: db $95, $92, $95, $97, $91, $95, $93 ; YWYTRYP
-#_85AA19: db $97, $90, $94, $92, $94, $97, $90 ; TGBWBTG
-#_85AA20: db $93, $93, $91, $97, $93, $93, $97 ; PPRTPPT
+|85A9D9| db $0B ; 11 rows
+|85A9DA| db $95, $92, $00, $00, $00, $94, $97 ; YW...BT
+|85A9E1| db $91, $95, $00, $90, $00, $91, $94 ; RY.G.RB
+|85A9E8| db $90, $92, $00, $93, $00, $92, $90 ; GW.P.WG
+|85A9EF| db $93, $94, $00, $95, $00, $91, $95 ; PB.Y.RY
+|85A9F6| db $92, $90, $00, $92, $00, $93, $97 ; WG.W.PT
+|85A9FD| db $94, $91, $92, $94, $91, $90, $94 ; BRWBRGB
+|85AA04| db $90, $95, $97, $93, $94, $95, $91 ; GYTPBYR
+|85AA0B| db $92, $94, $93, $90, $97, $91, $92 ; WBPGTRW
+|85AA12| db $95, $92, $95, $97, $91, $95, $93 ; YWYTRYP
+|85AA19| db $97, $90, $94, $92, $94, $97, $90 ; TGBWBTG
+|85AA20| db $93, $93, $91, $97, $93, $93, $97 ; PPRTPPT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAA27:
-#_85AA27: db $09 ; 9 rows
-#_85AA28: db $95, $96, $94, $90, $91, $97, $93 ; YKBGRTP
-#_85AA2F: db $94, $94, $93, $93, $93, $94, $94 ; BBPPPBB
-#_85AA36: db $92, $95, $90, $93, $91, $96, $92 ; WYGPRKW
-#_85AA3D: db $92, $95, $90, $92, $91, $96, $92 ; WYGWRKW
-#_85AA44: db $92, $95, $90, $92, $91, $96, $92 ; WYGWRKW
-#_85AA4B: db $92, $95, $92, $92, $92, $96, $92 ; WYWWWKW
-#_85AA52: db $92, $92, $92, $96, $92, $92, $92 ; WWWKWWW
-#_85AA59: db $96, $92, $96, $97, $96, $92, $96 ; KWKTKWK
-#_85AA60: db $97, $96, $97, $97, $97, $96, $97 ; TKTTTKT
+|85AA27| db $09 ; 9 rows
+|85AA28| db $95, $96, $94, $90, $91, $97, $93 ; YKBGRTP
+|85AA2F| db $94, $94, $93, $93, $93, $94, $94 ; BBPPPBB
+|85AA36| db $92, $95, $90, $93, $91, $96, $92 ; WYGPRKW
+|85AA3D| db $92, $95, $90, $92, $91, $96, $92 ; WYGWRKW
+|85AA44| db $92, $95, $90, $92, $91, $96, $92 ; WYGWRKW
+|85AA4B| db $92, $95, $92, $92, $92, $96, $92 ; WYWWWKW
+|85AA52| db $92, $92, $92, $96, $92, $92, $92 ; WWWKWWW
+|85AA59| db $96, $92, $96, $97, $96, $92, $96 ; KWKTKWK
+|85AA60| db $97, $96, $97, $97, $97, $96, $97 ; TKTTTKT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAA67:
-#_85AA67: db $09 ; 9 rows
-#_85AA68: db $96, $94, $90, $91, $97, $93, $95 ; KBGRTPY
-#_85AA6F: db $95, $91, $91, $92, $90, $90, $94 ; YRRWGGB
-#_85AA76: db $95, $91, $92, $93, $92, $90, $94 ; YRWPWGB
-#_85AA7D: db $95, $91, $92, $93, $92, $90, $94 ; YRWPWGB
-#_85AA84: db $94, $92, $93, $93, $93, $92, $95 ; BWPPPWY
-#_85AA8B: db $94, $92, $92, $92, $92, $92, $95 ; BWWWWWY
-#_85AA92: db $94, $92, $96, $96, $96, $92, $95 ; BWKKKWY
-#_85AA99: db $90, $92, $97, $97, $97, $92, $91 ; GWTTTWR
-#_85AAA0: db $90, $92, $96, $96, $96, $92, $91 ; GWKKKWR
+|85AA67| db $09 ; 9 rows
+|85AA68| db $96, $94, $90, $91, $97, $93, $95 ; KBGRTPY
+|85AA6F| db $95, $91, $91, $92, $90, $90, $94 ; YRRWGGB
+|85AA76| db $95, $91, $92, $93, $92, $90, $94 ; YRWPWGB
+|85AA7D| db $95, $91, $92, $93, $92, $90, $94 ; YRWPWGB
+|85AA84| db $94, $92, $93, $93, $93, $92, $95 ; BWPPPWY
+|85AA8B| db $94, $92, $92, $92, $92, $92, $95 ; BWWWWWY
+|85AA92| db $94, $92, $96, $96, $96, $92, $95 ; BWKKKWY
+|85AA99| db $90, $92, $97, $97, $97, $92, $91 ; GWTTTWR
+|85AAA0| db $90, $92, $96, $96, $96, $92, $91 ; GWKKKWR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAAA7:
-#_85AAA7: db $09 ; 9 rows
-#_85AAA8: db $94, $90, $91, $97, $93, $95, $96 ; BGRTPYK
-#_85AAAF: db $91, $92, $92, $92, $92, $93, $91 ; RWWWWPR
-#_85AAB6: db $91, $92, $94, $95, $97, $92, $91 ; RWBYTWR
-#_85AABD: db $91, $92, $94, $95, $97, $92, $91 ; RWBYTWR
-#_85AAC4: db $91, $92, $94, $95, $97, $92, $91 ; RWBYTWR
-#_85AACB: db $90, $92, $92, $92, $92, $93, $90 ; GWWWWPG
-#_85AAD2: db $90, $92, $96, $92, $93, $93, $90 ; GWKWPPG
-#_85AAD9: db $90, $92, $96, $96, $92, $93, $90 ; GWKKWPG
-#_85AAE0: db $90, $92, $96, $96, $96, $92, $90 ; GWKKKWG
+|85AAA7| db $09 ; 9 rows
+|85AAA8| db $94, $90, $91, $97, $93, $95, $96 ; BGRTPYK
+|85AAAF| db $91, $92, $92, $92, $92, $93, $91 ; RWWWWPR
+|85AAB6| db $91, $92, $94, $95, $97, $92, $91 ; RWBYTWR
+|85AABD| db $91, $92, $94, $95, $97, $92, $91 ; RWBYTWR
+|85AAC4| db $91, $92, $94, $95, $97, $92, $91 ; RWBYTWR
+|85AACB| db $90, $92, $92, $92, $92, $93, $90 ; GWWWWPG
+|85AAD2| db $90, $92, $96, $92, $93, $93, $90 ; GWKWPPG
+|85AAD9| db $90, $92, $96, $96, $92, $93, $90 ; GWKKWPG
+|85AAE0| db $90, $92, $96, $96, $96, $92, $90 ; GWKKKWG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAAE7:
-#_85AAE7: db $09 ; 9 rows
-#_85AAE8: db $90, $91, $97, $93, $95, $96, $94 ; GRTPYKB
-#_85AAEF: db $95, $97, $92, $92, $92, $97, $95 ; YTWWWTY
-#_85AAF6: db $95, $97, $94, $92, $94, $97, $95 ; YTBWBTY
-#_85AAFD: db $95, $97, $94, $92, $94, $97, $95 ; YTBWBTY
-#_85AB04: db $91, $93, $90, $92, $90, $93, $91 ; RPGWGPR
-#_85AB0B: db $91, $93, $90, $92, $90, $93, $91 ; RPGWGPR
-#_85AB12: db $91, $93, $90, $92, $90, $93, $91 ; RPGWGPR
-#_85AB19: db $91, $93, $92, $92, $92, $93, $91 ; RPWWWPR
-#_85AB20: db $96, $96, $96, $96, $96, $96, $96 ; KKKKKKK
+|85AAE7| db $09 ; 9 rows
+|85AAE8| db $90, $91, $97, $93, $95, $96, $94 ; GRTPYKB
+|85AAEF| db $95, $97, $92, $92, $92, $97, $95 ; YTWWWTY
+|85AAF6| db $95, $97, $94, $92, $94, $97, $95 ; YTBWBTY
+|85AAFD| db $95, $97, $94, $92, $94, $97, $95 ; YTBWBTY
+|85AB04| db $91, $93, $90, $92, $90, $93, $91 ; RPGWGPR
+|85AB0B| db $91, $93, $90, $92, $90, $93, $91 ; RPGWGPR
+|85AB12| db $91, $93, $90, $92, $90, $93, $91 ; RPGWGPR
+|85AB19| db $91, $93, $92, $92, $92, $93, $91 ; RPWWWPR
+|85AB20| db $96, $96, $96, $96, $96, $96, $96 ; KKKKKKK
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAB27:
-#_85AB27: db $09 ; 9 rows
-#_85AB28: db $91, $97, $93, $95, $96, $94, $90 ; RTPYKBG
-#_85AB2F: db $94, $94, $92, $92, $92, $95, $95 ; BBWWWYY
-#_85AB36: db $94, $92, $90, $91, $93, $92, $95 ; BWGRPWY
-#_85AB3D: db $94, $92, $90, $91, $93, $92, $95 ; BWGRPWY
-#_85AB44: db $97, $92, $90, $91, $93, $92, $97 ; TWGRPWT
-#_85AB4B: db $97, $92, $90, $91, $93, $92, $97 ; TWGRPWT
-#_85AB52: db $97, $92, $90, $91, $93, $92, $97 ; TWGRPWT
-#_85AB59: db $97, $97, $92, $92, $92, $97, $97 ; TTWWWTT
-#_85AB60: db $96, $96, $96, $96, $96, $96, $96 ; KKKKKKK
+|85AB27| db $09 ; 9 rows
+|85AB28| db $91, $97, $93, $95, $96, $94, $90 ; RTPYKBG
+|85AB2F| db $94, $94, $92, $92, $92, $95, $95 ; BBWWWYY
+|85AB36| db $94, $92, $90, $91, $93, $92, $95 ; BWGRPWY
+|85AB3D| db $94, $92, $90, $91, $93, $92, $95 ; BWGRPWY
+|85AB44| db $97, $92, $90, $91, $93, $92, $97 ; TWGRPWT
+|85AB4B| db $97, $92, $90, $91, $93, $92, $97 ; TWGRPWT
+|85AB52| db $97, $92, $90, $91, $93, $92, $97 ; TWGRPWT
+|85AB59| db $97, $97, $92, $92, $92, $97, $97 ; TTWWWTT
+|85AB60| db $96, $96, $96, $96, $96, $96, $96 ; KKKKKKK
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAB67:
-#_85AB67: db $0B ; 11 rows
-#_85AB68: db $00, $00, $00, $00, $00, $00, $94 ; ......B
-#_85AB6F: db $00, $00, $00, $00, $97, $90, $91 ; ....TGR
-#_85AB76: db $00, $00, $00, $93, $96, $93, $94 ; ...PKPB
-#_85AB7D: db $00, $93, $94, $92, $94, $91, $92 ; .PBWBRW
-#_85AB84: db $93, $94, $92, $91, $97, $92, $91 ; PBWRTWR
-#_85AB8B: db $97, $92, $93, $97, $92, $91, $95 ; TWPTWRY
-#_85AB92: db $96, $97, $93, $92, $95, $93, $97 ; KTPWYPT
-#_85AB99: db $94, $95, $97, $91, $93, $96, $94 ; BYTRPKB
-#_85ABA0: db $91, $96, $94, $95, $90, $93, $92 ; RKBYGPW
-#_85ABA7: db $95, $91, $97, $96, $93, $95, $96 ; YRTKPYK
-#_85ABAE: db $95, $93, $92, $91, $96, $94, $96 ; YPWRKBK
+|85AB67| db $0B ; 11 rows
+|85AB68| db $00, $00, $00, $00, $00, $00, $94 ; ......B
+|85AB6F| db $00, $00, $00, $00, $97, $90, $91 ; ....TGR
+|85AB76| db $00, $00, $00, $93, $96, $93, $94 ; ...PKPB
+|85AB7D| db $00, $93, $94, $92, $94, $91, $92 ; .PBWBRW
+|85AB84| db $93, $94, $92, $91, $97, $92, $91 ; PBWRTWR
+|85AB8B| db $97, $92, $93, $97, $92, $91, $95 ; TWPTWRY
+|85AB92| db $96, $97, $93, $92, $95, $93, $97 ; KTPWYPT
+|85AB99| db $94, $95, $97, $91, $93, $96, $94 ; BYTRPKB
+|85ABA0| db $91, $96, $94, $95, $90, $93, $92 ; RKBYGPW
+|85ABA7| db $95, $91, $97, $96, $93, $95, $96 ; YRTKPYK
+|85ABAE| db $95, $93, $92, $91, $96, $94, $96 ; YPWRKBK
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataABB5:
-#_85ABB5: db $09 ; 9 rows
-#_85ABB6: db $90, $95, $94, $93, $91, $92, $90 ; GYBPRWG
-#_85ABBD: db $93, $90, $94, $97, $91, $90, $96 ; PGBTRGK
-#_85ABC4: db $93, $92, $90, $97, $90, $95, $96 ; PWGTGYK
-#_85ABCB: db $90, $92, $91, $90, $94, $95, $90 ; GWRGBYG
-#_85ABD2: db $96, $90, $91, $97, $94, $90, $93 ; KGRTBGP
-#_85ABD9: db $96, $95, $90, $97, $90, $92, $93 ; KYGTGWP
-#_85ABE0: db $90, $95, $94, $90, $91, $92, $90 ; GYBGRWG
-#_85ABE7: db $93, $90, $96, $97, $91, $90, $96 ; PGKTRGK
-#_85ABEE: db $93, $92, $90, $97, $90, $95, $96 ; PWGTGYK
+|85ABB5| db $09 ; 9 rows
+|85ABB6| db $90, $95, $94, $93, $91, $92, $90 ; GYBPRWG
+|85ABBD| db $93, $90, $94, $97, $91, $90, $96 ; PGBTRGK
+|85ABC4| db $93, $92, $90, $97, $90, $95, $96 ; PWGTGYK
+|85ABCB| db $90, $92, $91, $90, $94, $95, $90 ; GWRGBYG
+|85ABD2| db $96, $90, $91, $97, $94, $90, $93 ; KGRTBGP
+|85ABD9| db $96, $95, $90, $97, $90, $92, $93 ; KYGTGWP
+|85ABE0| db $90, $95, $94, $90, $91, $92, $90 ; GYBGRWG
+|85ABE7| db $93, $90, $96, $97, $91, $90, $96 ; PGKTRGK
+|85ABEE| db $93, $92, $90, $97, $90, $95, $96 ; PWGTGYK
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataABF5:
-#_85ABF5: db $09 ; 9 rows
-#_85ABF6: db $97, $95, $97, $91, $92, $94, $97 ; TYTRWBT
-#_85ABFD: db $92, $90, $95, $95, $96, $90, $94 ; WGYYKGB
-#_85AC04: db $97, $91, $90, $91, $90, $95, $93 ; TRGRGYP
-#_85AC0B: db $92, $93, $94, $95, $96, $94, $92 ; WPBYKBW
-#_85AC12: db $93, $97, $90, $97, $90, $96, $97 ; PTGTGKT
-#_85AC19: db $96, $90, $97, $96, $97, $90, $92 ; KGTKTGW
-#_85AC20: db $94, $92, $95, $93, $96, $96, $91 ; BWYPKKR
-#_85AC27: db $96, $95, $92, $94, $91, $95, $93 ; KYWBRYP
-#_85AC2E: db $96, $93, $94, $93, $96, $92, $95 ; KPBPKWY
+|85ABF5| db $09 ; 9 rows
+|85ABF6| db $97, $95, $97, $91, $92, $94, $97 ; TYTRWBT
+|85ABFD| db $92, $90, $95, $95, $96, $90, $94 ; WGYYKGB
+|85AC04| db $97, $91, $90, $91, $90, $95, $93 ; TRGRGYP
+|85AC0B| db $92, $93, $94, $95, $96, $94, $92 ; WPBYKBW
+|85AC12| db $93, $97, $90, $97, $90, $96, $97 ; PTGTGKT
+|85AC19| db $96, $90, $97, $96, $97, $90, $92 ; KGTKTGW
+|85AC20| db $94, $92, $95, $93, $96, $96, $91 ; BWYPKKR
+|85AC27| db $96, $95, $92, $94, $91, $95, $93 ; KYWBRYP
+|85AC2E| db $96, $93, $94, $93, $96, $92, $95 ; KPBPKWY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAC35:
-#_85AC35: db $0A ; 10 rows
-#_85AC36: db $95, $00, $00, $00, $00, $00, $92 ; Y.....W
-#_85AC3D: db $95, $94, $00, $00, $00, $91, $92 ; YB...RW
-#_85AC44: db $97, $94, $96, $95, $91, $92, $92 ; TBKYRWW
-#_85AC4B: db $96, $97, $94, $93, $92, $91, $93 ; KTBPWRP
-#_85AC52: db $97, $94, $96, $97, $93, $93, $92 ; TBKTPPW
-#_85AC59: db $94, $95, $93, $91, $92, $91, $94 ; BYPRWRB
-#_85AC60: db $95, $96, $96, $95, $93, $92, $93 ; YKKYPWP
-#_85AC67: db $96, $97, $95, $91, $92, $94, $92 ; KTYRWBW
-#_85AC6E: db $97, $95, $97, $97, $91, $94, $91 ; TYTTRBR
-#_85AC75: db $95, $97, $96, $96, $91, $93, $94 ; YTKKRPB
+|85AC35| db $0A ; 10 rows
+|85AC36| db $95, $00, $00, $00, $00, $00, $92 ; Y.....W
+|85AC3D| db $95, $94, $00, $00, $00, $91, $92 ; YB...RW
+|85AC44| db $97, $94, $96, $95, $91, $92, $92 ; TBKYRWW
+|85AC4B| db $96, $97, $94, $93, $92, $91, $93 ; KTBPWRP
+|85AC52| db $97, $94, $96, $97, $93, $93, $92 ; TBKTPPW
+|85AC59| db $94, $95, $93, $91, $92, $91, $94 ; BYPRWRB
+|85AC60| db $95, $96, $96, $95, $93, $92, $93 ; YKKYPWP
+|85AC67| db $96, $97, $95, $91, $92, $94, $92 ; KTYRWBW
+|85AC6E| db $97, $95, $97, $97, $91, $94, $91 ; TYTTRBR
+|85AC75| db $95, $97, $96, $96, $91, $93, $94 ; YTKKRPB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAC7C:
-#_85AC7C: db $0A ; 10 rows
-#_85AC7D: db $96, $00, $00, $00, $00, $00, $94 ; K.....B
-#_85AC84: db $97, $95, $00, $00, $00, $94, $96 ; TY...BK
-#_85AC8B: db $95, $97, $94, $94, $95, $97, $95 ; YTBBYTY
-#_85AC92: db $96, $93, $91, $93, $91, $92, $96 ; KPRPRWK
-#_85AC99: db $95, $91, $92, $92, $93, $92, $94 ; YRWWPWB
-#_85ACA0: db $94, $93, $91, $93, $91, $93, $95 ; BPRPRPY
-#_85ACA7: db $97, $91, $92, $92, $93, $92, $96 ; TRWWPWK
-#_85ACAE: db $96, $92, $93, $93, $91, $91, $94 ; KWPPRRB
-#_85ACB5: db $97, $96, $91, $92, $97, $95, $97 ; TKRWTYT
-#_85ACBC: db $94, $95, $97, $95, $96, $94, $97 ; BYTYKBT
+|85AC7C| db $0A ; 10 rows
+|85AC7D| db $96, $00, $00, $00, $00, $00, $94 ; K.....B
+|85AC84| db $97, $95, $00, $00, $00, $94, $96 ; TY...BK
+|85AC8B| db $95, $97, $94, $94, $95, $97, $95 ; YTBBYTY
+|85AC92| db $96, $93, $91, $93, $91, $92, $96 ; KPRPRWK
+|85AC99| db $95, $91, $92, $92, $93, $92, $94 ; YRWWPWB
+|85ACA0| db $94, $93, $91, $93, $91, $93, $95 ; BPRPRPY
+|85ACA7| db $97, $91, $92, $92, $93, $92, $96 ; TRWWPWK
+|85ACAE| db $96, $92, $93, $93, $91, $91, $94 ; KWPPRRB
+|85ACB5| db $97, $96, $91, $92, $97, $95, $97 ; TKRWTYT
+|85ACBC| db $94, $95, $97, $95, $96, $94, $97 ; BYTYKBT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataACC3:
-#_85ACC3: db $09 ; 9 rows
-#_85ACC4: db $97, $91, $00, $00, $00, $95, $95 ; TR...YY
-#_85ACCB: db $94, $95, $96, $97, $90, $92, $94 ; BYKTGWB
-#_85ACD2: db $90, $93, $91, $96, $96, $97, $93 ; GPRKKTP
-#_85ACD9: db $91, $94, $90, $92, $91, $91, $90 ; RBGWRRG
-#_85ACE0: db $92, $96, $93, $95, $94, $95, $90 ; WKPYBYG
-#_85ACE7: db $97, $95, $96, $95, $92, $93, $91 ; TYKYWPR
-#_85ACEE: db $96, $91, $97, $90, $92, $94, $97 ; KRTGWBT
-#_85ACF5: db $94, $92, $93, $97, $91, $96, $90 ; BWPTRKG
-#_85ACFC: db $93, $92, $97, $92, $93, $93, $95 ; PWTWPPY
+|85ACC3| db $09 ; 9 rows
+|85ACC4| db $97, $91, $00, $00, $00, $95, $95 ; TR...YY
+|85ACCB| db $94, $95, $96, $97, $90, $92, $94 ; BYKTGWB
+|85ACD2| db $90, $93, $91, $96, $96, $97, $93 ; GPRKKTP
+|85ACD9| db $91, $94, $90, $92, $91, $91, $90 ; RBGWRRG
+|85ACE0| db $92, $96, $93, $95, $94, $95, $90 ; WKPYBYG
+|85ACE7| db $97, $95, $96, $95, $92, $93, $91 ; TYKYWPR
+|85ACEE| db $96, $91, $97, $90, $92, $94, $97 ; KRTGWBT
+|85ACF5| db $94, $92, $93, $97, $91, $96, $90 ; BWPTRKG
+|85ACFC| db $93, $92, $97, $92, $93, $93, $95 ; PWTWPPY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAD03:
-#_85AD03: db $09 ; 9 rows
-#_85AD04: db $97, $95, $00, $00, $00, $90, $97 ; TY...GT
-#_85AD0B: db $93, $91, $94, $96, $94, $96, $92 ; PRBKBKW
-#_85AD12: db $92, $90, $97, $92, $90, $95, $97 ; WGTWGYT
-#_85AD19: db $94, $95, $94, $96, $93, $94, $90 ; BYBKPBG
-#_85AD20: db $91, $95, $90, $97, $91, $92, $93 ; RYGTRWP
-#_85AD27: db $94, $93, $96, $91, $97, $91, $95 ; BPKRTRY
-#_85AD2E: db $97, $92, $96, $93, $90, $90, $92 ; TWKPGGW
-#_85AD35: db $90, $92, $93, $95, $96, $91, $96 ; GWPYKRK
-#_85AD3C: db $96, $93, $91, $93, $92, $94, $94 ; KPRPWBB
+|85AD03| db $09 ; 9 rows
+|85AD04| db $97, $95, $00, $00, $00, $90, $97 ; TY...GT
+|85AD0B| db $93, $91, $94, $96, $94, $96, $92 ; PRBKBKW
+|85AD12| db $92, $90, $97, $92, $90, $95, $97 ; WGTWGYT
+|85AD19| db $94, $95, $94, $96, $93, $94, $90 ; BYBKPBG
+|85AD20| db $91, $95, $90, $97, $91, $92, $93 ; RYGTRWP
+|85AD27| db $94, $93, $96, $91, $97, $91, $95 ; BPKRTRY
+|85AD2E| db $97, $92, $96, $93, $90, $90, $92 ; TWKPGGW
+|85AD35| db $90, $92, $93, $95, $96, $91, $96 ; GWPYKRK
+|85AD3C| db $96, $93, $91, $93, $92, $94, $94 ; KPRPWBB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAD43:
-#_85AD43: db $09 ; 9 rows
-#_85AD44: db $96, $90, $00, $00, $00, $91, $90 ; KG...RG
-#_85AD4B: db $90, $93, $94, $95, $94, $93, $92 ; GPBYBPW
-#_85AD52: db $92, $95, $97, $96, $95, $96, $93 ; WYTKYKP
-#_85AD59: db $93, $96, $93, $90, $93, $91, $96 ; PKPGPRK
-#_85AD60: db $95, $97, $94, $91, $94, $97, $93 ; YTBRBTP
-#_85AD67: db $92, $94, $95, $97, $91, $90, $90 ; WBYTRGG
-#_85AD6E: db $96, $91, $94, $92, $94, $96, $92 ; KRBWBKW
-#_85AD75: db $92, $97, $92, $97, $97, $91, $92 ; WTWTTRW
-#_85AD7C: db $95, $97, $96, $91, $95, $95, $91 ; YTKRYYR
+|85AD43| db $09 ; 9 rows
+|85AD44| db $96, $90, $00, $00, $00, $91, $90 ; KG...RG
+|85AD4B| db $90, $93, $94, $95, $94, $93, $92 ; GPBYBPW
+|85AD52| db $92, $95, $97, $96, $95, $96, $93 ; WYTKYKP
+|85AD59| db $93, $96, $93, $90, $93, $91, $96 ; PKPGPRK
+|85AD60| db $95, $97, $94, $91, $94, $97, $93 ; YTBRBTP
+|85AD67| db $92, $94, $95, $97, $91, $90, $90 ; WBYTRGG
+|85AD6E| db $96, $91, $94, $92, $94, $96, $92 ; KRBWBKW
+|85AD75| db $92, $97, $92, $97, $97, $91, $92 ; WTWTTRW
+|85AD7C| db $95, $97, $96, $91, $95, $95, $91 ; YTKRYYR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAD83:
-#_85AD83: db $09 ; 9 rows
-#_85AD84: db $97, $93, $00, $00, $00, $97, $96 ; TP...TK
-#_85AD8B: db $96, $90, $92, $95, $97, $94, $91 ; KGWYTBR
-#_85AD92: db $93, $94, $91, $93, $93, $92, $95 ; PBRPPWY
-#_85AD99: db $97, $90, $95, $90, $94, $91, $96 ; TGYGBRK
-#_85ADA0: db $95, $91, $91, $96, $96, $95, $94 ; YRRKKYB
-#_85ADA7: db $92, $92, $94, $97, $90, $96, $97 ; WWBTGKT
-#_85ADAE: db $92, $97, $93, $95, $93, $90, $90 ; WTPYPGG
-#_85ADB5: db $93, $94, $90, $91, $94, $94, $92 ; PBGRBBW
-#_85ADBC: db $96, $93, $92, $91, $95, $91, $95 ; KPWRYRY
+|85AD83| db $09 ; 9 rows
+|85AD84| db $97, $93, $00, $00, $00, $97, $96 ; TP...TK
+|85AD8B| db $96, $90, $92, $95, $97, $94, $91 ; KGWYTBR
+|85AD92| db $93, $94, $91, $93, $93, $92, $95 ; PBRPPWY
+|85AD99| db $97, $90, $95, $90, $94, $91, $96 ; TGYGBRK
+|85ADA0| db $95, $91, $91, $96, $96, $95, $94 ; YRRKKYB
+|85ADA7| db $92, $92, $94, $97, $90, $96, $97 ; WWBTGKT
+|85ADAE| db $92, $97, $93, $95, $93, $90, $90 ; WTPYPGG
+|85ADB5| db $93, $94, $90, $91, $94, $94, $92 ; PBGRBBW
+|85ADBC| db $96, $93, $92, $91, $95, $91, $95 ; KPWRYRY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataADC3:
-#_85ADC3: db $09 ; 9 rows
-#_85ADC4: db $96, $95, $00, $00, $00, $94, $96 ; KY...BK
-#_85ADCB: db $92, $93, $95, $94, $97, $90, $95 ; WPYBTGY
-#_85ADD2: db $97, $94, $92, $90, $96, $93, $97 ; TBWGKPT
-#_85ADD9: db $95, $93, $91, $94, $92, $97, $93 ; YPRBWTP
-#_85ADE0: db $90, $94, $90, $97, $95, $91, $90 ; GBGTYRG
-#_85ADE7: db $96, $92, $93, $91, $96, $92, $95 ; KWPRKWY
-#_85ADEE: db $90, $96, $95, $96, $93, $94, $97 ; GKYKPBT
-#_85ADF5: db $92, $92, $94, $97, $95, $97, $93 ; WWBTYTP
-#_85ADFC: db $91, $90, $91, $91, $92, $91, $96 ; RGRRWRK
+|85ADC3| db $09 ; 9 rows
+|85ADC4| db $96, $95, $00, $00, $00, $94, $96 ; KY...BK
+|85ADCB| db $92, $93, $95, $94, $97, $90, $95 ; WPYBTGY
+|85ADD2| db $97, $94, $92, $90, $96, $93, $97 ; TBWGKPT
+|85ADD9| db $95, $93, $91, $94, $92, $97, $93 ; YPRBWTP
+|85ADE0| db $90, $94, $90, $97, $95, $91, $90 ; GBGTYRG
+|85ADE7| db $96, $92, $93, $91, $96, $92, $95 ; KWPRKWY
+|85ADEE| db $90, $96, $95, $96, $93, $94, $97 ; GKYKPBT
+|85ADF5| db $92, $92, $94, $97, $95, $97, $93 ; WWBTYTP
+|85ADFC| db $91, $90, $91, $91, $92, $91, $96 ; RGRRWRK
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAE03:
-#_85AE03: db $09 ; 9 rows
-#_85AE04: db $90, $94, $00, $00, $00, $90, $96 ; GB...GK
-#_85AE0B: db $90, $91, $93, $91, $91, $95, $94 ; GRPRRYB
-#_85AE12: db $96, $95, $96, $90, $92, $96, $95 ; KYKGWKY
-#_85AE19: db $91, $94, $95, $90, $93, $92, $93 ; RBYGPWP
-#_85AE20: db $90, $92, $94, $97, $94, $90, $97 ; GWBTBGT
-#_85AE27: db $90, $96, $90, $90, $96, $91, $90 ; GKGGKRG
-#_85AE2E: db $92, $93, $96, $93, $91, $95, $93 ; WPKPRYP
-#_85AE35: db $95, $97, $94, $90, $97, $92, $97 ; YTBGTWT
-#_85AE3C: db $93, $90, $97, $91, $90, $97, $92 ; PGTRGTW
+|85AE03| db $09 ; 9 rows
+|85AE04| db $90, $94, $00, $00, $00, $90, $96 ; GB...GK
+|85AE0B| db $90, $91, $93, $91, $91, $95, $94 ; GRPRRYB
+|85AE12| db $96, $95, $96, $90, $92, $96, $95 ; KYKGWKY
+|85AE19| db $91, $94, $95, $90, $93, $92, $93 ; RBYGPWP
+|85AE20| db $90, $92, $94, $97, $94, $90, $97 ; GWBTBGT
+|85AE27| db $90, $96, $90, $90, $96, $91, $90 ; GKGGKRG
+|85AE2E| db $92, $93, $96, $93, $91, $95, $93 ; WPKPRYP
+|85AE35| db $95, $97, $94, $90, $97, $92, $97 ; YTBGTWT
+|85AE3C| db $93, $90, $97, $91, $90, $97, $92 ; PGTRGTW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAE43:
-#_85AE43: db $09 ; 9 rows
-#_85AE44: db $92, $93, $00, $00, $00, $96, $94 ; WP...KB
-#_85AE4B: db $94, $96, $91, $95, $91, $95, $91 ; BKRYRYR
-#_85AE52: db $97, $93, $92, $90, $97, $94, $93 ; TPWGTBP
-#_85AE59: db $90, $94, $96, $91, $92, $90, $97 ; GBKRWGT
-#_85AE60: db $96, $95, $90, $93, $94, $92, $95 ; KYGPBWY
-#_85AE67: db $92, $97, $94, $92, $93, $96, $92 ; WTBWPKW
-#_85AE6E: db $90, $96, $93, $95, $95, $97, $93 ; GKPYYTP
-#_85AE75: db $90, $97, $90, $94, $96, $91, $91 ; GTGBKRR
-#_85AE7C: db $95, $90, $92, $94, $92, $90, $95 ; YGWBWGY
+|85AE43| db $09 ; 9 rows
+|85AE44| db $92, $93, $00, $00, $00, $96, $94 ; WP...KB
+|85AE4B| db $94, $96, $91, $95, $91, $95, $91 ; BKRYRYR
+|85AE52| db $97, $93, $92, $90, $97, $94, $93 ; TPWGTBP
+|85AE59| db $90, $94, $96, $91, $92, $90, $97 ; GBKRWGT
+|85AE60| db $96, $95, $90, $93, $94, $92, $95 ; KYGPBWY
+|85AE67| db $92, $97, $94, $92, $93, $96, $92 ; WTBWPKW
+|85AE6E| db $90, $96, $93, $95, $95, $97, $93 ; GKPYYTP
+|85AE75| db $90, $97, $90, $94, $96, $91, $91 ; GTGBKRR
+|85AE7C| db $95, $90, $92, $94, $92, $90, $95 ; YGWBWGY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAE83:
-#_85AE83: db $09 ; 9 rows
-#_85AE84: db $94, $90, $00, $00, $00, $90, $94 ; BG...GB
-#_85AE8B: db $97, $91, $97, $91, $97, $91, $97 ; TRTRTRT
-#_85AE92: db $96, $92, $96, $92, $96, $92, $96 ; KWKWKWK
-#_85AE99: db $95, $90, $95, $94, $95, $94, $95 ; YGYBYBY
-#_85AEA0: db $93, $91, $93, $97, $93, $97, $93 ; PRPTPTP
-#_85AEA7: db $94, $95, $94, $96, $90, $96, $90 ; BYBKGKG
-#_85AEAE: db $97, $92, $90, $95, $91, $95, $91 ; TWGYRYR
-#_85AEB5: db $96, $94, $96, $90, $92, $90, $92 ; KBKGWGW
-#_85AEBC: db $95, $91, $95, $91, $94, $91, $93 ; YRYRBRP
+|85AE83| db $09 ; 9 rows
+|85AE84| db $94, $90, $00, $00, $00, $90, $94 ; BG...GB
+|85AE8B| db $97, $91, $97, $91, $97, $91, $97 ; TRTRTRT
+|85AE92| db $96, $92, $96, $92, $96, $92, $96 ; KWKWKWK
+|85AE99| db $95, $90, $95, $94, $95, $94, $95 ; YGYBYBY
+|85AEA0| db $93, $91, $93, $97, $93, $97, $93 ; PRPTPTP
+|85AEA7| db $94, $95, $94, $96, $90, $96, $90 ; BYBKGKG
+|85AEAE| db $97, $92, $90, $95, $91, $95, $91 ; TWGYRYR
+|85AEB5| db $96, $94, $96, $90, $92, $90, $92 ; KBKGWGW
+|85AEBC| db $95, $91, $95, $91, $94, $91, $93 ; YRYRBRP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAEC3:
-#_85AEC3: db $09 ; 9 rows
-#_85AEC4: db $90, $96, $00, $00, $00, $94, $95 ; GK...BY
-#_85AECB: db $94, $93, $91, $92, $93, $91, $92 ; BPRWPRW
-#_85AED2: db $91, $97, $90, $96, $97, $95, $96 ; RTGKTYK
-#_85AED9: db $95, $94, $94, $93, $92, $92, $93 ; YBBPWWP
-#_85AEE0: db $92, $90, $91, $97, $90, $96, $97 ; WGRTGKT
-#_85AEE7: db $96, $94, $95, $95, $94, $93, $93 ; KBYYBPP
-#_85AEEE: db $93, $91, $92, $90, $91, $97, $90 ; PRWGRTG
-#_85AEF5: db $97, $95, $96, $94, $95, $96, $94 ; TYKBYKB
-#_85AEFC: db $90, $92, $93, $95, $92, $90, $91 ; GWPYWGR
+|85AEC3| db $09 ; 9 rows
+|85AEC4| db $90, $96, $00, $00, $00, $94, $95 ; GK...BY
+|85AECB| db $94, $93, $91, $92, $93, $91, $92 ; BPRWPRW
+|85AED2| db $91, $97, $90, $96, $97, $95, $96 ; RTGKTYK
+|85AED9| db $95, $94, $94, $93, $92, $92, $93 ; YBBPWWP
+|85AEE0| db $92, $90, $91, $97, $90, $96, $97 ; WGRTGKT
+|85AEE7| db $96, $94, $95, $95, $94, $93, $93 ; KBYYBPP
+|85AEEE| db $93, $91, $92, $90, $91, $97, $90 ; PRWGRTG
+|85AEF5| db $97, $95, $96, $94, $95, $96, $94 ; TYKBYKB
+|85AEFC| db $90, $92, $93, $95, $92, $90, $91 ; GWPYWGR
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAF03:
-#_85AF03: db $09 ; 9 rows
-#_85AF04: db $96, $90, $00, $00, $00, $91, $95 ; KG...RY
-#_85AF0B: db $90, $96, $94, $97, $94, $91, $96 ; GKBTBRK
-#_85AF12: db $92, $95, $93, $93, $90, $95, $94 ; WYPPGYB
-#_85AF19: db $91, $93, $92, $92, $90, $96, $92 ; RPWWGKW
-#_85AF20: db $94, $96, $95, $94, $96, $93, $91 ; BKYBKPR
-#_85AF27: db $90, $97, $94, $97, $96, $92, $91 ; GTBTKWR
-#_85AF2E: db $97, $95, $96, $92, $95, $97, $94 ; TYKWYTB
-#_85AF35: db $95, $93, $90, $91, $90, $97, $93 ; YPGRGTP
-#_85AF3C: db $97, $91, $94, $92, $91, $93, $97 ; TRBWRPT
+|85AF03| db $09 ; 9 rows
+|85AF04| db $96, $90, $00, $00, $00, $91, $95 ; KG...RY
+|85AF0B| db $90, $96, $94, $97, $94, $91, $96 ; GKBTBRK
+|85AF12| db $92, $95, $93, $93, $90, $95, $94 ; WYPPGYB
+|85AF19| db $91, $93, $92, $92, $90, $96, $92 ; RPWWGKW
+|85AF20| db $94, $96, $95, $94, $96, $93, $91 ; BKYBKPR
+|85AF27| db $90, $97, $94, $97, $96, $92, $91 ; GTBTKWR
+|85AF2E| db $97, $95, $96, $92, $95, $97, $94 ; TYKWYTB
+|85AF35| db $95, $93, $90, $91, $90, $97, $93 ; YPGRGTP
+|85AF3C| db $97, $91, $94, $92, $91, $93, $97 ; TRBWRPT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAF43:
-#_85AF43: db $09 ; 9 rows
-#_85AF44: db $97, $94, $00, $00, $00, $91, $97 ; TB...RT
-#_85AF4B: db $92, $96, $92, $93, $96, $92, $94 ; WKWPKWB
-#_85AF52: db $90, $96, $95, $96, $97, $90, $97 ; GKYKTGT
-#_85AF59: db $93, $94, $90, $91, $91, $93, $92 ; PBGRRPW
-#_85AF60: db $97, $92, $95, $93, $92, $96, $94 ; TWYPWKB
-#_85AF67: db $91, $97, $94, $96, $90, $97, $95 ; RTBKGTY
-#_85AF6E: db $95, $90, $95, $90, $94, $97, $91 ; YGYGBTR
-#_85AF75: db $91, $95, $93, $96, $95, $93, $94 ; RYPKYPB
-#_85AF7C: db $90, $91, $92, $92, $95, $93, $90 ; GRWWYPG
+|85AF43| db $09 ; 9 rows
+|85AF44| db $97, $94, $00, $00, $00, $91, $97 ; TB...RT
+|85AF4B| db $92, $96, $92, $93, $96, $92, $94 ; WKWPKWB
+|85AF52| db $90, $96, $95, $96, $97, $90, $97 ; GKYKTGT
+|85AF59| db $93, $94, $90, $91, $91, $93, $92 ; PBGRRPW
+|85AF60| db $97, $92, $95, $93, $92, $96, $94 ; TWYPWKB
+|85AF67| db $91, $97, $94, $96, $90, $97, $95 ; RTBKGTY
+|85AF6E| db $95, $90, $95, $90, $94, $97, $91 ; YGYGBTR
+|85AF75| db $91, $95, $93, $96, $95, $93, $94 ; RYPKYPB
+|85AF7C| db $90, $91, $92, $92, $95, $93, $90 ; GRWWYPG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAF83:
-#_85AF83: db $09 ; 9 rows
-#_85AF84: db $93, $96, $00, $00, $00, $92, $97 ; PK...WT
-#_85AF8B: db $93, $90, $96, $94, $90, $95, $92 ; PGKBGYW
-#_85AF92: db $90, $96, $97, $95, $91, $97, $91 ; GKTYRTR
-#_85AF99: db $93, $93, $97, $94, $96, $96, $90 ; PPTBKKG
-#_85AFA0: db $93, $95, $95, $91, $94, $91, $93 ; PYYRBRP
-#_85AFA7: db $97, $91, $91, $96, $97, $94, $90 ; TRRKTBG
-#_85AFAE: db $91, $93, $91, $92, $96, $92, $90 ; RPRWKWG
-#_85AFB5: db $95, $95, $93, $92, $95, $97, $92 ; YYPWYTW
-#_85AFBC: db $94, $94, $94, $92, $96, $95, $97 ; BBBWKYT
+|85AF83| db $09 ; 9 rows
+|85AF84| db $93, $96, $00, $00, $00, $92, $97 ; PK...WT
+|85AF8B| db $93, $90, $96, $94, $90, $95, $92 ; PGKBGYW
+|85AF92| db $90, $96, $97, $95, $91, $97, $91 ; GKTYRTR
+|85AF99| db $93, $93, $97, $94, $96, $96, $90 ; PPTBKKG
+|85AFA0| db $93, $95, $95, $91, $94, $91, $93 ; PYYRBRP
+|85AFA7| db $97, $91, $91, $96, $97, $94, $90 ; TRRKTBG
+|85AFAE| db $91, $93, $91, $92, $96, $92, $90 ; RPRWKWG
+|85AFB5| db $95, $95, $93, $92, $95, $97, $92 ; YYPWYTW
+|85AFBC| db $94, $94, $94, $92, $96, $95, $97 ; BBBWKYT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataAFC3:
-#_85AFC3: db $09 ; 9 rows
-#_85AFC4: db $95, $93, $00, $00, $00, $93, $94 ; YP...PB
-#_85AFCB: db $96, $96, $92, $97, $90, $97, $96 ; KKWTGTK
-#_85AFD2: db $95, $96, $97, $91, $92, $93, $95 ; YKTRWPY
-#_85AFD9: db $94, $91, $90, $95, $93, $95, $96 ; BRGYPYK
-#_85AFE0: db $96, $95, $92, $91, $90, $97, $94 ; KYWRGTB
-#_85AFE7: db $91, $91, $93, $92, $91, $92, $97 ; RRPWRWT
-#_85AFEE: db $94, $97, $90, $94, $93, $91, $94 ; BTGBPRB
-#_85AFF5: db $95, $94, $90, $90, $96, $92, $96 ; YBGGKWK
-#_85AFFC: db $97, $92, $93, $93, $90, $92, $90 ; TWPPGWG
+|85AFC3| db $09 ; 9 rows
+|85AFC4| db $95, $93, $00, $00, $00, $93, $94 ; YP...PB
+|85AFCB| db $96, $96, $92, $97, $90, $97, $96 ; KKWTGTK
+|85AFD2| db $95, $96, $97, $91, $92, $93, $95 ; YKTRWPY
+|85AFD9| db $94, $91, $90, $95, $93, $95, $96 ; BRGYPYK
+|85AFE0| db $96, $95, $92, $91, $90, $97, $94 ; KYWRGTB
+|85AFE7| db $91, $91, $93, $92, $91, $92, $97 ; RRPWRWT
+|85AFEE| db $94, $97, $90, $94, $93, $91, $94 ; BTGBPRB
+|85AFF5| db $95, $94, $90, $90, $96, $92, $96 ; YBGGKWK
+|85AFFC| db $97, $92, $93, $93, $90, $92, $90 ; TWPPGWG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB003:
-#_85B003: db $09 ; 9 rows
-#_85B004: db $97, $95, $00, $00, $00, $95, $93 ; TY...YP
-#_85B00B: db $90, $96, $90, $96, $90, $96, $93 ; GKGKGKP
-#_85B012: db $93, $94, $91, $94, $91, $94, $91 ; PBRBRBR
-#_85B019: db $97, $95, $97, $95, $97, $92, $92 ; TYTYTWW
-#_85B020: db $90, $96, $90, $96, $93, $96, $93 ; GKGKPKP
-#_85B027: db $97, $94, $91, $94, $91, $94, $92 ; TBRBRBW
-#_85B02E: db $97, $95, $92, $95, $93, $96, $93 ; TYWYPKP
-#_85B035: db $90, $92, $90, $95, $92, $94, $92 ; GWGYWBW
-#_85B03C: db $90, $94, $91, $95, $97, $91, $97 ; GBRYTRT
+|85B003| db $09 ; 9 rows
+|85B004| db $97, $95, $00, $00, $00, $95, $93 ; TY...YP
+|85B00B| db $90, $96, $90, $96, $90, $96, $93 ; GKGKGKP
+|85B012| db $93, $94, $91, $94, $91, $94, $91 ; PBRBRBR
+|85B019| db $97, $95, $97, $95, $97, $92, $92 ; TYTYTWW
+|85B020| db $90, $96, $90, $96, $93, $96, $93 ; GKGKPKP
+|85B027| db $97, $94, $91, $94, $91, $94, $92 ; TBRBRBW
+|85B02E| db $97, $95, $92, $95, $93, $96, $93 ; TYWYPKP
+|85B035| db $90, $92, $90, $95, $92, $94, $92 ; GWGYWBW
+|85B03C| db $90, $94, $91, $95, $97, $91, $97 ; GBRYTRT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB043:
-#_85B043: db $09 ; 9 rows
-#_85B044: db $96, $95, $00, $00, $00, $95, $97 ; KY...YT
-#_85B04B: db $94, $93, $94, $92, $96, $96, $95 ; BPBWKKY
-#_85B052: db $91, $95, $91, $93, $90, $92, $96 ; RYRPGWK
-#_85B059: db $95, $94, $95, $93, $91, $93, $90 ; YBYPRPG
-#_85B060: db $90, $90, $91, $90, $92, $97, $91 ; GGRGWTR
-#_85B067: db $92, $94, $96, $91, $94, $91, $93 ; WBKRBRP
-#_85B06E: db $93, $90, $92, $94, $97, $90, $94 ; PGWBTGB
-#_85B075: db $97, $96, $97, $97, $92, $96, $96 ; TKTTWKK
-#_85B07C: db $97, $92, $95, $94, $91, $90, $93 ; TWYBRGP
+|85B043| db $09 ; 9 rows
+|85B044| db $96, $95, $00, $00, $00, $95, $97 ; KY...YT
+|85B04B| db $94, $93, $94, $92, $96, $96, $95 ; BPBWKKY
+|85B052| db $91, $95, $91, $93, $90, $92, $96 ; RYRPGWK
+|85B059| db $95, $94, $95, $93, $91, $93, $90 ; YBYPRPG
+|85B060| db $90, $90, $91, $90, $92, $97, $91 ; GGRGWTR
+|85B067| db $92, $94, $96, $91, $94, $91, $93 ; WBKRBRP
+|85B06E| db $93, $90, $92, $94, $97, $90, $94 ; PGWBTGB
+|85B075| db $97, $96, $97, $97, $92, $96, $96 ; TKTTWKK
+|85B07C| db $97, $92, $95, $94, $91, $90, $93 ; TWYBRGP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB083:
-#_85B083: db $09 ; 9 rows
-#_85B084: db $92, $94, $00, $00, $00, $94, $91 ; WB...BR
-#_85B08B: db $90, $91, $96, $97, $94, $93, $95 ; GRKTBPY
-#_85B092: db $95, $96, $90, $91, $95, $93, $90 ; YKGRYPG
-#_85B099: db $97, $90, $94, $95, $90, $91, $91 ; TGBYGRR
-#_85B0A0: db $93, $91, $97, $97, $92, $97, $95 ; PRTTWTY
-#_85B0A7: db $91, $92, $90, $96, $92, $94, $90 ; RWGKWBG
-#_85B0AE: db $93, $92, $96, $93, $96, $93, $96 ; PWKPKPK
-#_85B0B5: db $93, $95, $92, $96, $94, $97, $93 ; PYWKBTP
-#_85B0BC: db $95, $92, $96, $92, $94, $97, $90 ; YWKWBTG
+|85B083| db $09 ; 9 rows
+|85B084| db $92, $94, $00, $00, $00, $94, $91 ; WB...BR
+|85B08B| db $90, $91, $96, $97, $94, $93, $95 ; GRKTBPY
+|85B092| db $95, $96, $90, $91, $95, $93, $90 ; YKGRYPG
+|85B099| db $97, $90, $94, $95, $90, $91, $91 ; TGBYGRR
+|85B0A0| db $93, $91, $97, $97, $92, $97, $95 ; PRTTWTY
+|85B0A7| db $91, $92, $90, $96, $92, $94, $90 ; RWGKWBG
+|85B0AE| db $93, $92, $96, $93, $96, $93, $96 ; PWKPKPK
+|85B0B5| db $93, $95, $92, $96, $94, $97, $93 ; PYWKBTP
+|85B0BC| db $95, $92, $96, $92, $94, $97, $90 ; YWKWBTG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB0C3:
-#_85B0C3: db $09 ; 9 rows
-#_85B0C4: db $95, $94, $00, $00, $00, $94, $95 ; YB...BY
-#_85B0CB: db $96, $90, $91, $95, $91, $97, $90 ; KGRYRTG
-#_85B0D2: db $91, $92, $95, $92, $94, $92, $97 ; RWYWBWT
-#_85B0D9: db $93, $94, $93, $90, $93, $90, $95 ; PBPGPGY
-#_85B0E0: db $96, $91, $95, $94, $95, $91, $97 ; KRYBYRT
-#_85B0E7: db $92, $93, $90, $97, $92, $96, $90 ; WPGTWKG
-#_85B0EE: db $93, $96, $97, $90, $93, $96, $97 ; PKTGPKT
-#_85B0F5: db $96, $91, $96, $93, $90, $91, $92 ; KRKPGRW
-#_85B0FC: db $91, $94, $94, $97, $97, $95, $92 ; RBBTTYW
+|85B0C3| db $09 ; 9 rows
+|85B0C4| db $95, $94, $00, $00, $00, $94, $95 ; YB...BY
+|85B0CB| db $96, $90, $91, $95, $91, $97, $90 ; KGRYRTG
+|85B0D2| db $91, $92, $95, $92, $94, $92, $97 ; RWYWBWT
+|85B0D9| db $93, $94, $93, $90, $93, $90, $95 ; PBPGPGY
+|85B0E0| db $96, $91, $95, $94, $95, $91, $97 ; KRYBYRT
+|85B0E7| db $92, $93, $90, $97, $92, $96, $90 ; WPGTWKG
+|85B0EE| db $93, $96, $97, $90, $93, $96, $97 ; PKTGPKT
+|85B0F5| db $96, $91, $96, $93, $90, $91, $92 ; KRKPGRW
+|85B0FC| db $91, $94, $94, $97, $97, $95, $92 ; RBBTTYW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB103:
-#_85B103: db $09 ; 9 rows
-#_85B104: db $97, $91, $00, $00, $00, $97, $92 ; TR...TW
-#_85B10B: db $92, $90, $95, $91, $94, $91, $96 ; WGYRBRK
-#_85B112: db $93, $94, $92, $90, $93, $90, $97 ; PBWGPGT
-#_85B119: db $94, $95, $94, $95, $92, $96, $92 ; BYBYWKW
-#_85B120: db $92, $91, $93, $91, $90, $97, $91 ; WRPRGTR
-#_85B127: db $97, $93, $90, $97, $94, $93, $97 ; TPGTBPT
-#_85B12E: db $94, $95, $95, $95, $93, $95, $93 ; BYYYPYP
-#_85B135: db $94, $96, $96, $90, $96, $90, $91 ; BKKGKGR
-#_85B13C: db $96, $90, $94, $94, $95, $96, $92 ; KGBBYKW
+|85B103| db $09 ; 9 rows
+|85B104| db $97, $91, $00, $00, $00, $97, $92 ; TR...TW
+|85B10B| db $92, $90, $95, $91, $94, $91, $96 ; WGYRBRK
+|85B112| db $93, $94, $92, $90, $93, $90, $97 ; PBWGPGT
+|85B119| db $94, $95, $94, $95, $92, $96, $92 ; BYBYWKW
+|85B120| db $92, $91, $93, $91, $90, $97, $91 ; WRPRGTR
+|85B127| db $97, $93, $90, $97, $94, $93, $97 ; TPGTBPT
+|85B12E| db $94, $95, $95, $95, $93, $95, $93 ; BYYYPYP
+|85B135| db $94, $96, $96, $90, $96, $90, $91 ; BKKGKGR
+|85B13C| db $96, $90, $94, $94, $95, $96, $92 ; KGBBYKW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB143:
-#_85B143: db $09 ; 9 rows
-#_85B144: db $91, $90, $00, $00, $00, $96, $97 ; RG...KT
-#_85B14B: db $92, $94, $94, $96, $91, $93, $90 ; WBBKRPG
-#_85B152: db $93, $95, $93, $90, $97, $92, $94 ; PYPGTWB
-#_85B159: db $90, $91, $97, $95, $93, $95, $91 ; GRTYPYR
-#_85B160: db $94, $96, $92, $91, $92, $90, $93 ; BKWRWGP
-#_85B167: db $97, $93, $97, $94, $96, $94, $96 ; TPTBKBK
-#_85B16E: db $91, $95, $90, $92, $97, $92, $91 ; RYGWTWR
-#_85B175: db $95, $96, $94, $95, $90, $95, $93 ; YKBYGYP
-#_85B17C: db $92, $92, $91, $97, $93, $96, $95 ; WWRTPKY
+|85B143| db $09 ; 9 rows
+|85B144| db $91, $90, $00, $00, $00, $96, $97 ; RG...KT
+|85B14B| db $92, $94, $94, $96, $91, $93, $90 ; WBBKRPG
+|85B152| db $93, $95, $93, $90, $97, $92, $94 ; PYPGTWB
+|85B159| db $90, $91, $97, $95, $93, $95, $91 ; GRTYPYR
+|85B160| db $94, $96, $92, $91, $92, $90, $93 ; BKWRWGP
+|85B167| db $97, $93, $97, $94, $96, $94, $96 ; TPTBKBK
+|85B16E| db $91, $95, $90, $92, $97, $92, $91 ; RYGWTWR
+|85B175| db $95, $96, $94, $95, $90, $95, $93 ; YKBYGYP
+|85B17C| db $92, $92, $91, $97, $93, $96, $95 ; WWRTPKY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB183:
-#_85B183: db $09 ; 9 rows
-#_85B184: db $90, $92, $00, $00, $00, $96, $94 ; GW...KB
-#_85B18B: db $91, $93, $92, $93, $95, $97, $95 ; RPWPYTY
-#_85B192: db $90, $92, $90, $91, $94, $96, $94 ; GWGRBKB
-#_85B199: db $91, $93, $92, $93, $95, $97, $95 ; RPWPYTY
-#_85B1A0: db $90, $92, $90, $91, $94, $96, $94 ; GWGRBKB
-#_85B1A7: db $91, $93, $92, $93, $95, $97, $95 ; RPWPYTY
-#_85B1AE: db $90, $92, $97, $91, $97, $96, $94 ; GWTRTKB
-#_85B1B5: db $91, $93, $90, $93, $94, $97, $95 ; RPGPBTY
-#_85B1BC: db $90, $92, $97, $91, $97, $96, $94 ; GWTRTKB
+|85B183| db $09 ; 9 rows
+|85B184| db $90, $92, $00, $00, $00, $96, $94 ; GW...KB
+|85B18B| db $91, $93, $92, $93, $95, $97, $95 ; RPWPYTY
+|85B192| db $90, $92, $90, $91, $94, $96, $94 ; GWGRBKB
+|85B199| db $91, $93, $92, $93, $95, $97, $95 ; RPWPYTY
+|85B1A0| db $90, $92, $90, $91, $94, $96, $94 ; GWGRBKB
+|85B1A7| db $91, $93, $92, $93, $95, $97, $95 ; RPWPYTY
+|85B1AE| db $90, $92, $97, $91, $97, $96, $94 ; GWTRTKB
+|85B1B5| db $91, $93, $90, $93, $94, $97, $95 ; RPGPBTY
+|85B1BC| db $90, $92, $97, $91, $97, $96, $94 ; GWTRTKB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB1C3:
-#_85B1C3: db $09 ; 9 rows
-#_85B1C4: db $90, $91, $00, $00, $00, $92, $93 ; GR...WP
-#_85B1CB: db $93, $92, $90, $91, $90, $91, $92 ; PWGRGRW
-#_85B1D2: db $97, $94, $95, $96, $95, $90, $97 ; TBYKYGT
-#_85B1D9: db $96, $97, $94, $94, $94, $97, $94 ; KTBBBTB
-#_85B1E0: db $94, $95, $97, $96, $94, $96, $96 ; BYTKBKK
-#_85B1E7: db $93, $94, $95, $97, $97, $95, $96 ; PBYTTYK
-#_85B1EE: db $95, $96, $95, $92, $96, $91, $92 ; YKYWKRW
-#_85B1F5: db $91, $92, $90, $93, $92, $90, $92 ; RWGPWGW
-#_85B1FC: db $90, $95, $91, $93, $93, $93, $90 ; GYRPPPG
+|85B1C3| db $09 ; 9 rows
+|85B1C4| db $90, $91, $00, $00, $00, $92, $93 ; GR...WP
+|85B1CB| db $93, $92, $90, $91, $90, $91, $92 ; PWGRGRW
+|85B1D2| db $97, $94, $95, $96, $95, $90, $97 ; TBYKYGT
+|85B1D9| db $96, $97, $94, $94, $94, $97, $94 ; KTBBBTB
+|85B1E0| db $94, $95, $97, $96, $94, $96, $96 ; BYTKBKK
+|85B1E7| db $93, $94, $95, $97, $97, $95, $96 ; PBYTTYK
+|85B1EE| db $95, $96, $95, $92, $96, $91, $92 ; YKYWKRW
+|85B1F5| db $91, $92, $90, $93, $92, $90, $92 ; RWGPWGW
+|85B1FC| db $90, $95, $91, $93, $93, $93, $90 ; GYRPPPG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB203:
-#_85B203: db $09 ; 9 rows
-#_85B204: db $90, $96, $00, $00, $00, $92, $96 ; GK...WK
-#_85B20B: db $91, $92, $90, $95, $97, $93, $97 ; RWGYTPT
-#_85B212: db $92, $93, $91, $90, $90, $94, $92 ; WPRGGBW
-#_85B219: db $92, $94, $95, $92, $91, $95, $93 ; WBYWRYP
-#_85B220: db $93, $95, $90, $93, $96, $91, $94 ; PYGPKRB
-#_85B227: db $94, $90, $91, $96, $97, $90, $95 ; BGRKTGY
-#_85B22E: db $95, $91, $92, $97, $92, $91, $96 ; YRWTWRK
-#_85B235: db $96, $94, $96, $90, $93, $94, $97 ; KBKGPBT
-#_85B23C: db $97, $97, $97, $91, $93, $95, $94 ; TTTRPYB
+|85B203| db $09 ; 9 rows
+|85B204| db $90, $96, $00, $00, $00, $92, $96 ; GK...WK
+|85B20B| db $91, $92, $90, $95, $97, $93, $97 ; RWGYTPT
+|85B212| db $92, $93, $91, $90, $90, $94, $92 ; WPRGGBW
+|85B219| db $92, $94, $95, $92, $91, $95, $93 ; WBYWRYP
+|85B220| db $93, $95, $90, $93, $96, $91, $94 ; PYGPKRB
+|85B227| db $94, $90, $91, $96, $97, $90, $95 ; BGRKTGY
+|85B22E| db $95, $91, $92, $97, $92, $91, $96 ; YRWTWRK
+|85B235| db $96, $94, $96, $90, $93, $94, $97 ; KBKGPBT
+|85B23C| db $97, $97, $97, $91, $93, $95, $94 ; TTTRPYB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB243:
-#_85B243: db $09 ; 9 rows
-#_85B244: db $95, $96, $00, $00, $00, $95, $96 ; YK...YK
-#_85B24B: db $96, $93, $94, $90, $91, $97, $96 ; KPBGRTK
-#_85B252: db $91, $91, $96, $92, $97, $92, $91 ; RRKWTWR
-#_85B259: db $95, $90, $93, $90, $95, $95, $94 ; YGPGYYB
-#_85B260: db $94, $92, $91, $94, $93, $97, $93 ; BWRBPTP
-#_85B267: db $91, $95, $94, $95, $90, $94, $96 ; RYBYGBK
-#_85B26E: db $92, $90, $93, $92, $97, $92, $93 ; WGPWTWP
-#_85B275: db $90, $93, $97, $97, $97, $96, $97 ; GPTTTKT
-#_85B27C: db $92, $93, $90, $95, $94, $90, $90 ; WPGYBGG
+|85B243| db $09 ; 9 rows
+|85B244| db $95, $96, $00, $00, $00, $95, $96 ; YK...YK
+|85B24B| db $96, $93, $94, $90, $91, $97, $96 ; KPBGRTK
+|85B252| db $91, $91, $96, $92, $97, $92, $91 ; RRKWTWR
+|85B259| db $95, $90, $93, $90, $95, $95, $94 ; YGPGYYB
+|85B260| db $94, $92, $91, $94, $93, $97, $93 ; BWRBPTP
+|85B267| db $91, $95, $94, $95, $90, $94, $96 ; RYBYGBK
+|85B26E| db $92, $90, $93, $92, $97, $92, $93 ; WGPWTWP
+|85B275| db $90, $93, $97, $97, $97, $96, $97 ; GPTTTKT
+|85B27C| db $92, $93, $90, $95, $94, $90, $90 ; WPGYBGG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB283:
-#_85B283: db $09 ; 9 rows
-#_85B284: db $94, $96, $00, $00, $00, $92, $94 ; BK...WB
-#_85B28B: db $92, $96, $93, $91, $94, $91, $90 ; WKPRBRG
-#_85B292: db $97, $95, $95, $97, $95, $97, $95 ; TYYTYTY
-#_85B299: db $91, $93, $91, $90, $93, $90, $92 ; RPRGPGW
-#_85B2A0: db $95, $97, $96, $96, $91, $96, $97 ; YTKKRKT
-#_85B2A7: db $93, $90, $92, $94, $91, $95, $90 ; PGWBRYG
-#_85B2AE: db $94, $91, $91, $92, $96, $91, $93 ; BRRWKRP
-#_85B2B5: db $92, $90, $95, $96, $94, $93, $90 ; WGYKBPG
-#_85B2BC: db $96, $97, $97, $93, $94, $97, $93 ; KTTPBTP
+|85B283| db $09 ; 9 rows
+|85B284| db $94, $96, $00, $00, $00, $92, $94 ; BK...WB
+|85B28B| db $92, $96, $93, $91, $94, $91, $90 ; WKPRBRG
+|85B292| db $97, $95, $95, $97, $95, $97, $95 ; TYYTYTY
+|85B299| db $91, $93, $91, $90, $93, $90, $92 ; RPRGPGW
+|85B2A0| db $95, $97, $96, $96, $91, $96, $97 ; YTKKRKT
+|85B2A7| db $93, $90, $92, $94, $91, $95, $90 ; PGWBRYG
+|85B2AE| db $94, $91, $91, $92, $96, $91, $93 ; BRRWKRP
+|85B2B5| db $92, $90, $95, $96, $94, $93, $90 ; WGYKBPG
+|85B2BC| db $96, $97, $97, $93, $94, $97, $93 ; KTTPBTP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB2C3:
-#_85B2C3: db $09 ; 9 rows
-#_85B2C4: db $97, $95, $00, $00, $00, $91, $91 ; TY...RR
-#_85B2CB: db $96, $93, $90, $93, $90, $94, $97 ; KPGPGBT
-#_85B2D2: db $91, $95, $96, $94, $96, $91, $92 ; RYKBKRW
-#_85B2D9: db $96, $94, $90, $95, $90, $94, $90 ; KBGYGBG
-#_85B2E0: db $91, $95, $96, $94, $96, $95, $92 ; RYKBKYW
-#_85B2E7: db $96, $94, $91, $95, $92, $94, $90 ; KBRYWBG
-#_85B2EE: db $93, $93, $97, $92, $97, $95, $92 ; PPTWTYW
-#_85B2F5: db $93, $97, $91, $97, $95, $91, $90 ; PTRTYRG
-#_85B2FC: db $97, $93, $93, $92, $92, $94, $92 ; TPPWWBW
+|85B2C3| db $09 ; 9 rows
+|85B2C4| db $97, $95, $00, $00, $00, $91, $91 ; TY...RR
+|85B2CB| db $96, $93, $90, $93, $90, $94, $97 ; KPGPGBT
+|85B2D2| db $91, $95, $96, $94, $96, $91, $92 ; RYKBKRW
+|85B2D9| db $96, $94, $90, $95, $90, $94, $90 ; KBGYGBG
+|85B2E0| db $91, $95, $96, $94, $96, $95, $92 ; RYKBKYW
+|85B2E7| db $96, $94, $91, $95, $92, $94, $90 ; KBRYWBG
+|85B2EE| db $93, $93, $97, $92, $97, $95, $92 ; PPTWTYW
+|85B2F5| db $93, $97, $91, $97, $95, $91, $90 ; PTRTYRG
+|85B2FC| db $97, $93, $93, $92, $92, $94, $92 ; TPPWWBW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB303:
-#_85B303: db $09 ; 9 rows
-#_85B304: db $92, $93, $00, $00, $00, $91, $95 ; WP...RY
-#_85B30B: db $94, $97, $90, $96, $94, $93, $96 ; BTGKBPK
-#_85B312: db $97, $91, $93, $92, $90, $92, $96 ; TRPWGWK
-#_85B319: db $92, $94, $90, $94, $91, $94, $91 ; WBGBRBR
-#_85B320: db $97, $95, $92, $97, $90, $97, $94 ; TYWTGTB
-#_85B327: db $90, $92, $93, $97, $97, $91, $97 ; GWPTTRT
-#_85B32E: db $96, $95, $97, $95, $93, $96, $94 ; KYTYPKB
-#_85B335: db $95, $96, $91, $95, $91, $93, $93 ; YKRYRPP
-#_85B33C: db $90, $95, $96, $90, $90, $94, $96 ; GYKGGBK
+|85B303| db $09 ; 9 rows
+|85B304| db $92, $93, $00, $00, $00, $91, $95 ; WP...RY
+|85B30B| db $94, $97, $90, $96, $94, $93, $96 ; BTGKBPK
+|85B312| db $97, $91, $93, $92, $90, $92, $96 ; TRPWGWK
+|85B319| db $92, $94, $90, $94, $91, $94, $91 ; WBGBRBR
+|85B320| db $97, $95, $92, $97, $90, $97, $94 ; TYWTGTB
+|85B327| db $90, $92, $93, $97, $97, $91, $97 ; GWPTTRT
+|85B32E| db $96, $95, $97, $95, $93, $96, $94 ; KYTYPKB
+|85B335| db $95, $96, $91, $95, $91, $93, $93 ; YKRYRPP
+|85B33C| db $90, $95, $96, $90, $90, $94, $96 ; GYKGGBK
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB343:
-#_85B343: db $09 ; 9 rows
-#_85B344: db $90, $90, $00, $00, $00, $97, $95 ; GG...TY
-#_85B34B: db $95, $94, $92, $92, $96, $91, $91 ; YBWWKRR
-#_85B352: db $97, $93, $96, $94, $94, $94, $96 ; TPKBBBK
-#_85B359: db $92, $95, $90, $95, $97, $95, $91 ; WYGYTYR
-#_85B360: db $96, $97, $94, $93, $92, $96, $95 ; KTBPWKY
-#_85B367: db $92, $96, $91, $97, $91, $93, $96 ; WKRTRPK
-#_85B36E: db $91, $94, $92, $92, $95, $94, $93 ; RBWWYBP
-#_85B375: db $91, $92, $94, $93, $93, $97, $91 ; RWBPPTR
-#_85B37C: db $96, $96, $95, $90, $90, $90, $97 ; KKYGGGT
+|85B343| db $09 ; 9 rows
+|85B344| db $90, $90, $00, $00, $00, $97, $95 ; GG...TY
+|85B34B| db $95, $94, $92, $92, $96, $91, $91 ; YBWWKRR
+|85B352| db $97, $93, $96, $94, $94, $94, $96 ; TPKBBBK
+|85B359| db $92, $95, $90, $95, $97, $95, $91 ; WYGYTYR
+|85B360| db $96, $97, $94, $93, $92, $96, $95 ; KTBPWKY
+|85B367| db $92, $96, $91, $97, $91, $93, $96 ; WKRTRPK
+|85B36E| db $91, $94, $92, $92, $95, $94, $93 ; RBWWYBP
+|85B375| db $91, $92, $94, $93, $93, $97, $91 ; RWBPPTR
+|85B37C| db $96, $96, $95, $90, $90, $90, $97 ; KKYGGGT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB383:
-#_85B383: db $09 ; 9 rows
-#_85B384: db $97, $93, $00, $00, $00, $92, $95 ; TP...WY
-#_85B38B: db $95, $91, $97, $93, $94, $95, $94 ; YRTPBYB
-#_85B392: db $96, $90, $92, $91, $90, $91, $95 ; KGWRGRY
-#_85B399: db $90, $96, $95, $96, $96, $92, $94 ; GKYKKWB
-#_85B3A0: db $93, $95, $91, $94, $97, $97, $97 ; PYRBTTT
-#_85B3A7: db $97, $93, $92, $97, $93, $96, $91 ; TPWTPKR
-#_85B3AE: db $91, $92, $91, $96, $90, $92, $91 ; RWRKGWR
-#_85B3B5: db $93, $94, $95, $94, $96, $94, $94 ; PBYBKBB
-#_85B3BC: db $94, $97, $90, $90, $90, $93, $93 ; BTGGGPP
+|85B383| db $09 ; 9 rows
+|85B384| db $97, $93, $00, $00, $00, $92, $95 ; TP...WY
+|85B38B| db $95, $91, $97, $93, $94, $95, $94 ; YRTPBYB
+|85B392| db $96, $90, $92, $91, $90, $91, $95 ; KGWRGRY
+|85B399| db $90, $96, $95, $96, $96, $92, $94 ; GKYKKWB
+|85B3A0| db $93, $95, $91, $94, $97, $97, $97 ; PYRBTTT
+|85B3A7| db $97, $93, $92, $97, $93, $96, $91 ; TPWTPKR
+|85B3AE| db $91, $92, $91, $96, $90, $92, $91 ; RWRKGWR
+|85B3B5| db $93, $94, $95, $94, $96, $94, $94 ; PBYBKBB
+|85B3BC| db $94, $97, $90, $90, $90, $93, $93 ; BTGGGPP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB3C3:
-#_85B3C3: db $09 ; 9 rows
-#_85B3C4: db $91, $95, $00, $00, $00, $90, $94 ; RY...GB
-#_85B3CB: db $90, $93, $96, $97, $96, $92, $90 ; GPKTKWG
-#_85B3D2: db $92, $93, $91, $94, $93, $94, $95 ; WPRBPBY
-#_85B3D9: db $90, $96, $94, $96, $97, $93, $91 ; GKBKTPR
-#_85B3E0: db $97, $93, $97, $95, $90, $95, $92 ; TPTYGYW
-#_85B3E7: db $94, $90, $95, $90, $96, $93, $96 ; BGYGKPK
-#_85B3EE: db $95, $92, $92, $95, $92, $97, $94 ; YWWYWTB
-#_85B3F5: db $92, $97, $97, $97, $95, $96, $91 ; WTTTYKR
-#_85B3FC: db $94, $94, $90, $91, $91, $91, $96 ; BBGRRRK
+|85B3C3| db $09 ; 9 rows
+|85B3C4| db $91, $95, $00, $00, $00, $90, $94 ; RY...GB
+|85B3CB| db $90, $93, $96, $97, $96, $92, $90 ; GPKTKWG
+|85B3D2| db $92, $93, $91, $94, $93, $94, $95 ; WPRBPBY
+|85B3D9| db $90, $96, $94, $96, $97, $93, $91 ; GKBKTPR
+|85B3E0| db $97, $93, $97, $95, $90, $95, $92 ; TPTYGYW
+|85B3E7| db $94, $90, $95, $90, $96, $93, $96 ; BGYGKPK
+|85B3EE| db $95, $92, $92, $95, $92, $97, $94 ; YWWYWTB
+|85B3F5| db $92, $97, $97, $97, $95, $96, $91 ; WTTTYKR
+|85B3FC| db $94, $94, $90, $91, $91, $91, $96 ; BBGRRRK
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB403:
-#_85B403: db $09 ; 9 rows
-#_85B404: db $91, $94, $00, $00, $00, $93, $93 ; RB...PP
-#_85B40B: db $90, $91, $92, $97, $95, $92, $90 ; GRWTYWG
-#_85B412: db $93, $97, $90, $96, $92, $90, $91 ; PTGKWGR
-#_85B419: db $97, $94, $96, $95, $93, $95, $97 ; TBKYPYT
-#_85B420: db $97, $94, $91, $90, $91, $93, $95 ; TBRGRPY
-#_85B427: db $93, $95, $93, $92, $96, $92, $97 ; PYPWKWT
-#_85B42E: db $95, $92, $94, $93, $92, $94, $90 ; YWBPWBG
-#_85B435: db $96, $96, $96, $91, $93, $91, $95 ; KKKRPRY
-#_85B43C: db $95, $95, $97, $94, $94, $96, $91 ; YYTBBKR
+|85B403| db $09 ; 9 rows
+|85B404| db $91, $94, $00, $00, $00, $93, $93 ; RB...PP
+|85B40B| db $90, $91, $92, $97, $95, $92, $90 ; GRWTYWG
+|85B412| db $93, $97, $90, $96, $92, $90, $91 ; PTGKWGR
+|85B419| db $97, $94, $96, $95, $93, $95, $97 ; TBKYPYT
+|85B420| db $97, $94, $91, $90, $91, $93, $95 ; TBRGRPY
+|85B427| db $93, $95, $93, $92, $96, $92, $97 ; PYPWKWT
+|85B42E| db $95, $92, $94, $93, $92, $94, $90 ; YWBPWBG
+|85B435| db $96, $96, $96, $91, $93, $91, $95 ; KKKRPRY
+|85B43C| db $95, $95, $97, $94, $94, $96, $91 ; YYTBBKR
 
 ;===================================================================================================
 ; TODO some other set of levels
 ;===================================================================================================
 LevelDataB443:
-#_85B443: db $01 ; 1 row
-#_85B444: db $92, $94, $92, $94, $94, $92, $00 ; WBWBBW.
+|85B443| db $01 ; 1 row
+|85B444| db $92, $94, $92, $94, $94, $92, $00 ; WBWBBW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB44B:
-#_85B44B: db $01 ; 1 row
-#_85B44C: db $95, $93, $95, $93, $95, $93, $00 ; YPYPYP.
+|85B44B| db $01 ; 1 row
+|85B44C| db $95, $93, $95, $93, $95, $93, $00 ; YPYPYP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB453:
-#_85B453: db $02 ; 2 rows
-#_85B454: db $00, $97, $00, $00, $91, $00, $00 ; .T..R..
-#_85B45B: db $00, $97, $91, $97, $91, $00, $00 ; .TRTR..
+|85B453| db $02 ; 2 rows
+|85B454| db $00, $97, $00, $00, $91, $00, $00 ; .T..R..
+|85B45B| db $00, $97, $91, $97, $91, $00, $00 ; .TRTR..
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB462:
-#_85B462: db $02 ; 2 rows
-#_85B463: db $90, $00, $90, $00, $00, $94, $00 ; G.G..B.
-#_85B46A: db $94, $00, $94, $00, $00, $90, $00 ; B.B..G.
+|85B462| db $02 ; 2 rows
+|85B463| db $90, $00, $90, $00, $00, $94, $00 ; G.G..B.
+|85B46A| db $94, $00, $94, $00, $00, $90, $00 ; B.B..G.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB471:
-#_85B471: db $01 ; 1 row
-#_85B472: db $94, $94, $95, $95, $95, $94, $00 ; BBYYYB.
+|85B471| db $01 ; 1 row
+|85B472| db $94, $94, $95, $95, $95, $94, $00 ; BBYYYB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB479:
-#_85B479: db $02 ; 2 rows
-#_85B47A: db $00, $97, $00, $00, $00, $95, $00 ; .T...Y.
-#_85B481: db $00, $95, $97, $97, $00, $95, $00 ; .YTT.Y.
+|85B479| db $02 ; 2 rows
+|85B47A| db $00, $97, $00, $00, $00, $95, $00 ; .T...Y.
+|85B481| db $00, $95, $97, $97, $00, $95, $00 ; .YTT.Y.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB488:
-#_85B488: db $02 ; 2 rows
-#_85B489: db $93, $93, $00, $00, $00, $00, $00 ; PP.....
-#_85B490: db $92, $93, $92, $00, $00, $92, $00 ; WPW..W.
+|85B488| db $02 ; 2 rows
+|85B489| db $93, $93, $00, $00, $00, $00, $00 ; PP.....
+|85B490| db $92, $93, $92, $00, $00, $92, $00 ; WPW..W.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB497:
-#_85B497: db $02 ; 2 rows
-#_85B498: db $93, $00, $00, $00, $00, $00, $00 ; P......
-#_85B49F: db $97, $00, $93, $93, $97, $97, $00 ; T.PPTT.
+|85B497| db $02 ; 2 rows
+|85B498| db $93, $00, $00, $00, $00, $00, $00 ; P......
+|85B49F| db $97, $00, $93, $93, $97, $97, $00 ; T.PPTT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB4A6:
-#_85B4A6: db $02 ; 2 rows
-#_85B4A7: db $90, $90, $91, $95, $95, $95, $00 ; GGRYYY.
-#_85B4AE: db $90, $91, $90, $91, $90, $91, $00 ; GRGRGR.
+|85B4A6| db $02 ; 2 rows
+|85B4A7| db $90, $90, $91, $95, $95, $95, $00 ; GGRYYY.
+|85B4AE| db $90, $91, $90, $91, $90, $91, $00 ; GRGRGR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB4B5:
-#_85B4B5: db $02 ; 2 rows
-#_85B4B6: db $95, $92, $95, $94, $92, $94, $00 ; YWYBWB.
-#_85B4BD: db $95, $95, $92, $92, $94, $94, $00 ; YYWWBB.
+|85B4B5| db $02 ; 2 rows
+|85B4B6| db $95, $92, $95, $94, $92, $94, $00 ; YWYBWB.
+|85B4BD| db $95, $95, $92, $92, $94, $94, $00 ; YYWWBB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB4C4:
-#_85B4C4: db $03 ; 3 rows
-#_85B4C5: db $93, $95, $92, $94, $93, $94, $00 ; PYWBPB.
-#_85B4CC: db $94, $92, $95, $92, $95, $92, $00 ; BWYWYW.
-#_85B4D3: db $93, $94, $93, $94, $93, $95, $00 ; PBPBPY.
+|85B4C4| db $03 ; 3 rows
+|85B4C5| db $93, $95, $92, $94, $93, $94, $00 ; PYWBPB.
+|85B4CC| db $94, $92, $95, $92, $95, $92, $00 ; BWYWYW.
+|85B4D3| db $93, $94, $93, $94, $93, $95, $00 ; PBPBPY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB4DA:
-#_85B4DA: db $03 ; 3 rows
-#_85B4DB: db $90, $97, $92, $94, $90, $94, $00 ; GTWBGB.
-#_85B4E2: db $90, $94, $90, $97, $97, $92, $00 ; GBGTTW.
-#_85B4E9: db $97, $92, $90, $94, $92, $94, $00 ; TWGBWB.
+|85B4DA| db $03 ; 3 rows
+|85B4DB| db $90, $97, $92, $94, $90, $94, $00 ; GTWBGB.
+|85B4E2| db $90, $94, $90, $97, $97, $92, $00 ; GBGTTW.
+|85B4E9| db $97, $92, $90, $94, $92, $94, $00 ; TWGBWB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB4F0:
-#_85B4F0: db $06 ; 6 rows
-#_85B4F1: db $94, $91, $97, $95, $91, $92, $00 ; BRTYRW.
-#_85B4F8: db $91, $97, $90, $91, $93, $95, $00 ; RTGRPY.
-#_85B4FF: db $90, $94, $97, $92, $94, $95, $00 ; GBTWBY.
-#_85B506: db $94, $93, $91, $97, $95, $92, $00 ; BPRTYW.
-#_85B50D: db $91, $95, $94, $90, $90, $93, $00 ; RYBGGP.
-#_85B514: db $95, $92, $92, $93, $97, $90, $00 ; YWWPTG.
+|85B4F0| db $06 ; 6 rows
+|85B4F1| db $94, $91, $97, $95, $91, $92, $00 ; BRTYRW.
+|85B4F8| db $91, $97, $90, $91, $93, $95, $00 ; RTGRPY.
+|85B4FF| db $90, $94, $97, $92, $94, $95, $00 ; GBTWBY.
+|85B506| db $94, $93, $91, $97, $95, $92, $00 ; BPRTYW.
+|85B50D| db $91, $95, $94, $90, $90, $93, $00 ; RYBGGP.
+|85B514| db $95, $92, $92, $93, $97, $90, $00 ; YWWPTG.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB51B:
-#_85B51B: db $06 ; 6 rows
-#_85B51C: db $92, $93, $95, $91, $90, $93, $00 ; WPYRGP.
-#_85B523: db $92, $97, $95, $94, $97, $94, $00 ; WTYBTB.
-#_85B52A: db $90, $93, $91, $92, $91, $90, $00 ; GPRWRG.
-#_85B531: db $93, $95, $97, $94, $94, $91, $00 ; PYTBBR.
-#_85B538: db $93, $94, $90, $93, $95, $97, $00 ; PBGPYT.
-#_85B53F: db $95, $91, $91, $90, $92, $97, $00 ; YRRGWT.
+|85B51B| db $06 ; 6 rows
+|85B51C| db $92, $93, $95, $91, $90, $93, $00 ; WPYRGP.
+|85B523| db $92, $97, $95, $94, $97, $94, $00 ; WTYBTB.
+|85B52A| db $90, $93, $91, $92, $91, $90, $00 ; GPRWRG.
+|85B531| db $93, $95, $97, $94, $94, $91, $00 ; PYTBBR.
+|85B538| db $93, $94, $90, $93, $95, $97, $00 ; PBGPYT.
+|85B53F| db $95, $91, $91, $90, $92, $97, $00 ; YRRGWT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB546:
-#_85B546: db $06 ; 6 rows
-#_85B547: db $93, $95, $92, $97, $93, $91, $00 ; PYWTPR.
-#_85B54E: db $95, $91, $97, $94, $90, $94, $00 ; YRTBGB.
-#_85B555: db $90, $92, $93, $97, $92, $90, $00 ; GWPTWG.
-#_85B55C: db $92, $93, $91, $97, $95, $91, $00 ; WPRTYR.
-#_85B563: db $93, $97, $94, $90, $91, $91, $00 ; PTBGRR.
-#_85B56A: db $95, $95, $95, $90, $97, $94, $00 ; YYYGTB.
+|85B546| db $06 ; 6 rows
+|85B547| db $93, $95, $92, $97, $93, $91, $00 ; PYWTPR.
+|85B54E| db $95, $91, $97, $94, $90, $94, $00 ; YRTBGB.
+|85B555| db $90, $92, $93, $97, $92, $90, $00 ; GWPTWG.
+|85B55C| db $92, $93, $91, $97, $95, $91, $00 ; WPRTYR.
+|85B563| db $93, $97, $94, $90, $91, $91, $00 ; PTBGRR.
+|85B56A| db $95, $95, $95, $90, $97, $94, $00 ; YYYGTB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB571:
-#_85B571: db $06 ; 6 rows
-#_85B572: db $97, $94, $92, $93, $92, $95, $00 ; TBWPWY.
-#_85B579: db $90, $92, $95, $91, $90, $97, $00 ; GWYRGT.
-#_85B580: db $95, $94, $90, $91, $93, $94, $00 ; YBGRPB.
-#_85B587: db $97, $91, $97, $91, $94, $90, $00 ; TRTRBG.
-#_85B58E: db $93, $95, $92, $92, $93, $90, $00 ; PYWWPG.
-#_85B595: db $91, $97, $95, $94, $91, $93, $00 ; RTYBRP.
+|85B571| db $06 ; 6 rows
+|85B572| db $97, $94, $92, $93, $92, $95, $00 ; TBWPWY.
+|85B579| db $90, $92, $95, $91, $90, $97, $00 ; GWYRGT.
+|85B580| db $95, $94, $90, $91, $93, $94, $00 ; YBGRPB.
+|85B587| db $97, $91, $97, $91, $94, $90, $00 ; TRTRBG.
+|85B58E| db $93, $95, $92, $92, $93, $90, $00 ; PYWWPG.
+|85B595| db $91, $97, $95, $94, $91, $93, $00 ; RTYBRP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB59C:
-#_85B59C: db $06 ; 6 rows
-#_85B59D: db $91, $93, $97, $94, $95, $90, $00 ; RPTBYG.
-#_85B5A4: db $93, $92, $94, $90, $93, $91, $00 ; PWBGPR.
-#_85B5AB: db $90, $91, $90, $92, $95, $97, $00 ; GRGWYT.
-#_85B5B2: db $91, $95, $93, $91, $90, $97, $00 ; RYPRGT.
-#_85B5B9: db $92, $97, $97, $94, $94, $93, $00 ; WTTBBP.
-#_85B5C0: db $95, $97, $92, $92, $95, $94, $00 ; YTWWYB.
+|85B59C| db $06 ; 6 rows
+|85B59D| db $91, $93, $97, $94, $95, $90, $00 ; RPTBYG.
+|85B5A4| db $93, $92, $94, $90, $93, $91, $00 ; PWBGPR.
+|85B5AB| db $90, $91, $90, $92, $95, $97, $00 ; GRGWYT.
+|85B5B2| db $91, $95, $93, $91, $90, $97, $00 ; RYPRGT.
+|85B5B9| db $92, $97, $97, $94, $94, $93, $00 ; WTTBBP.
+|85B5C0| db $95, $97, $92, $92, $95, $94, $00 ; YTWWYB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB5C7:
-#_85B5C7: db $06 ; 6 rows
-#_85B5C8: db $92, $95, $97, $94, $92, $93, $00 ; WYTBWP.
-#_85B5CF: db $95, $91, $94, $97, $90, $92, $00 ; YRBTGW.
-#_85B5D6: db $91, $97, $90, $92, $95, $95, $00 ; RTGWYY.
-#_85B5DD: db $91, $93, $90, $91, $92, $97, $00 ; RPGRWT.
-#_85B5E4: db $93, $94, $95, $97, $92, $91, $00 ; PBYTWR.
-#_85B5EB: db $90, $94, $93, $90, $93, $94, $00 ; GBPGPB.
+|85B5C7| db $06 ; 6 rows
+|85B5C8| db $92, $95, $97, $94, $92, $93, $00 ; WYTBWP.
+|85B5CF| db $95, $91, $94, $97, $90, $92, $00 ; YRBTGW.
+|85B5D6| db $91, $97, $90, $92, $95, $95, $00 ; RTGWYY.
+|85B5DD| db $91, $93, $90, $91, $92, $97, $00 ; RPGRWT.
+|85B5E4| db $93, $94, $95, $97, $92, $91, $00 ; PBYTWR.
+|85B5EB| db $90, $94, $93, $90, $93, $94, $00 ; GBPGPB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB5F2:
-#_85B5F2: db $06 ; 6 rows
-#_85B5F3: db $91, $92, $93, $90, $95, $91, $00 ; RWPGYR.
-#_85B5FA: db $91, $97, $95, $94, $94, $92, $00 ; RTYBBW.
-#_85B601: db $97, $90, $93, $91, $90, $94, $00 ; TGPRGB.
-#_85B608: db $94, $92, $93, $90, $92, $94, $00 ; BWPGWB.
-#_85B60F: db $92, $97, $91, $90, $97, $97, $00 ; WTRGTT.
-#_85B616: db $95, $95, $94, $93, $93, $93, $00 ; YYBPPP.
+|85B5F2| db $06 ; 6 rows
+|85B5F3| db $91, $92, $93, $90, $95, $91, $00 ; RWPGYR.
+|85B5FA| db $91, $97, $95, $94, $94, $92, $00 ; RTYBBW.
+|85B601| db $97, $90, $93, $91, $90, $94, $00 ; TGPRGB.
+|85B608| db $94, $92, $93, $90, $92, $94, $00 ; BWPGWB.
+|85B60F| db $92, $97, $91, $90, $97, $97, $00 ; WTRGTT.
+|85B616| db $95, $95, $94, $93, $93, $93, $00 ; YYBPPP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB61D:
-#_85B61D: db $07 ; 7 rows
-#_85B61E: db $94, $95, $93, $97, $94, $95, $00 ; BYPTBY.
-#_85B625: db $91, $92, $95, $91, $90, $92, $00 ; RWYRGW.
-#_85B62C: db $91, $90, $92, $93, $94, $90, $00 ; RGWPBG.
-#_85B633: db $93, $91, $94, $97, $91, $93, $00 ; PRBTRP.
-#_85B63A: db $97, $97, $97, $90, $97, $93, $00 ; TTTGTP.
-#_85B641: db $93, $90, $94, $90, $92, $92, $00 ; PGBGWW.
-#_85B648: db $95, $95, $95, $94, $91, $92, $00 ; YYYBRW.
+|85B61D| db $07 ; 7 rows
+|85B61E| db $94, $95, $93, $97, $94, $95, $00 ; BYPTBY.
+|85B625| db $91, $92, $95, $91, $90, $92, $00 ; RWYRGW.
+|85B62C| db $91, $90, $92, $93, $94, $90, $00 ; RGWPBG.
+|85B633| db $93, $91, $94, $97, $91, $93, $00 ; PRBTRP.
+|85B63A| db $97, $97, $97, $90, $97, $93, $00 ; TTTGTP.
+|85B641| db $93, $90, $94, $90, $92, $92, $00 ; PGBGWW.
+|85B648| db $95, $95, $95, $94, $91, $92, $00 ; YYYBRW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB64F:
-#_85B64F: db $08 ; 8 rows
-#_85B650: db $91, $00, $00, $00, $00, $93, $00 ; R....P.
-#_85B657: db $94, $90, $92, $95, $93, $90, $00 ; BGWYPG.
-#_85B65E: db $90, $97, $91, $92, $95, $91, $00 ; GTRWYR.
-#_85B665: db $97, $93, $95, $90, $97, $91, $00 ; TPYGTR.
-#_85B66C: db $92, $94, $94, $90, $97, $92, $00 ; WBBGTW.
-#_85B673: db $95, $93, $97, $93, $94, $93, $00 ; YPTPBP.
-#_85B67A: db $95, $90, $93, $95, $91, $97, $00 ; YGPYRT.
-#_85B681: db $91, $92, $92, $95, $91, $94, $00 ; RWWYRB.
+|85B64F| db $08 ; 8 rows
+|85B650| db $91, $00, $00, $00, $00, $93, $00 ; R....P.
+|85B657| db $94, $90, $92, $95, $93, $90, $00 ; BGWYPG.
+|85B65E| db $90, $97, $91, $92, $95, $91, $00 ; GTRWYR.
+|85B665| db $97, $93, $95, $90, $97, $91, $00 ; TPYGTR.
+|85B66C| db $92, $94, $94, $90, $97, $92, $00 ; WBBGTW.
+|85B673| db $95, $93, $97, $93, $94, $93, $00 ; YPTPBP.
+|85B67A| db $95, $90, $93, $95, $91, $97, $00 ; YGPYRT.
+|85B681| db $91, $92, $92, $95, $91, $94, $00 ; RWWYRB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB688:
-#_85B688: db $08 ; 8 rows
-#_85B689: db $00, $97, $00, $00, $97, $00, $00 ; .T..T..
-#_85B690: db $94, $92, $93, $91, $90, $94, $00 ; BWPRGB.
-#_85B697: db $91, $90, $95, $94, $92, $95, $00 ; RGYBWY.
-#_85B69E: db $94, $95, $93, $93, $90, $90, $00 ; BYPPGG.
-#_85B6A5: db $91, $92, $90, $91, $93, $95, $00 ; RWGRPY.
-#_85B6AC: db $97, $91, $95, $94, $95, $94, $00 ; TRYBYB.
-#_85B6B3: db $93, $92, $97, $92, $90, $90, $00 ; PWTWGG.
-#_85B6BA: db $97, $92, $97, $95, $92, $93, $00 ; TWTYWP.
+|85B688| db $08 ; 8 rows
+|85B689| db $00, $97, $00, $00, $97, $00, $00 ; .T..T..
+|85B690| db $94, $92, $93, $91, $90, $94, $00 ; BWPRGB.
+|85B697| db $91, $90, $95, $94, $92, $95, $00 ; RGYBWY.
+|85B69E| db $94, $95, $93, $93, $90, $90, $00 ; BYPPGG.
+|85B6A5| db $91, $92, $90, $91, $93, $95, $00 ; RWGRPY.
+|85B6AC| db $97, $91, $95, $94, $95, $94, $00 ; TRYBYB.
+|85B6B3| db $93, $92, $97, $92, $90, $90, $00 ; PWTWGG.
+|85B6BA| db $97, $92, $97, $95, $92, $93, $00 ; TWTYWP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB6C1:
-#_85B6C1: db $09 ; 9 rows
-#_85B6C2: db $97, $92, $92, $92, $91, $94, $00 ; TWWWRB.
-#_85B6C9: db $97, $95, $95, $95, $90, $95, $00 ; TYYYGY.
-#_85B6D0: db $93, $90, $97, $90, $91, $94, $00 ; PGTGRB.
-#_85B6D7: db $93, $93, $93, $92, $94, $95, $00 ; PPPWBY.
-#_85B6DE: db $93, $97, $92, $93, $91, $92, $00 ; PTWPRW.
-#_85B6E5: db $94, $94, $90, $91, $97, $91, $00 ; BBGRTR.
-#_85B6EC: db $97, $90, $95, $93, $97, $91, $00 ; TGYPTR.
-#_85B6F3: db $90, $95, $91, $92, $90, $97, $00 ; GYRWGT.
-#_85B6FA: db $90, $92, $92, $94, $94, $93, $00 ; GWWBBP.
+|85B6C1| db $09 ; 9 rows
+|85B6C2| db $97, $92, $92, $92, $91, $94, $00 ; TWWWRB.
+|85B6C9| db $97, $95, $95, $95, $90, $95, $00 ; TYYYGY.
+|85B6D0| db $93, $90, $97, $90, $91, $94, $00 ; PGTGRB.
+|85B6D7| db $93, $93, $93, $92, $94, $95, $00 ; PPPWBY.
+|85B6DE| db $93, $97, $92, $93, $91, $92, $00 ; PTWPRW.
+|85B6E5| db $94, $94, $90, $91, $97, $91, $00 ; BBGRTR.
+|85B6EC| db $97, $90, $95, $93, $97, $91, $00 ; TGYPTR.
+|85B6F3| db $90, $95, $91, $92, $90, $97, $00 ; GYRWGT.
+|85B6FA| db $90, $92, $92, $94, $94, $93, $00 ; GWWBBP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB701:
-#_85B701: db $09 ; 9 rows
-#_85B702: db $93, $95, $91, $94, $90, $95, $00 ; PYRBGY.
-#_85B709: db $93, $90, $91, $93, $97, $92, $00 ; PGRPTW.
-#_85B710: db $93, $95, $97, $92, $94, $90, $00 ; PYTWBG.
-#_85B717: db $97, $97, $95, $90, $97, $94, $00 ; TTYGTB.
-#_85B71E: db $95, $94, $90, $92, $90, $97, $00 ; YBGWGT.
-#_85B725: db $94, $91, $92, $92, $91, $91, $00 ; BRWWRR.
-#_85B72C: db $94, $95, $90, $95, $94, $91, $00 ; BYGYBR.
-#_85B733: db $94, $90, $97, $97, $95, $91, $00 ; BGTTYR.
-#_85B73A: db $92, $92, $94, $93, $93, $95, $00 ; WWBPPY.
+|85B701| db $09 ; 9 rows
+|85B702| db $93, $95, $91, $94, $90, $95, $00 ; PYRBGY.
+|85B709| db $93, $90, $91, $93, $97, $92, $00 ; PGRPTW.
+|85B710| db $93, $95, $97, $92, $94, $90, $00 ; PYTWBG.
+|85B717| db $97, $97, $95, $90, $97, $94, $00 ; TTYGTB.
+|85B71E| db $95, $94, $90, $92, $90, $97, $00 ; YBGWGT.
+|85B725| db $94, $91, $92, $92, $91, $91, $00 ; BRWWRR.
+|85B72C| db $94, $95, $90, $95, $94, $91, $00 ; BYGYBR.
+|85B733| db $94, $90, $97, $97, $95, $91, $00 ; BGTTYR.
+|85B73A| db $92, $92, $94, $93, $93, $95, $00 ; WWBPPY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB741:
-#_85B741: db $02 ; 2 rows
-#_85B742: db $92, $90, $90, $94, $94, $90, $00 ; WGGBBG.
-#_85B749: db $94, $92, $94, $90, $92, $92, $00 ; BWBGWW.
+|85B741| db $02 ; 2 rows
+|85B742| db $92, $90, $90, $94, $94, $90, $00 ; WGGBBG.
+|85B749| db $94, $92, $94, $90, $92, $92, $00 ; BWBGWW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB750:
-#_85B750: db $02 ; 2 rows
-#_85B751: db $97, $91, $95, $97, $97, $95, $00 ; TRYTTY.
-#_85B758: db $91, $95, $91, $95, $91, $97, $00 ; RYRYRT.
+|85B750| db $02 ; 2 rows
+|85B751| db $97, $91, $95, $97, $97, $95, $00 ; TRYTTY.
+|85B758| db $91, $95, $91, $95, $91, $97, $00 ; RYRYRT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB75F:
-#_85B75F: db $03 ; 3 rows
-#_85B760: db $00, $94, $00, $00, $92, $95, $00 ; .B..WY.
-#_85B767: db $00, $92, $00, $00, $94, $95, $00 ; .W..BY.
-#_85B76E: db $94, $92, $94, $95, $95, $92, $00 ; BWBYYW.
+|85B75F| db $03 ; 3 rows
+|85B760| db $00, $94, $00, $00, $92, $95, $00 ; .B..WY.
+|85B767| db $00, $92, $00, $00, $94, $95, $00 ; .W..BY.
+|85B76E| db $94, $92, $94, $95, $95, $92, $00 ; BWBYYW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB775:
-#_85B775: db $04 ; 4 rows
-#_85B776: db $00, $00, $93, $97, $95, $00, $00 ; ..PTY..
-#_85B77D: db $00, $00, $95, $97, $93, $00, $00 ; ..YTP..
-#_85B784: db $00, $00, $93, $95, $97, $00, $00 ; ..PYT..
-#_85B78B: db $00, $00, $95, $93, $97, $00, $00 ; ..YPT..
+|85B775| db $04 ; 4 rows
+|85B776| db $00, $00, $93, $97, $95, $00, $00 ; ..PTY..
+|85B77D| db $00, $00, $95, $97, $93, $00, $00 ; ..YTP..
+|85B784| db $00, $00, $93, $95, $97, $00, $00 ; ..PYT..
+|85B78B| db $00, $00, $95, $93, $97, $00, $00 ; ..YPT..
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB792:
-#_85B792: db $06 ; 6 rows
-#_85B793: db $91, $95, $94, $90, $97, $91, $00 ; RYBGTR.
-#_85B79A: db $95, $90, $94, $92, $90, $91, $00 ; YGBWGR.
-#_85B7A1: db $92, $97, $92, $91, $95, $97, $00 ; WTWRYT.
-#_85B7A8: db $97, $91, $90, $91, $90, $97, $00 ; TRGRGT.
-#_85B7AF: db $94, $90, $95, $94, $92, $95, $00 ; BGYBWY.
-#_85B7B6: db $92, $94, $95, $97, $94, $92, $00 ; WBYTBW.
+|85B792| db $06 ; 6 rows
+|85B793| db $91, $95, $94, $90, $97, $91, $00 ; RYBGTR.
+|85B79A| db $95, $90, $94, $92, $90, $91, $00 ; YGBWGR.
+|85B7A1| db $92, $97, $92, $91, $95, $97, $00 ; WTWRYT.
+|85B7A8| db $97, $91, $90, $91, $90, $97, $00 ; TRGRGT.
+|85B7AF| db $94, $90, $95, $94, $92, $95, $00 ; BGYBWY.
+|85B7B6| db $92, $94, $95, $97, $94, $92, $00 ; WBYTBW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB7BD:
-#_85B7BD: db $06 ; 6 rows
-#_85B7BE: db $95, $92, $94, $93, $91, $94, $00 ; YWBPRB.
-#_85B7C5: db $92, $91, $97, $94, $95, $91, $00 ; WRTBYR.
-#_85B7CC: db $94, $95, $91, $97, $91, $92, $00 ; BYRTRW.
-#_85B7D3: db $95, $93, $94, $92, $93, $97, $00 ; YPBWPT.
-#_85B7DA: db $93, $97, $92, $93, $94, $92, $00 ; PTWPBW.
-#_85B7E1: db $97, $93, $95, $91, $95, $97, $00 ; TPYRYT.
+|85B7BD| db $06 ; 6 rows
+|85B7BE| db $95, $92, $94, $93, $91, $94, $00 ; YWBPRB.
+|85B7C5| db $92, $91, $97, $94, $95, $91, $00 ; WRTBYR.
+|85B7CC| db $94, $95, $91, $97, $91, $92, $00 ; BYRTRW.
+|85B7D3| db $95, $93, $94, $92, $93, $97, $00 ; YPBWPT.
+|85B7DA| db $93, $97, $92, $93, $94, $92, $00 ; PTWPBW.
+|85B7E1| db $97, $93, $95, $91, $95, $97, $00 ; TPYRYT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB7E8:
-#_85B7E8: db $06 ; 6 rows
-#_85B7E9: db $95, $93, $92, $97, $95, $94, $00 ; YPWTYB.
-#_85B7F0: db $93, $90, $97, $90, $92, $93, $00 ; PGTGWP.
-#_85B7F7: db $94, $94, $93, $92, $90, $93, $00 ; BBPWGP.
-#_85B7FE: db $90, $92, $95, $94, $95, $95, $00 ; GWYBYY.
-#_85B805: db $97, $95, $90, $97, $94, $90, $00 ; TYGTBG.
-#_85B80C: db $92, $94, $93, $97, $97, $92, $00 ; WBPTTW.
+|85B7E8| db $06 ; 6 rows
+|85B7E9| db $95, $93, $92, $97, $95, $94, $00 ; YPWTYB.
+|85B7F0| db $93, $90, $97, $90, $92, $93, $00 ; PGTGWP.
+|85B7F7| db $94, $94, $93, $92, $90, $93, $00 ; BBPWGP.
+|85B7FE| db $90, $92, $95, $94, $95, $95, $00 ; GWYBYY.
+|85B805| db $97, $95, $90, $97, $94, $90, $00 ; TYGTBG.
+|85B80C| db $92, $94, $93, $97, $97, $92, $00 ; WBPTTW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB813:
-#_85B813: db $06 ; 6 rows
-#_85B814: db $93, $93, $95, $92, $93, $95, $00 ; PPYWPY.
-#_85B81B: db $94, $90, $94, $95, $92, $94, $00 ; BGBYWB.
-#_85B822: db $90, $95, $92, $97, $93, $90, $00 ; GYWTPG.
-#_85B829: db $92, $93, $90, $93, $95, $97, $00 ; WPGPYT.
-#_85B830: db $94, $94, $97, $90, $94, $97, $00 ; BBTGBT.
-#_85B837: db $90, $97, $92, $97, $95, $92, $00 ; GTWTYW.
+|85B813| db $06 ; 6 rows
+|85B814| db $93, $93, $95, $92, $93, $95, $00 ; PPYWPY.
+|85B81B| db $94, $90, $94, $95, $92, $94, $00 ; BGBYWB.
+|85B822| db $90, $95, $92, $97, $93, $90, $00 ; GYWTPG.
+|85B829| db $92, $93, $90, $93, $95, $97, $00 ; WPGPYT.
+|85B830| db $94, $94, $97, $90, $94, $97, $00 ; BBTGBT.
+|85B837| db $90, $97, $92, $97, $95, $92, $00 ; GTWTYW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB83E:
-#_85B83E: db $04 ; 4 rows
-#_85B83F: db $00, $90, $94, $90, $94, $90, $00 ; .GBGBG.
-#_85B846: db $00, $95, $95, $94, $95, $94, $00 ; .YYBYB.
-#_85B84D: db $00, $94, $90, $95, $95, $95, $00 ; .BGYYY.
-#_85B854: db $00, $95, $94, $90, $94, $90, $00 ; .YBGBG.
+|85B83E| db $04 ; 4 rows
+|85B83F| db $00, $90, $94, $90, $94, $90, $00 ; .GBGBG.
+|85B846| db $00, $95, $95, $94, $95, $94, $00 ; .YYBYB.
+|85B84D| db $00, $94, $90, $95, $95, $95, $00 ; .BGYYY.
+|85B854| db $00, $95, $94, $90, $94, $90, $00 ; .YBGBG.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB85B:
-#_85B85B: db $03 ; 3 rows
-#_85B85C: db $91, $95, $97, $95, $91, $97, $00 ; RYTYRT.
-#_85B863: db $95, $91, $91, $95, $97, $95, $00 ; YRRYTY.
-#_85B86A: db $91, $95, $97, $97, $97, $91, $00 ; RYTTTR.
+|85B85B| db $03 ; 3 rows
+|85B85C| db $91, $95, $97, $95, $91, $97, $00 ; RYTYRT.
+|85B863| db $95, $91, $91, $95, $97, $95, $00 ; YRRYTY.
+|85B86A| db $91, $95, $97, $97, $97, $91, $00 ; RYTTTR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB871:
-#_85B871: db $03 ; 3 rows
-#_85B872: db $92, $95, $95, $92, $94, $94, $00 ; WYYWBB.
-#_85B879: db $94, $95, $94, $94, $92, $95, $00 ; BYBBWY.
-#_85B880: db $92, $94, $92, $95, $95, $92, $00 ; WBWYYW.
+|85B871| db $03 ; 3 rows
+|85B872| db $92, $95, $95, $92, $94, $94, $00 ; WYYWBB.
+|85B879| db $94, $95, $94, $94, $92, $95, $00 ; BYBBWY.
+|85B880| db $92, $94, $92, $95, $95, $92, $00 ; WBWYYW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB887:
-#_85B887: db $04 ; 4 rows
-#_85B888: db $93, $97, $00, $93, $97, $95, $00 ; PT.PTY.
-#_85B88F: db $97, $95, $00, $95, $97, $95, $00 ; TY.YTY.
-#_85B896: db $95, $93, $00, $97, $93, $93, $00 ; YP.TPP.
-#_85B89D: db $97, $93, $00, $95, $95, $93, $00 ; TP.YYP.
+|85B887| db $04 ; 4 rows
+|85B888| db $93, $97, $00, $93, $97, $95, $00 ; PT.PTY.
+|85B88F| db $97, $95, $00, $95, $97, $95, $00 ; TY.YTY.
+|85B896| db $95, $93, $00, $97, $93, $93, $00 ; YP.TPP.
+|85B89D| db $97, $93, $00, $95, $95, $93, $00 ; TP.YYP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB8A4:
-#_85B8A4: db $04 ; 4 rows
-#_85B8A5: db $90, $00, $00, $00, $00, $94, $00 ; G....B.
-#_85B8AC: db $91, $94, $00, $00, $91, $90, $00 ; RB..RG.
-#_85B8B3: db $94, $90, $91, $90, $94, $90, $00 ; BGRGBG.
-#_85B8BA: db $90, $91, $94, $91, $94, $91, $00 ; GRBRBR.
+|85B8A4| db $04 ; 4 rows
+|85B8A5| db $90, $00, $00, $00, $00, $94, $00 ; G....B.
+|85B8AC| db $91, $94, $00, $00, $91, $90, $00 ; RB..RG.
+|85B8B3| db $94, $90, $91, $90, $94, $90, $00 ; BGRGBG.
+|85B8BA| db $90, $91, $94, $91, $94, $91, $00 ; GRBRBR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB8C1:
-#_85B8C1: db $04 ; 4 rows
-#_85B8C2: db $00, $00, $95, $90, $00, $00, $00 ; ..YG...
-#_85B8C9: db $00, $90, $90, $95, $90, $00, $00 ; .GGYG..
-#_85B8D0: db $91, $95, $91, $90, $91, $91, $00 ; RYRGRR.
-#_85B8D7: db $90, $91, $95, $91, $95, $95, $00 ; GRYRYY.
+|85B8C1| db $04 ; 4 rows
+|85B8C2| db $00, $00, $95, $90, $00, $00, $00 ; ..YG...
+|85B8C9| db $00, $90, $90, $95, $90, $00, $00 ; .GGYG..
+|85B8D0| db $91, $95, $91, $90, $91, $91, $00 ; RYRGRR.
+|85B8D7| db $90, $91, $95, $91, $95, $95, $00 ; GRYRYY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB8DE:
-#_85B8DE: db $04 ; 4 rows
-#_85B8DF: db $00, $90, $95, $90, $00, $90, $00 ; .GYG.G.
-#_85B8E6: db $00, $90, $94, $95, $00, $94, $00 ; .GBY.B.
-#_85B8ED: db $90, $94, $95, $95, $90, $95, $00 ; GBYYGY.
-#_85B8F4: db $94, $95, $90, $94, $94, $95, $00 ; BYGBBY.
+|85B8DE| db $04 ; 4 rows
+|85B8DF| db $00, $90, $95, $90, $00, $90, $00 ; .GYG.G.
+|85B8E6| db $00, $90, $94, $95, $00, $94, $00 ; .GBY.B.
+|85B8ED| db $90, $94, $95, $95, $90, $95, $00 ; GBYYGY.
+|85B8F4| db $94, $95, $90, $94, $94, $95, $00 ; BYGBBY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB8FB:
-#_85B8FB: db $05 ; 5 rows
-#_85B8FC: db $91, $97, $00, $91, $95, $00, $00 ; RT.RY..
-#_85B903: db $95, $97, $00, $91, $97, $00, $00 ; YT.RT..
-#_85B90A: db $97, $97, $00, $95, $91, $00, $00 ; TT.YR..
-#_85B911: db $95, $91, $00, $97, $97, $00, $00 ; YR.TT..
-#_85B918: db $91, $95, $00, $95, $91, $00, $00 ; RY.YR..
+|85B8FB| db $05 ; 5 rows
+|85B8FC| db $91, $97, $00, $91, $95, $00, $00 ; RT.RY..
+|85B903| db $95, $97, $00, $91, $97, $00, $00 ; YT.RT..
+|85B90A| db $97, $97, $00, $95, $91, $00, $00 ; TT.YR..
+|85B911| db $95, $91, $00, $97, $97, $00, $00 ; YR.TT..
+|85B918| db $91, $95, $00, $95, $91, $00, $00 ; RY.YR..
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB91F:
-#_85B91F: db $03 ; 3 rows
-#_85B920: db $97, $90, $95, $94, $97, $95, $00 ; TGYBTY.
-#_85B927: db $90, $97, $91, $95, $91, $94, $00 ; GTRYRB.
-#_85B92E: db $95, $94, $97, $90, $94, $91, $00 ; YBTGBR.
+|85B91F| db $03 ; 3 rows
+|85B920| db $97, $90, $95, $94, $97, $95, $00 ; TGYBTY.
+|85B927| db $90, $97, $91, $95, $91, $94, $00 ; GTRYRB.
+|85B92E| db $95, $94, $97, $90, $94, $91, $00 ; YBTGBR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB935:
-#_85B935: db $03 ; 3 rows
-#_85B936: db $92, $97, $94, $92, $95, $91, $00 ; WTBWYR.
-#_85B93D: db $97, $92, $91, $94, $92, $95, $00 ; TWRBWY.
-#_85B944: db $91, $94, $94, $95, $91, $97, $00 ; RBBYRT.
+|85B935| db $03 ; 3 rows
+|85B936| db $92, $97, $94, $92, $95, $91, $00 ; WTBWYR.
+|85B93D| db $97, $92, $91, $94, $92, $95, $00 ; TWRBWY.
+|85B944| db $91, $94, $94, $95, $91, $97, $00 ; RBBYRT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB94B:
-#_85B94B: db $03 ; 3 rows
-#_85B94C: db $93, $92, $97, $93, $95, $94, $00 ; PWTPYB.
-#_85B953: db $94, $95, $97, $94, $97, $92, $00 ; BYTBTW.
-#_85B95A: db $94, $97, $93, $92, $95, $93, $00 ; BTPWYP.
+|85B94B| db $03 ; 3 rows
+|85B94C| db $93, $92, $97, $93, $95, $94, $00 ; PWTPYB.
+|85B953| db $94, $95, $97, $94, $97, $92, $00 ; BYTBTW.
+|85B95A| db $94, $97, $93, $92, $95, $93, $00 ; BTPWYP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB961:
-#_85B961: db $03 ; 3 rows
-#_85B962: db $95, $91, $92, $91, $92, $95, $00 ; YRWRWY.
-#_85B969: db $90, $94, $90, $94, $90, $94, $00 ; GBGBGB.
-#_85B970: db $92, $94, $91, $95, $91, $92, $00 ; WBRYRW.
+|85B961| db $03 ; 3 rows
+|85B962| db $95, $91, $92, $91, $92, $95, $00 ; YRWRWY.
+|85B969| db $90, $94, $90, $94, $90, $94, $00 ; GBGBGB.
+|85B970| db $92, $94, $91, $95, $91, $92, $00 ; WBRYRW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB977:
-#_85B977: db $03 ; 3 rows
-#_85B978: db $95, $97, $91, $93, $92, $95, $00 ; YTRPWY.
-#_85B97F: db $91, $92, $95, $97, $95, $97, $00 ; RWYTYT.
-#_85B986: db $93, $97, $93, $91, $93, $92, $00 ; PTPRPW.
+|85B977| db $03 ; 3 rows
+|85B978| db $95, $97, $91, $93, $92, $95, $00 ; YTRPWY.
+|85B97F| db $91, $92, $95, $97, $95, $97, $00 ; RWYTYT.
+|85B986| db $93, $97, $93, $91, $93, $92, $00 ; PTPRPW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB98D:
-#_85B98D: db $03 ; 3 rows
-#_85B98E: db $93, $94, $90, $94, $95, $93, $00 ; PBGBYP.
-#_85B995: db $90, $92, $93, $92, $90, $94, $00 ; GWPWGB.
-#_85B99C: db $94, $95, $90, $95, $93, $92, $00 ; BYGYPW.
+|85B98D| db $03 ; 3 rows
+|85B98E| db $93, $94, $90, $94, $95, $93, $00 ; PBGBYP.
+|85B995| db $90, $92, $93, $92, $90, $94, $00 ; GWPWGB.
+|85B99C| db $94, $95, $90, $95, $93, $92, $00 ; BYGYPW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB9A3:
-#_85B9A3: db $04 ; 4 rows
-#_85B9A4: db $90, $93, $91, $95, $91, $94, $00 ; GPRYRB.
-#_85B9AB: db $93, $94, $90, $93, $94, $95, $00 ; PBGPBY.
-#_85B9B2: db $95, $94, $97, $90, $97, $90, $00 ; YBTGTG.
-#_85B9B9: db $97, $91, $91, $95, $97, $93, $00 ; TRRYTP.
+|85B9A3| db $04 ; 4 rows
+|85B9A4| db $90, $93, $91, $95, $91, $94, $00 ; GPRYRB.
+|85B9AB| db $93, $94, $90, $93, $94, $95, $00 ; PBGPBY.
+|85B9B2| db $95, $94, $97, $90, $97, $90, $00 ; YBTGTG.
+|85B9B9| db $97, $91, $91, $95, $97, $93, $00 ; TRRYTP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB9C0:
-#_85B9C0: db $04 ; 4 rows
-#_85B9C1: db $92, $93, $95, $95, $97, $92, $00 ; WPYYTW.
-#_85B9C8: db $97, $97, $91, $93, $91, $94, $00 ; TTRPRB.
-#_85B9CF: db $94, $92, $94, $97, $93, $94, $00 ; BWBTPB.
-#_85B9D6: db $95, $91, $93, $92, $91, $95, $00 ; YRPWRY.
+|85B9C0| db $04 ; 4 rows
+|85B9C1| db $92, $93, $95, $95, $97, $92, $00 ; WPYYTW.
+|85B9C8| db $97, $97, $91, $93, $91, $94, $00 ; TTRPRB.
+|85B9CF| db $94, $92, $94, $97, $93, $94, $00 ; BWBTPB.
+|85B9D6| db $95, $91, $93, $92, $91, $95, $00 ; YRPWRY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB9DD:
-#_85B9DD: db $04 ; 4 rows
-#_85B9DE: db $95, $93, $94, $94, $93, $97, $00 ; YPBBPT.
-#_85B9E5: db $95, $90, $92, $90, $92, $97, $00 ; YGWGWT.
-#_85B9EC: db $93, $97, $92, $93, $94, $92, $00 ; PTWPBW.
-#_85B9F3: db $90, $94, $95, $95, $90, $97, $00 ; GBYYGT.
+|85B9DD| db $04 ; 4 rows
+|85B9DE| db $95, $93, $94, $94, $93, $97, $00 ; YPBBPT.
+|85B9E5| db $95, $90, $92, $90, $92, $97, $00 ; YGWGWT.
+|85B9EC| db $93, $97, $92, $93, $94, $92, $00 ; PTWPBW.
+|85B9F3| db $90, $94, $95, $95, $90, $97, $00 ; GBYYGT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataB9FA:
-#_85B9FA: db $04 ; 4 rows
-#_85B9FB: db $97, $97, $95, $90, $94, $94, $00 ; TTYGBB.
-#_85BA02: db $95, $92, $93, $93, $92, $90, $00 ; YWPPWG.
-#_85BA09: db $90, $94, $95, $95, $97, $92, $00 ; GBYYTW.
-#_85BA10: db $93, $94, $90, $92, $97, $93, $00 ; PBGWTP.
+|85B9FA| db $04 ; 4 rows
+|85B9FB| db $97, $97, $95, $90, $94, $94, $00 ; TTYGBB.
+|85BA02| db $95, $92, $93, $93, $92, $90, $00 ; YWPPWG.
+|85BA09| db $90, $94, $95, $95, $97, $92, $00 ; GBYYTW.
+|85BA10| db $93, $94, $90, $92, $97, $93, $00 ; PBGWTP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBA17:
-#_85BA17: db $04 ; 4 rows
-#_85BA18: db $94, $00, $00, $00, $00, $90, $00 ; B....G.
-#_85BA1F: db $95, $94, $90, $95, $91, $91, $00 ; YBGYRR.
-#_85BA26: db $94, $91, $91, $90, $95, $90, $00 ; BRRGYG.
-#_85BA2D: db $90, $95, $95, $94, $91, $94, $00 ; GYYBRB.
+|85BA17| db $04 ; 4 rows
+|85BA18| db $94, $00, $00, $00, $00, $90, $00 ; B....G.
+|85BA1F| db $95, $94, $90, $95, $91, $91, $00 ; YBGYRR.
+|85BA26| db $94, $91, $91, $90, $95, $90, $00 ; BRRGYG.
+|85BA2D| db $90, $95, $95, $94, $91, $94, $00 ; GYYBRB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBA34:
-#_85BA34: db $04 ; 4 rows
-#_85BA35: db $97, $95, $92, $95, $00, $97, $00 ; TYWY.T.
-#_85BA3C: db $97, $92, $90, $92, $00, $92, $00 ; TWGW.W.
-#_85BA43: db $90, $95, $97, $90, $00, $97, $00 ; GYTG.T.
-#_85BA4A: db $95, $97, $92, $95, $00, $90, $00 ; YTWY.G.
+|85BA34| db $04 ; 4 rows
+|85BA35| db $97, $95, $92, $95, $00, $97, $00 ; TYWY.T.
+|85BA3C| db $97, $92, $90, $92, $00, $92, $00 ; TWGW.W.
+|85BA43| db $90, $95, $97, $90, $00, $97, $00 ; GYTG.T.
+|85BA4A| db $95, $97, $92, $95, $00, $90, $00 ; YTWY.G.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBA51:
-#_85BA51: db $05 ; 5 rows
-#_85BA52: db $00, $00, $94, $91, $00, $00, $00 ; ..BR...
-#_85BA59: db $00, $94, $97, $93, $93, $00, $00 ; .BTPP..
-#_85BA60: db $00, $93, $91, $97, $94, $00, $00 ; .PRTB..
-#_85BA67: db $00, $97, $94, $91, $94, $00, $00 ; .TBRB..
-#_85BA6E: db $97, $97, $93, $91, $93, $91, $00 ; TTPRPR.
+|85BA51| db $05 ; 5 rows
+|85BA52| db $00, $00, $94, $91, $00, $00, $00 ; ..BR...
+|85BA59| db $00, $94, $97, $93, $93, $00, $00 ; .BTPP..
+|85BA60| db $00, $93, $91, $97, $94, $00, $00 ; .PRTB..
+|85BA67| db $00, $97, $94, $91, $94, $00, $00 ; .TBRB..
+|85BA6E| db $97, $97, $93, $91, $93, $91, $00 ; TTPRPR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBA75:
-#_85BA75: db $04 ; 4 rows
-#_85BA76: db $00, $93, $00, $91, $00, $00, $00 ; .P.R...
-#_85BA7D: db $95, $97, $95, $97, $91, $97, $00 ; YTYTRT.
-#_85BA84: db $97, $91, $93, $95, $93, $93, $00 ; TRPYPP.
-#_85BA8B: db $91, $95, $93, $91, $97, $95, $00 ; RYPRTY.
+|85BA75| db $04 ; 4 rows
+|85BA76| db $00, $93, $00, $91, $00, $00, $00 ; .P.R...
+|85BA7D| db $95, $97, $95, $97, $91, $97, $00 ; YTYTRT.
+|85BA84| db $97, $91, $93, $95, $93, $93, $00 ; TRPYPP.
+|85BA8B| db $91, $95, $93, $91, $97, $95, $00 ; RYPRTY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBA92:
-#_85BA92: db $04 ; 4 rows
-#_85BA93: db $95, $00, $00, $00, $00, $92, $00 ; Y....W.
-#_85BA9A: db $94, $95, $93, $94, $92, $94, $00 ; BYPBWB.
-#_85BAA1: db $92, $94, $92, $93, $94, $93, $00 ; WBWPBP.
-#_85BAA8: db $93, $92, $95, $93, $95, $95, $00 ; PWYPYY.
+|85BA92| db $04 ; 4 rows
+|85BA93| db $95, $00, $00, $00, $00, $92, $00 ; Y....W.
+|85BA9A| db $94, $95, $93, $94, $92, $94, $00 ; BYPBWB.
+|85BAA1| db $92, $94, $92, $93, $94, $93, $00 ; WBWPBP.
+|85BAA8| db $93, $92, $95, $93, $95, $95, $00 ; PWYPYY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBAAF:
-#_85BAAF: db $04 ; 4 rows
-#_85BAB0: db $00, $00, $94, $95, $00, $00, $00 ; ..BY...
-#_85BAB7: db $95, $94, $95, $94, $95, $94, $00 ; YBYBYB.
-#_85BABE: db $95, $90, $93, $90, $93, $94, $00 ; YGPGPB.
-#_85BAC5: db $90, $93, $90, $93, $90, $93, $00 ; GPGPGP.
+|85BAAF| db $04 ; 4 rows
+|85BAB0| db $00, $00, $94, $95, $00, $00, $00 ; ..BY...
+|85BAB7| db $95, $94, $95, $94, $95, $94, $00 ; YBYBYB.
+|85BABE| db $95, $90, $93, $90, $93, $94, $00 ; YGPGPB.
+|85BAC5| db $90, $93, $90, $93, $90, $93, $00 ; GPGPGP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBACC:
-#_85BACC: db $04 ; 4 rows
-#_85BACD: db $95, $94, $94, $97, $93, $95, $00 ; YBBTPY.
-#_85BAD4: db $90, $92, $90, $92, $97, $97, $00 ; GWGWTT.
-#_85BADB: db $93, $92, $95, $94, $95, $92, $00 ; PWYBYW.
-#_85BAE2: db $93, $97, $93, $90, $90, $94, $00 ; PTPGGB.
+|85BACC| db $04 ; 4 rows
+|85BACD| db $95, $94, $94, $97, $93, $95, $00 ; YBBTPY.
+|85BAD4| db $90, $92, $90, $92, $97, $97, $00 ; GWGWTT.
+|85BADB| db $93, $92, $95, $94, $95, $92, $00 ; PWYBYW.
+|85BAE2| db $93, $97, $93, $90, $90, $94, $00 ; PTPGGB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBAE9:
-#_85BAE9: db $04 ; 4 rows
-#_85BAEA: db $94, $93, $95, $91, $92, $93, $00 ; BPYRWP.
-#_85BAF1: db $91, $97, $95, $97, $91, $97, $00 ; RTYTRT.
-#_85BAF8: db $97, $94, $91, $93, $94, $93, $00 ; TBRPBP.
-#_85BAFF: db $92, $95, $92, $92, $95, $94, $00 ; WYWWYB.
+|85BAE9| db $04 ; 4 rows
+|85BAEA| db $94, $93, $95, $91, $92, $93, $00 ; BPYRWP.
+|85BAF1| db $91, $97, $95, $97, $91, $97, $00 ; RTYTRT.
+|85BAF8| db $97, $94, $91, $93, $94, $93, $00 ; TBRPBP.
+|85BAFF| db $92, $95, $92, $92, $95, $94, $00 ; WYWWYB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBB06:
-#_85BB06: db $05 ; 5 rows
-#_85BB07: db $90, $94, $95, $97, $91, $97, $00 ; GBYTRT.
-#_85BB0E: db $91, $95, $94, $90, $90, $91, $00 ; RYBGGR.
-#_85BB15: db $91, $90, $95, $97, $94, $95, $00 ; RGYTBY.
-#_85BB1C: db $97, $97, $91, $90, $97, $95, $00 ; TTRGTY.
-#_85BB23: db $94, $94, $90, $94, $91, $95, $00 ; BBGBRY.
+|85BB06| db $05 ; 5 rows
+|85BB07| db $90, $94, $95, $97, $91, $97, $00 ; GBYTRT.
+|85BB0E| db $91, $95, $94, $90, $90, $91, $00 ; RYBGGR.
+|85BB15| db $91, $90, $95, $97, $94, $95, $00 ; RGYTBY.
+|85BB1C| db $97, $97, $91, $90, $97, $95, $00 ; TTRGTY.
+|85BB23| db $94, $94, $90, $94, $91, $95, $00 ; BBGBRY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBB2A:
-#_85BB2A: db $05 ; 5 rows
-#_85BB2B: db $93, $91, $93, $95, $95, $93, $00 ; PRPYYP.
-#_85BB32: db $94, $97, $91, $94, $93, $94, $00 ; BTRBPB.
-#_85BB39: db $97, $93, $97, $97, $94, $97, $00 ; TPTTBT.
-#_85BB40: db $94, $91, $95, $93, $95, $97, $00 ; BRYPYT.
-#_85BB47: db $94, $95, $91, $95, $91, $91, $00 ; BYRYRR.
+|85BB2A| db $05 ; 5 rows
+|85BB2B| db $93, $91, $93, $95, $95, $93, $00 ; PRPYYP.
+|85BB32| db $94, $97, $91, $94, $93, $94, $00 ; BTRBPB.
+|85BB39| db $97, $93, $97, $97, $94, $97, $00 ; TPTTBT.
+|85BB40| db $94, $91, $95, $93, $95, $97, $00 ; BRYPYT.
+|85BB47| db $94, $95, $91, $95, $91, $91, $00 ; BYRYRR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBB4E:
-#_85BB4E: db $06 ; 6 rows
-#_85BB4F: db $90, $94, $00, $90, $94, $92, $00 ; GB.GBW.
-#_85BB56: db $92, $91, $00, $95, $90, $95, $00 ; WR.YGY.
-#_85BB5D: db $92, $90, $00, $91, $95, $95, $00 ; WG.RYY.
-#_85BB64: db $91, $94, $00, $90, $91, $94, $00 ; RB.GRB.
-#_85BB6B: db $94, $92, $00, $91, $92, $94, $00 ; BW.RWB.
-#_85BB72: db $95, $91, $00, $92, $95, $90, $00 ; YR.WYG.
+|85BB4E| db $06 ; 6 rows
+|85BB4F| db $90, $94, $00, $90, $94, $92, $00 ; GB.GBW.
+|85BB56| db $92, $91, $00, $95, $90, $95, $00 ; WR.YGY.
+|85BB5D| db $92, $90, $00, $91, $95, $95, $00 ; WG.RYY.
+|85BB64| db $91, $94, $00, $90, $91, $94, $00 ; RB.GRB.
+|85BB6B| db $94, $92, $00, $91, $92, $94, $00 ; BW.RWB.
+|85BB72| db $95, $91, $00, $92, $95, $90, $00 ; YR.WYG.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBB79:
-#_85BB79: db $06 ; 6 rows
-#_85BB7A: db $95, $00, $90, $97, $95, $97, $00 ; Y.GTYT.
-#_85BB81: db $93, $00, $97, $91, $90, $93, $00 ; P.TRGP.
-#_85BB88: db $90, $00, $91, $91, $90, $91, $00 ; G.RRGR.
-#_85BB8F: db $91, $00, $97, $90, $95, $97, $00 ; R.TGYT.
-#_85BB96: db $93, $00, $93, $93, $93, $90, $00 ; P.PPPG.
-#_85BB9D: db $95, $00, $91, $95, $95, $97, $00 ; Y.RYYT.
+|85BB79| db $06 ; 6 rows
+|85BB7A| db $95, $00, $90, $97, $95, $97, $00 ; Y.GTYT.
+|85BB81| db $93, $00, $97, $91, $90, $93, $00 ; P.TRGP.
+|85BB88| db $90, $00, $91, $91, $90, $91, $00 ; G.RRGR.
+|85BB8F| db $91, $00, $97, $90, $95, $97, $00 ; R.TGYT.
+|85BB96| db $93, $00, $93, $93, $93, $90, $00 ; P.PPPG.
+|85BB9D| db $95, $00, $91, $95, $95, $97, $00 ; Y.RYYT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBBA4:
-#_85BBA4: db $06 ; 6 rows
-#_85BBA5: db $90, $94, $95, $97, $97, $94, $00 ; GBYTTB.
-#_85BBAC: db $93, $97, $90, $93, $94, $90, $00 ; PTGPBG.
-#_85BBB3: db $94, $90, $95, $90, $97, $95, $00 ; BGYGTY.
-#_85BBBA: db $95, $97, $93, $95, $93, $97, $00 ; YTPYPT.
-#_85BBC1: db $93, $94, $90, $95, $90, $95, $00 ; PBGYGY.
-#_85BBC8: db $95, $94, $93, $94, $97, $93, $00 ; YBPBTP.
+|85BBA4| db $06 ; 6 rows
+|85BBA5| db $90, $94, $95, $97, $97, $94, $00 ; GBYTTB.
+|85BBAC| db $93, $97, $90, $93, $94, $90, $00 ; PTGPBG.
+|85BBB3| db $94, $90, $95, $90, $97, $95, $00 ; BGYGTY.
+|85BBBA| db $95, $97, $93, $95, $93, $97, $00 ; YTPYPT.
+|85BBC1| db $93, $94, $90, $95, $90, $95, $00 ; PBGYGY.
+|85BBC8| db $95, $94, $93, $94, $97, $93, $00 ; YBPBTP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBBCF:
-#_85BBCF: db $06 ; 6 rows
-#_85BBD0: db $90, $91, $92, $95, $95, $90, $00 ; GRWYYG.
-#_85BBD7: db $94, $90, $91, $94, $92, $95, $00 ; BGRBWY.
-#_85BBDE: db $91, $94, $92, $94, $90, $95, $00 ; RBWBGY.
-#_85BBE5: db $95, $90, $95, $91, $94, $92, $00 ; YGYRBW.
-#_85BBEC: db $91, $92, $95, $90, $91, $90, $00 ; RWYGRG.
-#_85BBF3: db $92, $94, $92, $91, $91, $94, $00 ; WBWRRB.
+|85BBCF| db $06 ; 6 rows
+|85BBD0| db $90, $91, $92, $95, $95, $90, $00 ; GRWYYG.
+|85BBD7| db $94, $90, $91, $94, $92, $95, $00 ; BGRBWY.
+|85BBDE| db $91, $94, $92, $94, $90, $95, $00 ; RBWBGY.
+|85BBE5| db $95, $90, $95, $91, $94, $92, $00 ; YGYRBW.
+|85BBEC| db $91, $92, $95, $90, $91, $90, $00 ; RWYGRG.
+|85BBF3| db $92, $94, $92, $91, $91, $94, $00 ; WBWRRB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBBFA:
-#_85BBFA: db $07 ; 7 rows
-#_85BBFB: db $94, $91, $00, $95, $91, $94, $00 ; BR.YRB.
-#_85BC02: db $92, $93, $00, $94, $92, $95, $00 ; WP.BWY.
-#_85BC09: db $93, $95, $00, $91, $94, $91, $00 ; PY.RBR.
-#_85BC10: db $91, $92, $00, $92, $94, $93, $00 ; RW.WBP.
-#_85BC17: db $95, $92, $00, $94, $91, $93, $00 ; YW.BRP.
-#_85BC1E: db $92, $91, $00, $95, $92, $95, $00 ; WR.YWY.
-#_85BC25: db $94, $93, $00, $93, $95, $93, $00 ; BP.PYP.
+|85BBFA| db $07 ; 7 rows
+|85BBFB| db $94, $91, $00, $95, $91, $94, $00 ; BR.YRB.
+|85BC02| db $92, $93, $00, $94, $92, $95, $00 ; WP.BWY.
+|85BC09| db $93, $95, $00, $91, $94, $91, $00 ; PY.RBR.
+|85BC10| db $91, $92, $00, $92, $94, $93, $00 ; RW.WBP.
+|85BC17| db $95, $92, $00, $94, $91, $93, $00 ; YW.BRP.
+|85BC1E| db $92, $91, $00, $95, $92, $95, $00 ; WR.YWY.
+|85BC25| db $94, $93, $00, $93, $95, $93, $00 ; BP.PYP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBC2C:
-#_85BC2C: db $06 ; 6 rows
-#_85BC2D: db $94, $91, $93, $97, $95, $90, $00 ; BRPTYG.
-#_85BC34: db $94, $97, $90, $97, $91, $93, $00 ; BTGTRP.
-#_85BC3B: db $90, $91, $95, $95, $94, $90, $00 ; GRYYBG.
-#_85BC42: db $94, $93, $94, $90, $97, $91, $00 ; BPBGTR.
-#_85BC49: db $93, $91, $90, $91, $93, $97, $00 ; PRGRPT.
-#_85BC50: db $95, $95, $93, $95, $97, $94, $00 ; YYPYTB.
+|85BC2C| db $06 ; 6 rows
+|85BC2D| db $94, $91, $93, $97, $95, $90, $00 ; BRPTYG.
+|85BC34| db $94, $97, $90, $97, $91, $93, $00 ; BTGTRP.
+|85BC3B| db $90, $91, $95, $95, $94, $90, $00 ; GRYYBG.
+|85BC42| db $94, $93, $94, $90, $97, $91, $00 ; BPBGTR.
+|85BC49| db $93, $91, $90, $91, $93, $97, $00 ; PRGRPT.
+|85BC50| db $95, $95, $93, $95, $97, $94, $00 ; YYPYTB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBC57:
-#_85BC57: db $06 ; 6 rows
-#_85BC58: db $94, $97, $91, $94, $94, $91, $00 ; BTRBBR.
-#_85BC5F: db $97, $91, $90, $90, $93, $93, $00 ; TRGGPP.
-#_85BC66: db $91, $90, $95, $97, $95, $97, $00 ; RGYTYT.
-#_85BC6D: db $95, $94, $97, $95, $93, $90, $00 ; YBTYPG.
-#_85BC74: db $90, $95, $93, $97, $94, $91, $00 ; GYPTBR.
-#_85BC7B: db $93, $94, $93, $95, $90, $91, $00 ; PBPYGR.
+|85BC57| db $06 ; 6 rows
+|85BC58| db $94, $97, $91, $94, $94, $91, $00 ; BTRBBR.
+|85BC5F| db $97, $91, $90, $90, $93, $93, $00 ; TRGGPP.
+|85BC66| db $91, $90, $95, $97, $95, $97, $00 ; RGYTYT.
+|85BC6D| db $95, $94, $97, $95, $93, $90, $00 ; YBTYPG.
+|85BC74| db $90, $95, $93, $97, $94, $91, $00 ; GYPTBR.
+|85BC7B| db $93, $94, $93, $95, $90, $91, $00 ; PBPYGR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBC82:
-#_85BC82: db $06 ; 6 rows
-#_85BC83: db $93, $91, $90, $95, $93, $93, $00 ; PRGYPP.
-#_85BC8A: db $97, $90, $93, $97, $97, $90, $00 ; TGPTTG.
-#_85BC91: db $91, $94, $91, $91, $90, $95, $00 ; RBRRGY.
-#_85BC98: db $94, $97, $93, $97, $94, $91, $00 ; BTPTBR.
-#_85BC9F: db $95, $95, $91, $95, $95, $93, $00 ; YYRYYP.
-#_85BCA6: db $97, $93, $94, $94, $90, $94, $00 ; TPBBGB.
+|85BC82| db $06 ; 6 rows
+|85BC83| db $93, $91, $90, $95, $93, $93, $00 ; PRGYPP.
+|85BC8A| db $97, $90, $93, $97, $97, $90, $00 ; TGPTTG.
+|85BC91| db $91, $94, $91, $91, $90, $95, $00 ; RBRRGY.
+|85BC98| db $94, $97, $93, $97, $94, $91, $00 ; BTPTBR.
+|85BC9F| db $95, $95, $91, $95, $95, $93, $00 ; YYRYYP.
+|85BCA6| db $97, $93, $94, $94, $90, $94, $00 ; TPBBGB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBCAD:
-#_85BCAD: db $07 ; 7 rows
-#_85BCAE: db $00, $00, $94, $95, $00, $00, $00 ; ..BY...
-#_85BCB5: db $91, $95, $90, $95, $91, $90, $00 ; RYGYRG.
-#_85BCBC: db $95, $91, $97, $91, $95, $91, $00 ; YRTRYR.
-#_85BCC3: db $97, $94, $90, $94, $97, $93, $00 ; TBGBTP.
-#_85BCCA: db $93, $90, $91, $90, $93, $94, $00 ; PGRGPB.
-#_85BCD1: db $94, $93, $95, $93, $94, $95, $00 ; BPYPBY.
-#_85BCD8: db $90, $97, $93, $97, $90, $97, $00 ; GTPTGT.
+|85BCAD| db $07 ; 7 rows
+|85BCAE| db $00, $00, $94, $95, $00, $00, $00 ; ..BY...
+|85BCB5| db $91, $95, $90, $95, $91, $90, $00 ; RYGYRG.
+|85BCBC| db $95, $91, $97, $91, $95, $91, $00 ; YRTRYR.
+|85BCC3| db $97, $94, $90, $94, $97, $93, $00 ; TBGBTP.
+|85BCCA| db $93, $90, $91, $90, $93, $94, $00 ; PGRGPB.
+|85BCD1| db $94, $93, $95, $93, $94, $95, $00 ; BPYPBY.
+|85BCD8| db $90, $97, $93, $97, $90, $97, $00 ; GTPTGT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBCDF:
-#_85BCDF: db $06 ; 6 rows
-#_85BCE0: db $90, $94, $93, $93, $94, $90, $00 ; GBPPBG.
-#_85BCE7: db $95, $97, $91, $91, $97, $95, $00 ; YTRRTY.
-#_85BCEE: db $91, $93, $90, $90, $93, $91, $00 ; RPGGPR.
-#_85BCF5: db $91, $93, $97, $97, $93, $91, $00 ; RPTTPR.
-#_85BCFC: db $95, $97, $95, $95, $97, $95, $00 ; YTYYTY.
-#_85BD03: db $90, $94, $94, $94, $94, $90, $00 ; GBBBBG.
+|85BCDF| db $06 ; 6 rows
+|85BCE0| db $90, $94, $93, $93, $94, $90, $00 ; GBPPBG.
+|85BCE7| db $95, $97, $91, $91, $97, $95, $00 ; YTRRTY.
+|85BCEE| db $91, $93, $90, $90, $93, $91, $00 ; RPGGPR.
+|85BCF5| db $91, $93, $97, $97, $93, $91, $00 ; RPTTPR.
+|85BCFC| db $95, $97, $95, $95, $97, $95, $00 ; YTYYTY.
+|85BD03| db $90, $94, $94, $94, $94, $90, $00 ; GBBBBG.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBD0A:
-#_85BD0A: db $06 ; 6 rows
-#_85BD0B: db $94, $00, $00, $00, $00, $93, $00 ; B....P.
-#_85BD12: db $90, $91, $91, $93, $97, $95, $00 ; GRRPTY.
-#_85BD19: db $95, $94, $95, $91, $95, $90, $00 ; YBYRYG.
-#_85BD20: db $95, $90, $94, $90, $93, $94, $00 ; YGBGPB.
-#_85BD27: db $97, $93, $91, $90, $97, $97, $00 ; TPRGTT.
-#_85BD2E: db $93, $97, $94, $97, $91, $91, $00 ; PTBTRR.
+|85BD0A| db $06 ; 6 rows
+|85BD0B| db $94, $00, $00, $00, $00, $93, $00 ; B....P.
+|85BD12| db $90, $91, $91, $93, $97, $95, $00 ; GRRPTY.
+|85BD19| db $95, $94, $95, $91, $95, $90, $00 ; YBYRYG.
+|85BD20| db $95, $90, $94, $90, $93, $94, $00 ; YGBGPB.
+|85BD27| db $97, $93, $91, $90, $97, $97, $00 ; TPRGTT.
+|85BD2E| db $93, $97, $94, $97, $91, $91, $00 ; PTBTRR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBD35:
-#_85BD35: db $06 ; 6 rows
-#_85BD36: db $00, $00, $93, $92, $00, $00, $00 ; ..PW...
-#_85BD3D: db $91, $93, $95, $91, $93, $94, $00 ; RPYRPB.
-#_85BD44: db $92, $95, $91, $97, $91, $97, $00 ; WYRTRT.
-#_85BD4B: db $92, $94, $93, $92, $97, $94, $00 ; WBPWTB.
-#_85BD52: db $94, $91, $97, $94, $97, $93, $00 ; BRTBTP.
-#_85BD59: db $95, $95, $93, $94, $95, $92, $00 ; YYPBYW.
+|85BD35| db $06 ; 6 rows
+|85BD36| db $00, $00, $93, $92, $00, $00, $00 ; ..PW...
+|85BD3D| db $91, $93, $95, $91, $93, $94, $00 ; RPYRPB.
+|85BD44| db $92, $95, $91, $97, $91, $97, $00 ; WYRTRT.
+|85BD4B| db $92, $94, $93, $92, $97, $94, $00 ; WBPWTB.
+|85BD52| db $94, $91, $97, $94, $97, $93, $00 ; BRTBTP.
+|85BD59| db $95, $95, $93, $94, $95, $92, $00 ; YYPBYW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBD60:
-#_85BD60: db $06 ; 6 rows
-#_85BD61: db $91, $95, $94, $95, $93, $93, $00 ; RYBYPP.
-#_85BD68: db $93, $94, $90, $91, $90, $93, $00 ; PBGRGP.
-#_85BD6F: db $94, $95, $90, $95, $91, $90, $00 ; BYGYRG.
-#_85BD76: db $90, $93, $93, $95, $93, $95, $00 ; GPPYPY.
-#_85BD7D: db $94, $91, $91, $90, $94, $90, $00 ; BRRGBG.
-#_85BD84: db $91, $94, $95, $93, $94, $91, $00 ; RBYPBR.
+|85BD60| db $06 ; 6 rows
+|85BD61| db $91, $95, $94, $95, $93, $93, $00 ; RYBYPP.
+|85BD68| db $93, $94, $90, $91, $90, $93, $00 ; PBGRGP.
+|85BD6F| db $94, $95, $90, $95, $91, $90, $00 ; BYGYRG.
+|85BD76| db $90, $93, $93, $95, $93, $95, $00 ; GPPYPY.
+|85BD7D| db $94, $91, $91, $90, $94, $90, $00 ; BRRGBG.
+|85BD84| db $91, $94, $95, $93, $94, $91, $00 ; RBYPBR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBD8B:
-#_85BD8B: db $06 ; 6 rows
-#_85BD8C: db $90, $95, $97, $97, $93, $91, $00 ; GYTTPR.
-#_85BD93: db $95, $91, $94, $90, $93, $91, $00 ; YRBGPR.
-#_85BD9A: db $91, $93, $90, $94, $97, $97, $00 ; RPGBTT.
-#_85BDA1: db $94, $97, $93, $95, $95, $94, $00 ; BTPYYB.
-#_85BDA8: db $95, $91, $91, $93, $90, $97, $00 ; YRRPGT.
-#_85BDAF: db $93, $90, $95, $94, $94, $90, $00 ; PGYBBG.
+|85BD8B| db $06 ; 6 rows
+|85BD8C| db $90, $95, $97, $97, $93, $91, $00 ; GYTTPR.
+|85BD93| db $95, $91, $94, $90, $93, $91, $00 ; YRBGPR.
+|85BD9A| db $91, $93, $90, $94, $97, $97, $00 ; RPGBTT.
+|85BDA1| db $94, $97, $93, $95, $95, $94, $00 ; BTPYYB.
+|85BDA8| db $95, $91, $91, $93, $90, $97, $00 ; YRRPGT.
+|85BDAF| db $93, $90, $95, $94, $94, $90, $00 ; PGYBBG.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBDB6:
-#_85BDB6: db $06 ; 6 rows
-#_85BDB7: db $97, $90, $91, $97, $95, $93, $00 ; TGRTYP.
-#_85BDBE: db $97, $94, $90, $95, $90, $94, $00 ; TBGYGB.
-#_85BDC5: db $93, $94, $91, $91, $91, $93, $00 ; PBRRRP.
-#_85BDCC: db $95, $90, $95, $94, $97, $94, $00 ; YGYBTB.
-#_85BDD3: db $90, $97, $93, $90, $93, $97, $00 ; GTPGPT.
-#_85BDDA: db $93, $91, $94, $91, $95, $95, $00 ; PRBRYY.
+|85BDB6| db $06 ; 6 rows
+|85BDB7| db $97, $90, $91, $97, $95, $93, $00 ; TGRTYP.
+|85BDBE| db $97, $94, $90, $95, $90, $94, $00 ; TBGYGB.
+|85BDC5| db $93, $94, $91, $91, $91, $93, $00 ; PBRRRP.
+|85BDCC| db $95, $90, $95, $94, $97, $94, $00 ; YGYBTB.
+|85BDD3| db $90, $97, $93, $90, $93, $97, $00 ; GTPGPT.
+|85BDDA| db $93, $91, $94, $91, $95, $95, $00 ; PRBRYY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBDE1:
-#_85BDE1: db $06 ; 6 rows
-#_85BDE2: db $93, $97, $94, $91, $90, $94, $00 ; PTBRGB.
-#_85BDE9: db $91, $93, $90, $95, $97, $90, $00 ; RPGYTG.
-#_85BDF0: db $91, $95, $91, $95, $91, $97, $00 ; RYRYRT.
-#_85BDF7: db $90, $90, $94, $97, $93, $94, $00 ; GGBTPB.
-#_85BDFE: db $94, $97, $93, $94, $90, $95, $00 ; BTPBGY.
-#_85BE05: db $93, $95, $93, $97, $95, $91, $00 ; PYPTYR.
+|85BDE1| db $06 ; 6 rows
+|85BDE2| db $93, $97, $94, $91, $90, $94, $00 ; PTBRGB.
+|85BDE9| db $91, $93, $90, $95, $97, $90, $00 ; RPGYTG.
+|85BDF0| db $91, $95, $91, $95, $91, $97, $00 ; RYRYRT.
+|85BDF7| db $90, $90, $94, $97, $93, $94, $00 ; GGBTPB.
+|85BDFE| db $94, $97, $93, $94, $90, $95, $00 ; BTPBGY.
+|85BE05| db $93, $95, $93, $97, $95, $91, $00 ; PYPTYR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBE0C:
-#_85BE0C: db $06 ; 6 rows
-#_85BE0D: db $90, $95, $94, $97, $90, $94, $00 ; GYBTGB.
-#_85BE14: db $93, $93, $95, $91, $93, $97, $00 ; PPYRPT.
-#_85BE1B: db $91, $90, $94, $90, $94, $93, $00 ; RGBGBP.
-#_85BE22: db $91, $95, $97, $90, $91, $97, $00 ; RYTGRT.
-#_85BE29: db $95, $93, $95, $95, $97, $91, $00 ; YPYYTR.
-#_85BE30: db $90, $94, $91, $94, $97, $93, $00 ; GBRBTP.
+|85BE0C| db $06 ; 6 rows
+|85BE0D| db $90, $95, $94, $97, $90, $94, $00 ; GYBTGB.
+|85BE14| db $93, $93, $95, $91, $93, $97, $00 ; PPYRPT.
+|85BE1B| db $91, $90, $94, $90, $94, $93, $00 ; RGBGBP.
+|85BE22| db $91, $95, $97, $90, $91, $97, $00 ; RYTGRT.
+|85BE29| db $95, $93, $95, $95, $97, $91, $00 ; YPYYTR.
+|85BE30| db $90, $94, $91, $94, $97, $93, $00 ; GBRBTP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBE37:
-#_85BE37: db $06 ; 6 rows
-#_85BE38: db $93, $94, $95, $91, $97, $92, $00 ; PBYRTW.
-#_85BE3F: db $97, $92, $94, $93, $94, $97, $00 ; TWBPBT.
-#_85BE46: db $91, $92, $91, $95, $92, $93, $00 ; RWRYWP.
-#_85BE4D: db $94, $93, $93, $97, $91, $95, $00 ; BPPTRY.
-#_85BE54: db $94, $95, $92, $92, $95, $91, $00 ; BYWWYR.
-#_85BE5B: db $95, $91, $97, $97, $93, $94, $00 ; YRTTPB.
+|85BE37| db $06 ; 6 rows
+|85BE38| db $93, $94, $95, $91, $97, $92, $00 ; PBYRTW.
+|85BE3F| db $97, $92, $94, $93, $94, $97, $00 ; TWBPBT.
+|85BE46| db $91, $92, $91, $95, $92, $93, $00 ; RWRYWP.
+|85BE4D| db $94, $93, $93, $97, $91, $95, $00 ; BPPTRY.
+|85BE54| db $94, $95, $92, $92, $95, $91, $00 ; BYWWYR.
+|85BE5B| db $95, $91, $97, $97, $93, $94, $00 ; YRTTPB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBE62:
-#_85BE62: db $06 ; 6 rows
-#_85BE63: db $95, $92, $91, $94, $97, $94, $00 ; YWRBTB.
-#_85BE6A: db $90, $95, $90, $95, $91, $97, $00 ; GYGYRT.
-#_85BE71: db $92, $90, $94, $90, $94, $91, $00 ; WGBGBR.
-#_85BE78: db $97, $94, $95, $91, $97, $92, $00 ; TBYRTW.
-#_85BE7F: db $91, $92, $91, $97, $95, $92, $00 ; RWRTYW.
-#_85BE86: db $94, $97, $92, $90, $90, $95, $00 ; BTWGGY.
+|85BE62| db $06 ; 6 rows
+|85BE63| db $95, $92, $91, $94, $97, $94, $00 ; YWRBTB.
+|85BE6A| db $90, $95, $90, $95, $91, $97, $00 ; GYGYRT.
+|85BE71| db $92, $90, $94, $90, $94, $91, $00 ; WGBGBR.
+|85BE78| db $97, $94, $95, $91, $97, $92, $00 ; TBYRTW.
+|85BE7F| db $91, $92, $91, $97, $95, $92, $00 ; RWRTYW.
+|85BE86| db $94, $97, $92, $90, $90, $95, $00 ; BTWGGY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBE8D:
-#_85BE8D: db $09 ; 9 rows
-#_85BE8E: db $00, $97, $90, $95, $00, $00, $00 ; .TGY...
-#_85BE95: db $00, $91, $93, $93, $00, $00, $00 ; .RPP...
-#_85BE9C: db $00, $91, $92, $93, $00, $97, $00 ; .RWP.T.
-#_85BEA3: db $00, $97, $94, $90, $00, $95, $00 ; .TBG.Y.
-#_85BEAA: db $00, $90, $97, $92, $90, $94, $00 ; .GTWGB.
-#_85BEB1: db $00, $94, $90, $93, $95, $94, $00 ; .BGPYB.
-#_85BEB8: db $94, $92, $95, $91, $91, $90, $00 ; BWYRRG.
-#_85BEBF: db $94, $93, $93, $94, $97, $92, $00 ; BPPBTW.
-#_85BEC6: db $97, $91, $92, $95, $97, $95, $00 ; TRWYTY.
+|85BE8D| db $09 ; 9 rows
+|85BE8E| db $00, $97, $90, $95, $00, $00, $00 ; .TGY...
+|85BE95| db $00, $91, $93, $93, $00, $00, $00 ; .RPP...
+|85BE9C| db $00, $91, $92, $93, $00, $97, $00 ; .RWP.T.
+|85BEA3| db $00, $97, $94, $90, $00, $95, $00 ; .TBG.Y.
+|85BEAA| db $00, $90, $97, $92, $90, $94, $00 ; .GTWGB.
+|85BEB1| db $00, $94, $90, $93, $95, $94, $00 ; .BGPYB.
+|85BEB8| db $94, $92, $95, $91, $91, $90, $00 ; BWYRRG.
+|85BEBF| db $94, $93, $93, $94, $97, $92, $00 ; BPPBTW.
+|85BEC6| db $97, $91, $92, $95, $97, $95, $00 ; TRWYTY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBECD:
-#_85BECD: db $0A ; 10 rows
-#_85BECE: db $97, $00, $00, $00, $00, $91, $00 ; T....R.
-#_85BED5: db $92, $00, $00, $00, $00, $94, $00 ; W....B.
-#_85BEDC: db $93, $00, $00, $00, $00, $91, $00 ; P....R.
-#_85BEE3: db $95, $91, $00, $00, $92, $90, $00 ; YR..WG.
-#_85BEEA: db $90, $93, $00, $00, $91, $97, $00 ; GP..RT.
-#_85BEF1: db $94, $97, $00, $00, $90, $95, $00 ; BT..GY.
-#_85BEF8: db $95, $94, $95, $93, $97, $93, $00 ; YBYPTP.
-#_85BEFF: db $93, $92, $90, $94, $92, $90, $00 ; PWGBWG.
-#_85BF06: db $97, $95, $97, $90, $93, $92, $00 ; TYTGPW.
-#_85BF0D: db $94, $91, $91, $92, $95, $94, $00 ; BRRWYB.
+|85BECD| db $0A ; 10 rows
+|85BECE| db $97, $00, $00, $00, $00, $91, $00 ; T....R.
+|85BED5| db $92, $00, $00, $00, $00, $94, $00 ; W....B.
+|85BEDC| db $93, $00, $00, $00, $00, $91, $00 ; P....R.
+|85BEE3| db $95, $91, $00, $00, $92, $90, $00 ; YR..WG.
+|85BEEA| db $90, $93, $00, $00, $91, $97, $00 ; GP..RT.
+|85BEF1| db $94, $97, $00, $00, $90, $95, $00 ; BT..GY.
+|85BEF8| db $95, $94, $95, $93, $97, $93, $00 ; YBYPTP.
+|85BEFF| db $93, $92, $90, $94, $92, $90, $00 ; PWGBWG.
+|85BF06| db $97, $95, $97, $90, $93, $92, $00 ; TYTGPW.
+|85BF0D| db $94, $91, $91, $92, $95, $94, $00 ; BRRWYB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBF14:
-#_85BF14: db $06 ; 6 rows
-#_85BF15: db $90, $94, $97, $91, $97, $94, $00 ; GBTRTB.
-#_85BF1C: db $93, $95, $91, $90, $93, $94, $00 ; PYRGPB.
-#_85BF23: db $95, $90, $91, $90, $97, $93, $00 ; YGRGTP.
-#_85BF2A: db $95, $91, $94, $95, $91, $97, $00 ; YRBYRT.
-#_85BF31: db $97, $93, $94, $93, $90, $95, $00 ; TPBPGY.
-#_85BF38: db $90, $93, $97, $95, $94, $91, $00 ; GPTYBR.
+|85BF14| db $06 ; 6 rows
+|85BF15| db $90, $94, $97, $91, $97, $94, $00 ; GBTRTB.
+|85BF1C| db $93, $95, $91, $90, $93, $94, $00 ; PYRGPB.
+|85BF23| db $95, $90, $91, $90, $97, $93, $00 ; YGRGTP.
+|85BF2A| db $95, $91, $94, $95, $91, $97, $00 ; YRBYRT.
+|85BF31| db $97, $93, $94, $93, $90, $95, $00 ; TPBPGY.
+|85BF38| db $90, $93, $97, $95, $94, $91, $00 ; GPTYBR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBF3F:
-#_85BF3F: db $08 ; 8 rows
-#_85BF40: db $90, $00, $00, $97, $00, $92, $00 ; G..T.W.
-#_85BF47: db $97, $00, $00, $92, $00, $94, $00 ; T..W.B.
-#_85BF4E: db $92, $00, $00, $94, $00, $91, $00 ; W..B.R.
-#_85BF55: db $93, $90, $97, $91, $93, $90, $00 ; PGTRPG.
-#_85BF5C: db $91, $97, $95, $93, $92, $95, $00 ; RTYPWY.
-#_85BF63: db $92, $93, $94, $90, $94, $95, $00 ; WPBGBY.
-#_85BF6A: db $97, $90, $93, $91, $90, $92, $00 ; TGPRGW.
-#_85BF71: db $94, $91, $95, $95, $91, $93, $00 ; BRYYRP.
+|85BF3F| db $08 ; 8 rows
+|85BF40| db $90, $00, $00, $97, $00, $92, $00 ; G..T.W.
+|85BF47| db $97, $00, $00, $92, $00, $94, $00 ; T..W.B.
+|85BF4E| db $92, $00, $00, $94, $00, $91, $00 ; W..B.R.
+|85BF55| db $93, $90, $97, $91, $93, $90, $00 ; PGTRPG.
+|85BF5C| db $91, $97, $95, $93, $92, $95, $00 ; RTYPWY.
+|85BF63| db $92, $93, $94, $90, $94, $95, $00 ; WPBGBY.
+|85BF6A| db $97, $90, $93, $91, $90, $92, $00 ; TGPRGW.
+|85BF71| db $94, $91, $95, $95, $91, $93, $00 ; BRYYRP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBF78:
-#_85BF78: db $08 ; 8 rows
-#_85BF79: db $96, $90, $00, $95, $97, $91, $00 ; KG.YTR.
-#_85BF80: db $94, $91, $00, $93, $90, $97, $00 ; BR.PGT.
-#_85BF87: db $95, $93, $00, $97, $91, $94, $00 ; YP.TRB.
-#_85BF8E: db $90, $96, $00, $94, $96, $95, $00 ; GK.BKY.
-#_85BF95: db $91, $94, $00, $90, $93, $96, $00 ; RB.GPK.
-#_85BF9C: db $97, $91, $00, $94, $94, $91, $00 ; TR.BBR.
-#_85BFA3: db $95, $97, $96, $95, $96, $95, $00 ; YTKYKY.
-#_85BFAA: db $93, $90, $97, $93, $90, $93, $00 ; PGTPGP.
+|85BF78| db $08 ; 8 rows
+|85BF79| db $96, $90, $00, $95, $97, $91, $00 ; KG.YTR.
+|85BF80| db $94, $91, $00, $93, $90, $97, $00 ; BR.PGT.
+|85BF87| db $95, $93, $00, $97, $91, $94, $00 ; YP.TRB.
+|85BF8E| db $90, $96, $00, $94, $96, $95, $00 ; GK.BKY.
+|85BF95| db $91, $94, $00, $90, $93, $96, $00 ; RB.GPK.
+|85BF9C| db $97, $91, $00, $94, $94, $91, $00 ; TR.BBR.
+|85BFA3| db $95, $97, $96, $95, $96, $95, $00 ; YTKYKY.
+|85BFAA| db $93, $90, $97, $93, $90, $93, $00 ; PGTPGP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBFB1:
-#_85BFB1: db $08 ; 8 rows
-#_85BFB2: db $90, $91, $00, $00, $00, $97, $00 ; GR...T.
-#_85BFB9: db $94, $97, $93, $00, $00, $94, $00 ; BTP..B.
-#_85BFC0: db $95, $91, $90, $93, $00, $90, $00 ; YRGP.G.
-#_85BFC7: db $93, $97, $91, $90, $94, $95, $00 ; PTRGBY.
-#_85BFCE: db $94, $95, $94, $95, $91, $90, $00 ; BYBYRG.
-#_85BFD5: db $97, $90, $91, $93, $95, $97, $00 ; TGRPYT.
-#_85BFDC: db $93, $91, $97, $94, $90, $91, $00 ; PRTBGR.
-#_85BFE3: db $95, $95, $93, $97, $93, $94, $00 ; YYPTPB.
+|85BFB1| db $08 ; 8 rows
+|85BFB2| db $90, $91, $00, $00, $00, $97, $00 ; GR...T.
+|85BFB9| db $94, $97, $93, $00, $00, $94, $00 ; BTP..B.
+|85BFC0| db $95, $91, $90, $93, $00, $90, $00 ; YRGP.G.
+|85BFC7| db $93, $97, $91, $90, $94, $95, $00 ; PTRGBY.
+|85BFCE| db $94, $95, $94, $95, $91, $90, $00 ; BYBYRG.
+|85BFD5| db $97, $90, $91, $93, $95, $97, $00 ; TGRPYT.
+|85BFDC| db $93, $91, $97, $94, $90, $91, $00 ; PRTBGR.
+|85BFE3| db $95, $95, $93, $97, $93, $94, $00 ; YYPTPB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataBFEA:
-#_85BFEA: db $08 ; 8 rows
-#_85BFEB: db $95, $93, $00, $00, $00, $97, $00 ; YP...T.
-#_85BFF2: db $93, $90, $00, $00, $93, $91, $00 ; PG..PR.
-#_85BFF9: db $94, $93, $00, $90, $92, $93, $00 ; BP.GWP.
-#_85C000: db $95, $92, $97, $92, $91, $97, $00 ; YWTWRT.
-#_85C007: db $91, $90, $95, $94, $95, $94, $00 ; RGYBYB.
-#_85C00E: db $93, $97, $94, $91, $90, $90, $00 ; PTBRGG.
-#_85C015: db $94, $95, $92, $97, $92, $97, $00 ; BYWTWT.
-#_85C01C: db $90, $91, $92, $94, $91, $95, $00 ; GRWBRY.
+|85BFEA| db $08 ; 8 rows
+|85BFEB| db $95, $93, $00, $00, $00, $97, $00 ; YP...T.
+|85BFF2| db $93, $90, $00, $00, $93, $91, $00 ; PG..PR.
+|85BFF9| db $94, $93, $00, $90, $92, $93, $00 ; BP.GWP.
+|85C000| db $95, $92, $97, $92, $91, $97, $00 ; YWTWRT.
+|85C007| db $91, $90, $95, $94, $95, $94, $00 ; RGYBYB.
+|85C00E| db $93, $97, $94, $91, $90, $90, $00 ; PTBRGG.
+|85C015| db $94, $95, $92, $97, $92, $97, $00 ; BYWTWT.
+|85C01C| db $90, $91, $92, $94, $91, $95, $00 ; GRWBRY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC023:
-#_85C023: db $07 ; 7 rows
-#_85C024: db $94, $93, $94, $97, $95, $91, $00 ; BPBTYR.
-#_85C02B: db $90, $91, $92, $90, $97, $97, $00 ; GRWGTT.
-#_85C032: db $94, $95, $92, $94, $95, $90, $00 ; BYWBYG.
-#_85C039: db $92, $90, $93, $91, $91, $92, $00 ; WGPRRW.
-#_85C040: db $93, $93, $94, $92, $90, $92, $00 ; PPBWGW.
-#_85C047: db $91, $95, $91, $93, $94, $97, $00 ; RYRPBT.
-#_85C04E: db $93, $97, $97, $95, $90, $95, $00 ; PTTYGY.
+|85C023| db $07 ; 7 rows
+|85C024| db $94, $93, $94, $97, $95, $91, $00 ; BPBTYR.
+|85C02B| db $90, $91, $92, $90, $97, $97, $00 ; GRWGTT.
+|85C032| db $94, $95, $92, $94, $95, $90, $00 ; BYWBYG.
+|85C039| db $92, $90, $93, $91, $91, $92, $00 ; WGPRRW.
+|85C040| db $93, $93, $94, $92, $90, $92, $00 ; PPBWGW.
+|85C047| db $91, $95, $91, $93, $94, $97, $00 ; RYRPBT.
+|85C04E| db $93, $97, $97, $95, $90, $95, $00 ; PTTYGY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC055:
-#_85C055: db $06 ; 6 rows
-#_85C056: db $91, $97, $95, $92, $97, $94, $00 ; RTYWTB.
-#_85C05D: db $95, $94, $90, $92, $90, $97, $00 ; YBGWGT.
-#_85C064: db $95, $97, $92, $95, $94, $90, $00 ; YTWYBG.
-#_85C06B: db $90, $91, $94, $90, $91, $92, $00 ; GRBGRW.
-#_85C072: db $92, $91, $97, $94, $90, $97, $00 ; WRTBGT.
-#_85C079: db $94, $92, $95, $91, $95, $91, $00 ; BWYRYR.
+|85C055| db $06 ; 6 rows
+|85C056| db $91, $97, $95, $92, $97, $94, $00 ; RTYWTB.
+|85C05D| db $95, $94, $90, $92, $90, $97, $00 ; YBGWGT.
+|85C064| db $95, $97, $92, $95, $94, $90, $00 ; YTWYBG.
+|85C06B| db $90, $91, $94, $90, $91, $92, $00 ; GRBGRW.
+|85C072| db $92, $91, $97, $94, $90, $97, $00 ; WRTBGT.
+|85C079| db $94, $92, $95, $91, $95, $91, $00 ; BWYRYR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC080:
-#_85C080: db $08 ; 8 rows
-#_85C081: db $97, $93, $94, $91, $93, $97, $00 ; TPBRPT.
-#_85C088: db $90, $91, $95, $92, $95, $90, $00 ; GRYWYG.
-#_85C08F: db $91, $94, $97, $93, $94, $91, $00 ; RBTPBR.
-#_85C096: db $92, $95, $90, $94, $95, $92, $00 ; WYGBYW.
-#_85C09D: db $93, $97, $91, $94, $97, $93, $00 ; PTRBTP.
-#_85C0A4: db $90, $90, $92, $95, $90, $97, $00 ; GGWYGT.
-#_85C0AB: db $94, $91, $93, $97, $91, $94, $00 ; BRPTRB.
-#_85C0B2: db $95, $92, $92, $90, $92, $95, $00 ; YWWGWY.
+|85C080| db $08 ; 8 rows
+|85C081| db $97, $93, $94, $91, $93, $97, $00 ; TPBRPT.
+|85C088| db $90, $91, $95, $92, $95, $90, $00 ; GRYWYG.
+|85C08F| db $91, $94, $97, $93, $94, $91, $00 ; RBTPBR.
+|85C096| db $92, $95, $90, $94, $95, $92, $00 ; WYGBYW.
+|85C09D| db $93, $97, $91, $94, $97, $93, $00 ; PTRBTP.
+|85C0A4| db $90, $90, $92, $95, $90, $97, $00 ; GGWYGT.
+|85C0AB| db $94, $91, $93, $97, $91, $94, $00 ; BRPTRB.
+|85C0B2| db $95, $92, $92, $90, $92, $95, $00 ; YWWGWY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC0B9:
-#_85C0B9: db $08 ; 8 rows
-#_85C0BA: db $90, $91, $92, $94, $95, $96, $00 ; GRWBYK.
-#_85C0C1: db $94, $95, $96, $90, $91, $92, $00 ; BYKGRW.
-#_85C0C8: db $91, $92, $93, $94, $95, $96, $00 ; RWPBYK.
-#_85C0CF: db $94, $95, $96, $91, $92, $93, $00 ; BYKRWP.
-#_85C0D6: db $90, $92, $93, $94, $95, $96, $00 ; GWPBYK.
-#_85C0DD: db $94, $95, $96, $90, $92, $93, $00 ; BYKGWP.
-#_85C0E4: db $90, $93, $91, $94, $95, $96, $00 ; GPRBYK.
-#_85C0EB: db $94, $95, $96, $90, $93, $91, $00 ; BYKGPR.
+|85C0B9| db $08 ; 8 rows
+|85C0BA| db $90, $91, $92, $94, $95, $96, $00 ; GRWBYK.
+|85C0C1| db $94, $95, $96, $90, $91, $92, $00 ; BYKGRW.
+|85C0C8| db $91, $92, $93, $94, $95, $96, $00 ; RWPBYK.
+|85C0CF| db $94, $95, $96, $91, $92, $93, $00 ; BYKRWP.
+|85C0D6| db $90, $92, $93, $94, $95, $96, $00 ; GWPBYK.
+|85C0DD| db $94, $95, $96, $90, $92, $93, $00 ; BYKGWP.
+|85C0E4| db $90, $93, $91, $94, $95, $96, $00 ; GPRBYK.
+|85C0EB| db $94, $95, $96, $90, $93, $91, $00 ; BYKGPR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC0F2:
-#_85C0F2: db $06 ; 6 rows
-#_85C0F3: db $95, $94, $93, $91, $92, $97, $00 ; YBPRWT.
-#_85C0FA: db $91, $94, $97, $93, $91, $92, $00 ; RBTPRW.
-#_85C101: db $95, $91, $92, $97, $95, $95, $00 ; YRWTYY.
-#_85C108: db $93, $94, $93, $95, $94, $94, $00 ; PBPYBB.
-#_85C10F: db $97, $92, $91, $97, $93, $91, $00 ; TWRTPR.
-#_85C116: db $97, $95, $94, $92, $93, $92, $00 ; TYBWPW.
+|85C0F2| db $06 ; 6 rows
+|85C0F3| db $95, $94, $93, $91, $92, $97, $00 ; YBPRWT.
+|85C0FA| db $91, $94, $97, $93, $91, $92, $00 ; RBTPRW.
+|85C101| db $95, $91, $92, $97, $95, $95, $00 ; YRWTYY.
+|85C108| db $93, $94, $93, $95, $94, $94, $00 ; PBPYBB.
+|85C10F| db $97, $92, $91, $97, $93, $91, $00 ; TWRTPR.
+|85C116| db $97, $95, $94, $92, $93, $92, $00 ; TYBWPW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC11D:
-#_85C11D: db $0A ; 10 rows
-#_85C11E: db $92, $92, $00, $00, $00, $95, $00 ; WW...Y.
-#_85C125: db $91, $94, $00, $00, $00, $91, $00 ; RB...R.
-#_85C12C: db $90, $93, $00, $00, $00, $97, $00 ; GP...T.
-#_85C133: db $93, $94, $00, $00, $00, $90, $00 ; PB...G.
-#_85C13A: db $95, $91, $97, $95, $93, $97, $00 ; YRTYPT.
-#_85C141: db $92, $95, $90, $90, $90, $92, $00 ; WYGGGW.
-#_85C148: db $95, $97, $92, $91, $93, $95, $00 ; YTWRPY.
-#_85C14F: db $92, $94, $93, $94, $94, $95, $00 ; WBPBBY.
-#_85C156: db $94, $92, $91, $97, $93, $94, $00 ; BWRTPB.
-#_85C15D: db $93, $90, $91, $90, $91, $97, $00 ; PGRGRT.
+|85C11D| db $0A ; 10 rows
+|85C11E| db $92, $92, $00, $00, $00, $95, $00 ; WW...Y.
+|85C125| db $91, $94, $00, $00, $00, $91, $00 ; RB...R.
+|85C12C| db $90, $93, $00, $00, $00, $97, $00 ; GP...T.
+|85C133| db $93, $94, $00, $00, $00, $90, $00 ; PB...G.
+|85C13A| db $95, $91, $97, $95, $93, $97, $00 ; YRTYPT.
+|85C141| db $92, $95, $90, $90, $90, $92, $00 ; WYGGGW.
+|85C148| db $95, $97, $92, $91, $93, $95, $00 ; YTWRPY.
+|85C14F| db $92, $94, $93, $94, $94, $95, $00 ; WBPBBY.
+|85C156| db $94, $92, $91, $97, $93, $94, $00 ; BWRTPB.
+|85C15D| db $93, $90, $91, $90, $91, $97, $00 ; PGRGRT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC164:
-#_85C164: db $09 ; 9 rows
-#_85C165: db $00, $90, $00, $00, $94, $00, $00 ; .G..B..
-#_85C16C: db $00, $93, $00, $00, $92, $00, $00 ; .P..W..
-#_85C173: db $91, $95, $00, $00, $91, $93, $00 ; RY..RP.
-#_85C17A: db $95, $94, $92, $95, $95, $97, $00 ; YBWYYT.
-#_85C181: db $97, $92, $91, $94, $93, $91, $00 ; TWRBPR.
-#_85C188: db $94, $93, $97, $90, $92, $94, $00 ; BPTGWB.
-#_85C18F: db $92, $97, $90, $91, $90, $97, $00 ; WTGRGT.
-#_85C196: db $90, $95, $94, $93, $95, $93, $00 ; GYBPYP.
-#_85C19D: db $95, $92, $97, $90, $91, $91, $00 ; YWTGRR.
+|85C164| db $09 ; 9 rows
+|85C165| db $00, $90, $00, $00, $94, $00, $00 ; .G..B..
+|85C16C| db $00, $93, $00, $00, $92, $00, $00 ; .P..W..
+|85C173| db $91, $95, $00, $00, $91, $93, $00 ; RY..RP.
+|85C17A| db $95, $94, $92, $95, $95, $97, $00 ; YBWYYT.
+|85C181| db $97, $92, $91, $94, $93, $91, $00 ; TWRBPR.
+|85C188| db $94, $93, $97, $90, $92, $94, $00 ; BPTGWB.
+|85C18F| db $92, $97, $90, $91, $90, $97, $00 ; WTGRGT.
+|85C196| db $90, $95, $94, $93, $95, $93, $00 ; GYBPYP.
+|85C19D| db $95, $92, $97, $90, $91, $91, $00 ; YWTGRR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC1A4:
-#_85C1A4: db $09 ; 9 rows
-#_85C1A5: db $93, $90, $00, $91, $93, $94, $00 ; PG.RPB.
-#_85C1AC: db $95, $95, $00, $96, $90, $93, $00 ; YY.KGP.
-#_85C1B3: db $90, $94, $00, $91, $96, $90, $00 ; GB.RKG.
-#_85C1BA: db $91, $96, $00, $92, $94, $95, $00 ; RK.WBY.
-#_85C1C1: db $92, $90, $00, $90, $95, $93, $00 ; WG.GYP.
-#_85C1C8: db $92, $93, $00, $92, $91, $93, $00 ; WP.WRP.
-#_85C1CF: db $94, $91, $95, $94, $91, $94, $00 ; BRYBRB.
-#_85C1D6: db $93, $93, $95, $94, $96, $95, $00 ; PPYBKY.
-#_85C1DD: db $96, $92, $92, $90, $96, $91, $00 ; KWWGKR.
+|85C1A4| db $09 ; 9 rows
+|85C1A5| db $93, $90, $00, $91, $93, $94, $00 ; PG.RPB.
+|85C1AC| db $95, $95, $00, $96, $90, $93, $00 ; YY.KGP.
+|85C1B3| db $90, $94, $00, $91, $96, $90, $00 ; GB.RKG.
+|85C1BA| db $91, $96, $00, $92, $94, $95, $00 ; RK.WBY.
+|85C1C1| db $92, $90, $00, $90, $95, $93, $00 ; WG.GYP.
+|85C1C8| db $92, $93, $00, $92, $91, $93, $00 ; WP.WRP.
+|85C1CF| db $94, $91, $95, $94, $91, $94, $00 ; BRYBRB.
+|85C1D6| db $93, $93, $95, $94, $96, $95, $00 ; PPYBKY.
+|85C1DD| db $96, $92, $92, $90, $96, $91, $00 ; KWWGKR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC1E4:
-#_85C1E4: db $08 ; 8 rows
-#_85C1E5: db $90, $00, $92, $93, $94, $95, $00 ; G.WPBY.
-#_85C1EC: db $93, $00, $91, $93, $91, $93, $00 ; P.RPRP.
-#_85C1F3: db $96, $00, $90, $94, $96, $94, $00 ; K.GBKB.
-#_85C1FA: db $92, $00, $95, $95, $90, $96, $00 ; W.YYGK.
-#_85C201: db $96, $00, $91, $90, $95, $91, $00 ; K.RGYR.
-#_85C208: db $92, $00, $94, $96, $93, $94, $00 ; W.BKPB.
-#_85C20F: db $91, $95, $92, $95, $91, $94, $00 ; RYWYRB.
-#_85C216: db $92, $92, $96, $90, $90, $93, $00 ; WWKGGP.
+|85C1E4| db $08 ; 8 rows
+|85C1E5| db $90, $00, $92, $93, $94, $95, $00 ; G.WPBY.
+|85C1EC| db $93, $00, $91, $93, $91, $93, $00 ; P.RPRP.
+|85C1F3| db $96, $00, $90, $94, $96, $94, $00 ; K.GBKB.
+|85C1FA| db $92, $00, $95, $95, $90, $96, $00 ; W.YYGK.
+|85C201| db $96, $00, $91, $90, $95, $91, $00 ; K.RGYR.
+|85C208| db $92, $00, $94, $96, $93, $94, $00 ; W.BKPB.
+|85C20F| db $91, $95, $92, $95, $91, $94, $00 ; RYWYRB.
+|85C216| db $92, $92, $96, $90, $90, $93, $00 ; WWKGGP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC21D:
-#_85C21D: db $09 ; 9 rows
-#_85C21E: db $94, $00, $00, $00, $00, $95, $00 ; B....Y.
-#_85C225: db $95, $94, $91, $00, $90, $94, $00 ; YBR.GB.
-#_85C22C: db $97, $93, $97, $00, $95, $92, $00 ; TPT.YW.
-#_85C233: db $94, $91, $90, $00, $90, $97, $00 ; BRG.GT.
-#_85C23A: db $91, $92, $90, $00, $92, $91, $00 ; RWG.WR.
-#_85C241: db $95, $93, $95, $00, $93, $93, $00 ; YPY.PP.
-#_85C248: db $91, $92, $97, $00, $92, $97, $00 ; RWT.WT.
-#_85C24F: db $94, $94, $93, $00, $93, $90, $00 ; BBP.PG.
-#_85C256: db $97, $91, $90, $00, $92, $95, $00 ; TRG.WY.
+|85C21D| db $09 ; 9 rows
+|85C21E| db $94, $00, $00, $00, $00, $95, $00 ; B....Y.
+|85C225| db $95, $94, $91, $00, $90, $94, $00 ; YBR.GB.
+|85C22C| db $97, $93, $97, $00, $95, $92, $00 ; TPT.YW.
+|85C233| db $94, $91, $90, $00, $90, $97, $00 ; BRG.GT.
+|85C23A| db $91, $92, $90, $00, $92, $91, $00 ; RWG.WR.
+|85C241| db $95, $93, $95, $00, $93, $93, $00 ; YPY.PP.
+|85C248| db $91, $92, $97, $00, $92, $97, $00 ; RWT.WT.
+|85C24F| db $94, $94, $93, $00, $93, $90, $00 ; BBP.PG.
+|85C256| db $97, $91, $90, $00, $92, $95, $00 ; TRG.WY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC25D:
-#_85C25D: db $07 ; 7 rows
-#_85C25E: db $91, $97, $93, $91, $96, $93, $00 ; RTPRKP.
-#_85C265: db $95, $90, $90, $97, $94, $97, $00 ; YGGTBT.
-#_85C26C: db $96, $93, $94, $95, $90, $96, $00 ; KPBYGK.
-#_85C273: db $91, $95, $97, $96, $93, $95, $00 ; RYTKPY.
-#_85C27A: db $90, $94, $96, $93, $97, $90, $00 ; GBKPTG.
-#_85C281: db $90, $91, $94, $94, $94, $91, $00 ; GRBBBR.
-#_85C288: db $95, $96, $93, $91, $97, $95, $00 ; YKPRTY.
+|85C25D| db $07 ; 7 rows
+|85C25E| db $91, $97, $93, $91, $96, $93, $00 ; RTPRKP.
+|85C265| db $95, $90, $90, $97, $94, $97, $00 ; YGGTBT.
+|85C26C| db $96, $93, $94, $95, $90, $96, $00 ; KPBYGK.
+|85C273| db $91, $95, $97, $96, $93, $95, $00 ; RYTKPY.
+|85C27A| db $90, $94, $96, $93, $97, $90, $00 ; GBKPTG.
+|85C281| db $90, $91, $94, $94, $94, $91, $00 ; GRBBBR.
+|85C288| db $95, $96, $93, $91, $97, $95, $00 ; YKPRTY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC28F:
-#_85C28F: db $08 ; 8 rows
-#_85C290: db $90, $92, $93, $92, $96, $94, $00 ; GWPWKB.
-#_85C297: db $91, $91, $93, $96, $94, $92, $00 ; RRPKBW.
-#_85C29E: db $90, $95, $94, $91, $90, $94, $00 ; GYBRGB.
-#_85C2A5: db $95, $90, $90, $92, $96, $90, $00 ; YGGWKG.
-#_85C2AC: db $96, $94, $92, $95, $94, $92, $00 ; KBWYBW.
-#_85C2B3: db $96, $94, $92, $96, $91, $93, $00 ; KBWKRP.
-#_85C2BA: db $96, $91, $93, $91, $90, $95, $00 ; KRPRGY.
-#_85C2C1: db $93, $93, $95, $95, $92, $93, $00 ; PPYYWP.
+|85C28F| db $08 ; 8 rows
+|85C290| db $90, $92, $93, $92, $96, $94, $00 ; GWPWKB.
+|85C297| db $91, $91, $93, $96, $94, $92, $00 ; RRPKBW.
+|85C29E| db $90, $95, $94, $91, $90, $94, $00 ; GYBRGB.
+|85C2A5| db $95, $90, $90, $92, $96, $90, $00 ; YGGWKG.
+|85C2AC| db $96, $94, $92, $95, $94, $92, $00 ; KBWYBW.
+|85C2B3| db $96, $94, $92, $96, $91, $93, $00 ; KBWKRP.
+|85C2BA| db $96, $91, $93, $91, $90, $95, $00 ; KRPRGY.
+|85C2C1| db $93, $93, $95, $95, $92, $93, $00 ; PPYYWP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC2C8:
-#_85C2C8: db $0A ; 10 rows
-#_85C2C9: db $93, $90, $00, $00, $96, $94, $00 ; PG..KB.
-#_85C2D0: db $92, $94, $00, $00, $96, $90, $00 ; WB..KG.
-#_85C2D7: db $96, $96, $00, $00, $95, $95, $00 ; KK..YY.
-#_85C2DE: db $95, $91, $00, $00, $92, $90, $00 ; YR..WG.
-#_85C2E5: db $92, $94, $00, $00, $93, $93, $00 ; WB..PP.
-#_85C2EC: db $95, $91, $00, $00, $95, $94, $00 ; YR..YB.
-#_85C2F3: db $96, $91, $90, $96, $93, $92, $00 ; KRGKPW.
-#_85C2FA: db $94, $92, $92, $90, $94, $95, $00 ; BWWGBY.
-#_85C301: db $96, $93, $90, $90, $93, $94, $00 ; KPGGPB.
-#_85C308: db $94, $91, $91, $91, $95, $93, $00 ; BRRRYP.
+|85C2C8| db $0A ; 10 rows
+|85C2C9| db $93, $90, $00, $00, $96, $94, $00 ; PG..KB.
+|85C2D0| db $92, $94, $00, $00, $96, $90, $00 ; WB..KG.
+|85C2D7| db $96, $96, $00, $00, $95, $95, $00 ; KK..YY.
+|85C2DE| db $95, $91, $00, $00, $92, $90, $00 ; YR..WG.
+|85C2E5| db $92, $94, $00, $00, $93, $93, $00 ; WB..PP.
+|85C2EC| db $95, $91, $00, $00, $95, $94, $00 ; YR..YB.
+|85C2F3| db $96, $91, $90, $96, $93, $92, $00 ; KRGKPW.
+|85C2FA| db $94, $92, $92, $90, $94, $95, $00 ; BWWGBY.
+|85C301| db $96, $93, $90, $90, $93, $94, $00 ; KPGGPB.
+|85C308| db $94, $91, $91, $91, $95, $93, $00 ; BRRRYP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC30F:
-#_85C30F: db $08 ; 8 rows
-#_85C310: db $95, $94, $93, $96, $90, $92, $00 ; YBPKGW.
-#_85C317: db $93, $91, $92, $94, $95, $96, $00 ; PRWBYK.
-#_85C31E: db $91, $96, $90, $91, $93, $91, $00 ; RKGRPR.
-#_85C325: db $95, $92, $93, $95, $96, $92, $00 ; YWPYKW.
-#_85C32C: db $90, $94, $91, $90, $94, $95, $00 ; GBRGBY.
-#_85C333: db $93, $95, $93, $90, $92, $92, $00 ; PYPGWW.
-#_85C33A: db $93, $90, $92, $94, $95, $90, $00 ; PGWBYG.
-#_85C341: db $94, $94, $96, $96, $91, $91, $00 ; BBKKRR.
+|85C30F| db $08 ; 8 rows
+|85C310| db $95, $94, $93, $96, $90, $92, $00 ; YBPKGW.
+|85C317| db $93, $91, $92, $94, $95, $96, $00 ; PRWBYK.
+|85C31E| db $91, $96, $90, $91, $93, $91, $00 ; RKGRPR.
+|85C325| db $95, $92, $93, $95, $96, $92, $00 ; YWPYKW.
+|85C32C| db $90, $94, $91, $90, $94, $95, $00 ; GBRGBY.
+|85C333| db $93, $95, $93, $90, $92, $92, $00 ; PYPGWW.
+|85C33A| db $93, $90, $92, $94, $95, $90, $00 ; PGWBYG.
+|85C341| db $94, $94, $96, $96, $91, $91, $00 ; BBKKRR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC348:
-#_85C348: db $09 ; 9 rows
-#_85C349: db $90, $90, $00, $00, $00, $94, $00 ; GG...B.
-#_85C350: db $92, $95, $00, $00, $00, $95, $00 ; WY...Y.
-#_85C357: db $95, $91, $93, $97, $91, $94, $00 ; YRPTRB.
-#_85C35E: db $90, $94, $92, $94, $91, $97, $00 ; GBWBRT.
-#_85C365: db $92, $93, $90, $91, $92, $95, $00 ; WPGRWY.
-#_85C36C: db $93, $91, $92, $93, $94, $91, $00 ; PRWPBR.
-#_85C373: db $94, $92, $95, $90, $93, $93, $00 ; BWYGPP.
-#_85C37A: db $95, $95, $91, $97, $92, $94, $00 ; YYRTWB.
-#_85C381: db $97, $90, $97, $97, $90, $95, $00 ; TGTTGY.
+|85C348| db $09 ; 9 rows
+|85C349| db $90, $90, $00, $00, $00, $94, $00 ; GG...B.
+|85C350| db $92, $95, $00, $00, $00, $95, $00 ; WY...Y.
+|85C357| db $95, $91, $93, $97, $91, $94, $00 ; YRPTRB.
+|85C35E| db $90, $94, $92, $94, $91, $97, $00 ; GBWBRT.
+|85C365| db $92, $93, $90, $91, $92, $95, $00 ; WPGRWY.
+|85C36C| db $93, $91, $92, $93, $94, $91, $00 ; PRWPBR.
+|85C373| db $94, $92, $95, $90, $93, $93, $00 ; BWYGPP.
+|85C37A| db $95, $95, $91, $97, $92, $94, $00 ; YYRTWB.
+|85C381| db $97, $90, $97, $97, $90, $95, $00 ; TGTTGY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC388:
-#_85C388: db $0A ; 10 rows
-#_85C389: db $92, $95, $00, $00, $00, $92, $00 ; WY...W.
-#_85C390: db $91, $90, $00, $92, $94, $93, $00 ; RG.WBP.
-#_85C397: db $93, $90, $00, $95, $94, $94, $00 ; PG.YBB.
-#_85C39E: db $91, $94, $00, $94, $93, $90, $00 ; RB.BPG.
-#_85C3A5: db $92, $97, $00, $95, $93, $91, $00 ; WT.YPR.
-#_85C3AC: db $95, $91, $00, $92, $97, $91, $00 ; YR.WTR.
-#_85C3B3: db $90, $93, $00, $93, $90, $92, $00 ; GP.PGW.
-#_85C3BA: db $97, $94, $00, $95, $97, $97, $00 ; TB.YTT.
-#_85C3C1: db $97, $90, $00, $95, $91, $93, $00 ; TG.YRP.
-#_85C3C8: db $95, $91, $00, $94, $97, $92, $00 ; YR.BTW.
+|85C388| db $0A ; 10 rows
+|85C389| db $92, $95, $00, $00, $00, $92, $00 ; WY...W.
+|85C390| db $91, $90, $00, $92, $94, $93, $00 ; RG.WBP.
+|85C397| db $93, $90, $00, $95, $94, $94, $00 ; PG.YBB.
+|85C39E| db $91, $94, $00, $94, $93, $90, $00 ; RB.BPG.
+|85C3A5| db $92, $97, $00, $95, $93, $91, $00 ; WT.YPR.
+|85C3AC| db $95, $91, $00, $92, $97, $91, $00 ; YR.WTR.
+|85C3B3| db $90, $93, $00, $93, $90, $92, $00 ; GP.PGW.
+|85C3BA| db $97, $94, $00, $95, $97, $97, $00 ; TB.YTT.
+|85C3C1| db $97, $90, $00, $95, $91, $93, $00 ; TG.YRP.
+|85C3C8| db $95, $91, $00, $94, $97, $92, $00 ; YR.BTW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC3CF:
-#_85C3CF: db $04 ; 4 rows
-#_85C3D0: db $90, $91, $94, $93, $94, $93, $00 ; GRBPBP.
-#_85C3D7: db $93, $95, $95, $91, $90, $91, $00 ; PYYRGR.
-#_85C3DE: db $90, $94, $90, $95, $93, $94, $00 ; GBGYPB.
-#_85C3E5: db $95, $93, $91, $94, $91, $90, $00 ; YPRBRG.
+|85C3CF| db $04 ; 4 rows
+|85C3D0| db $90, $91, $94, $93, $94, $93, $00 ; GRBPBP.
+|85C3D7| db $93, $95, $95, $91, $90, $91, $00 ; PYYRGR.
+|85C3DE| db $90, $94, $90, $95, $93, $94, $00 ; GBGYPB.
+|85C3E5| db $95, $93, $91, $94, $91, $90, $00 ; YPRBRG.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC3EC:
-#_85C3EC: db $04 ; 4 rows
-#_85C3ED: db $91, $94, $95, $92, $91, $92, $00 ; RBYWRW.
-#_85C3F4: db $94, $91, $90, $94, $95, $90, $00 ; BRGBYG.
-#_85C3FB: db $90, $95, $92, $91, $90, $94, $00 ; GYWRGB.
-#_85C402: db $92, $90, $94, $95, $91, $95, $00 ; WGBYRY.
+|85C3EC| db $04 ; 4 rows
+|85C3ED| db $91, $94, $95, $92, $91, $92, $00 ; RBYWRW.
+|85C3F4| db $94, $91, $90, $94, $95, $90, $00 ; BRGBYG.
+|85C3FB| db $90, $95, $92, $91, $90, $94, $00 ; GYWRGB.
+|85C402| db $92, $90, $94, $95, $91, $95, $00 ; WGBYRY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC409:
-#_85C409: db $04 ; 4 rows
-#_85C40A: db $93, $92, $97, $93, $95, $91, $00 ; PWTPYR.
-#_85C411: db $91, $93, $95, $91, $92, $97, $00 ; RPYRWT.
-#_85C418: db $95, $97, $92, $95, $95, $93, $00 ; YTWYYP.
-#_85C41F: db $92, $91, $93, $97, $91, $92, $00 ; WRPTRW.
+|85C409| db $04 ; 4 rows
+|85C40A| db $93, $92, $97, $93, $95, $91, $00 ; PWTPYR.
+|85C411| db $91, $93, $95, $91, $92, $97, $00 ; RPYRWT.
+|85C418| db $95, $97, $92, $95, $95, $93, $00 ; YTWYYP.
+|85C41F| db $92, $91, $93, $97, $91, $92, $00 ; WRPTRW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC426:
-#_85C426: db $06 ; 6 rows
-#_85C427: db $00, $93, $92, $97, $91, $00, $00 ; .PWTR..
-#_85C42E: db $00, $91, $95, $91, $95, $00, $00 ; .RYRY..
-#_85C435: db $00, $92, $93, $97, $93, $00, $00 ; .WPTP..
-#_85C43C: db $00, $97, $95, $92, $97, $00, $00 ; .TYWT..
-#_85C443: db $00, $97, $91, $95, $92, $00, $00 ; .TRYW..
-#_85C44A: db $00, $92, $93, $93, $91, $00, $00 ; .WPPR..
+|85C426| db $06 ; 6 rows
+|85C427| db $00, $93, $92, $97, $91, $00, $00 ; .PWTR..
+|85C42E| db $00, $91, $95, $91, $95, $00, $00 ; .RYRY..
+|85C435| db $00, $92, $93, $97, $93, $00, $00 ; .WPTP..
+|85C43C| db $00, $97, $95, $92, $97, $00, $00 ; .TYWT..
+|85C443| db $00, $97, $91, $95, $92, $00, $00 ; .TRYW..
+|85C44A| db $00, $92, $93, $93, $91, $00, $00 ; .WPPR..
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC451:
-#_85C451: db $06 ; 6 rows
-#_85C452: db $00, $95, $94, $93, $92, $00, $00 ; .YBPW..
-#_85C459: db $00, $90, $92, $90, $95, $00, $00 ; .GWGY..
-#_85C460: db $00, $94, $95, $94, $92, $00, $00 ; .BYBW..
-#_85C467: db $00, $92, $93, $95, $93, $00, $00 ; .WPYP..
-#_85C46E: db $00, $94, $90, $92, $90, $00, $00 ; .BGWG..
-#_85C475: db $00, $90, $95, $93, $94, $00, $00 ; .GYPB..
+|85C451| db $06 ; 6 rows
+|85C452| db $00, $95, $94, $93, $92, $00, $00 ; .YBPW..
+|85C459| db $00, $90, $92, $90, $95, $00, $00 ; .GWGY..
+|85C460| db $00, $94, $95, $94, $92, $00, $00 ; .BYBW..
+|85C467| db $00, $92, $93, $95, $93, $00, $00 ; .WPYP..
+|85C46E| db $00, $94, $90, $92, $90, $00, $00 ; .BGWG..
+|85C475| db $00, $90, $95, $93, $94, $00, $00 ; .GYPB..
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC47C:
-#_85C47C: db $06 ; 6 rows
-#_85C47D: db $00, $93, $97, $90, $92, $00, $00 ; .PTGW..
-#_85C484: db $00, $90, $92, $95, $97, $00, $00 ; .GWYT..
-#_85C48B: db $00, $95, $93, $97, $90, $00, $00 ; .YPTG..
-#_85C492: db $00, $92, $90, $92, $93, $00, $00 ; .WGWP..
-#_85C499: db $00, $93, $95, $93, $95, $00, $00 ; .PYPY..
-#_85C4A0: db $00, $92, $97, $97, $90, $00, $00 ; .WTTG..
+|85C47C| db $06 ; 6 rows
+|85C47D| db $00, $93, $97, $90, $92, $00, $00 ; .PTGW..
+|85C484| db $00, $90, $92, $95, $97, $00, $00 ; .GWYT..
+|85C48B| db $00, $95, $93, $97, $90, $00, $00 ; .YPTG..
+|85C492| db $00, $92, $90, $92, $93, $00, $00 ; .WGWP..
+|85C499| db $00, $93, $95, $93, $95, $00, $00 ; .PYPY..
+|85C4A0| db $00, $92, $97, $97, $90, $00, $00 ; .WTTG..
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC4A7:
-#_85C4A7: db $05 ; 5 rows
-#_85C4A8: db $93, $91, $00, $00, $00, $93, $00 ; PR...P.
-#_85C4AF: db $95, $93, $00, $00, $00, $90, $00 ; YP...G.
-#_85C4B6: db $91, $97, $95, $90, $97, $93, $00 ; RTYGTP.
-#_85C4BD: db $95, $90, $97, $91, $90, $97, $00 ; YGTRGT.
-#_85C4C4: db $97, $93, $90, $95, $91, $95, $00 ; TPGYRY.
+|85C4A7| db $05 ; 5 rows
+|85C4A8| db $93, $91, $00, $00, $00, $93, $00 ; PR...P.
+|85C4AF| db $95, $93, $00, $00, $00, $90, $00 ; YP...G.
+|85C4B6| db $91, $97, $95, $90, $97, $93, $00 ; RTYGTP.
+|85C4BD| db $95, $90, $97, $91, $90, $97, $00 ; YGTRGT.
+|85C4C4| db $97, $93, $90, $95, $91, $95, $00 ; TPGYRY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC4CB:
-#_85C4CB: db $06 ; 6 rows
-#_85C4CC: db $95, $00, $00, $00, $00, $94, $00 ; Y....B.
-#_85C4D3: db $94, $00, $00, $00, $00, $91, $00 ; B....R.
-#_85C4DA: db $90, $91, $00, $00, $95, $93, $00 ; GR..YP.
-#_85C4E1: db $91, $93, $90, $93, $95, $90, $00 ; RPGPYG.
-#_85C4E8: db $94, $95, $91, $95, $90, $93, $00 ; BYRYGP.
-#_85C4EF: db $91, $90, $94, $93, $94, $91, $00 ; RGBPBR.
+|85C4CB| db $06 ; 6 rows
+|85C4CC| db $95, $00, $00, $00, $00, $94, $00 ; Y....B.
+|85C4D3| db $94, $00, $00, $00, $00, $91, $00 ; B....R.
+|85C4DA| db $90, $91, $00, $00, $95, $93, $00 ; GR..YP.
+|85C4E1| db $91, $93, $90, $93, $95, $90, $00 ; RPGPYG.
+|85C4E8| db $94, $95, $91, $95, $90, $93, $00 ; BYRYGP.
+|85C4EF| db $91, $90, $94, $93, $94, $91, $00 ; RGBPBR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC4F6:
-#_85C4F6: db $05 ; 5 rows
-#_85C4F7: db $00, $90, $00, $00, $93, $00, $00 ; .G..P..
-#_85C4FE: db $90, $94, $93, $95, $94, $97, $00 ; GBPYBT.
-#_85C505: db $93, $97, $95, $97, $93, $90, $00 ; PTYTPG.
-#_85C50C: db $95, $90, $94, $90, $95, $94, $00 ; YGBGYB.
-#_85C513: db $94, $93, $97, $95, $90, $97, $00 ; BPTYGT.
+|85C4F6| db $05 ; 5 rows
+|85C4F7| db $00, $90, $00, $00, $93, $00, $00 ; .G..P..
+|85C4FE| db $90, $94, $93, $95, $94, $97, $00 ; GBPYBT.
+|85C505| db $93, $97, $95, $97, $93, $90, $00 ; PTYTPG.
+|85C50C| db $95, $90, $94, $90, $95, $94, $00 ; YGBGYB.
+|85C513| db $94, $93, $97, $95, $90, $97, $00 ; BPTYGT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC51A:
-#_85C51A: db $05 ; 5 rows
-#_85C51B: db $97, $00, $00, $00, $00, $94, $00 ; T....B.
-#_85C522: db $91, $95, $94, $91, $92, $95, $00 ; RYBRWY.
-#_85C529: db $94, $97, $95, $97, $94, $95, $00 ; BTYTBY.
-#_85C530: db $95, $92, $91, $97, $91, $92, $00 ; YWRTRW.
-#_85C537: db $92, $94, $94, $92, $97, $91, $00 ; WBBWTR.
+|85C51A| db $05 ; 5 rows
+|85C51B| db $97, $00, $00, $00, $00, $94, $00 ; T....B.
+|85C522| db $91, $95, $94, $91, $92, $95, $00 ; RYBRWY.
+|85C529| db $94, $97, $95, $97, $94, $95, $00 ; BTYTBY.
+|85C530| db $95, $92, $91, $97, $91, $92, $00 ; YWRTRW.
+|85C537| db $92, $94, $94, $92, $97, $91, $00 ; WBBWTR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC53E:
-#_85C53E: db $05 ; 5 rows
-#_85C53F: db $95, $91, $94, $92, $97, $90, $00 ; YRBWTG.
-#_85C546: db $90, $92, $97, $91, $95, $94, $00 ; GWTRYB.
-#_85C54D: db $91, $95, $90, $94, $97, $92, $00 ; RYGBTW.
-#_85C554: db $97, $94, $97, $91, $90, $95, $00 ; TBTRGY.
-#_85C55B: db $92, $90, $94, $95, $92, $91, $00 ; WGBYWR.
+|85C53E| db $05 ; 5 rows
+|85C53F| db $95, $91, $94, $92, $97, $90, $00 ; YRBWTG.
+|85C546| db $90, $92, $97, $91, $95, $94, $00 ; GWTRYB.
+|85C54D| db $91, $95, $90, $94, $97, $92, $00 ; RYGBTW.
+|85C554| db $97, $94, $97, $91, $90, $95, $00 ; TBTRGY.
+|85C55B| db $92, $90, $94, $95, $92, $91, $00 ; WGBYWR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC562:
-#_85C562: db $05 ; 5 rows
-#_85C563: db $91, $94, $95, $93, $95, $90, $00 ; RBYPYG.
-#_85C56A: db $90, $93, $97, $91, $97, $95, $00 ; GPTRTY.
-#_85C571: db $97, $95, $93, $94, $90, $94, $00 ; TYPBGB.
-#_85C578: db $94, $90, $91, $95, $97, $91, $00 ; BGRYTR.
-#_85C57F: db $91, $97, $93, $90, $94, $93, $00 ; RTPGBP.
+|85C562| db $05 ; 5 rows
+|85C563| db $91, $94, $95, $93, $95, $90, $00 ; RBYPYG.
+|85C56A| db $90, $93, $97, $91, $97, $95, $00 ; GPTRTY.
+|85C571| db $97, $95, $93, $94, $90, $94, $00 ; TYPBGB.
+|85C578| db $94, $90, $91, $95, $97, $91, $00 ; BGRYTR.
+|85C57F| db $91, $97, $93, $90, $94, $93, $00 ; RTPGBP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC586:
-#_85C586: db $05 ; 5 rows
-#_85C587: db $90, $93, $97, $90, $95, $91, $00 ; GPTGYR.
-#_85C58E: db $95, $94, $91, $93, $90, $93, $00 ; YBRPGP.
-#_85C595: db $91, $90, $97, $95, $94, $97, $00 ; RGTYBT.
-#_85C59C: db $95, $91, $94, $90, $93, $91, $00 ; YRBGPR.
-#_85C5A3: db $94, $93, $95, $97, $94, $97, $00 ; BPYTBT.
+|85C586| db $05 ; 5 rows
+|85C587| db $90, $93, $97, $90, $95, $91, $00 ; GPTGYR.
+|85C58E| db $95, $94, $91, $93, $90, $93, $00 ; YBRPGP.
+|85C595| db $91, $90, $97, $95, $94, $97, $00 ; RGTYBT.
+|85C59C| db $95, $91, $94, $90, $93, $91, $00 ; YRBGPR.
+|85C5A3| db $94, $93, $95, $97, $94, $97, $00 ; BPYTBT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC5AA:
-#_85C5AA: db $05 ; 5 rows
-#_85C5AB: db $94, $93, $94, $97, $95, $91, $00 ; BPBTYR.
-#_85C5B2: db $90, $91, $97, $91, $90, $93, $00 ; GRTRGP.
-#_85C5B9: db $93, $95, $97, $94, $97, $95, $00 ; PYTBTY.
-#_85C5C0: db $97, $94, $90, $95, $91, $90, $00 ; TBGYRG.
-#_85C5C7: db $90, $93, $91, $94, $95, $93, $00 ; GPRBYP.
+|85C5AA| db $05 ; 5 rows
+|85C5AB| db $94, $93, $94, $97, $95, $91, $00 ; BPBTYR.
+|85C5B2| db $90, $91, $97, $91, $90, $93, $00 ; GRTRGP.
+|85C5B9| db $93, $95, $97, $94, $97, $95, $00 ; PYTBTY.
+|85C5C0| db $97, $94, $90, $95, $91, $90, $00 ; TBGYRG.
+|85C5C7| db $90, $93, $91, $94, $95, $93, $00 ; GPRBYP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC5CE:
-#_85C5CE: db $06 ; 6 rows
-#_85C5CF: db $97, $00, $00, $00, $00, $97, $00 ; T....T.
-#_85C5D6: db $90, $97, $94, $93, $90, $94, $00 ; GTBPGB.
-#_85C5DD: db $97, $91, $97, $95, $97, $91, $00 ; TRTYTR.
-#_85C5E4: db $91, $95, $90, $91, $94, $93, $00 ; RYGRBP.
-#_85C5EB: db $93, $94, $93, $95, $90, $97, $00 ; PBPYGT.
-#_85C5F2: db $95, $90, $91, $93, $94, $95, $00 ; YGRPBY.
+|85C5CE| db $06 ; 6 rows
+|85C5CF| db $97, $00, $00, $00, $00, $97, $00 ; T....T.
+|85C5D6| db $90, $97, $94, $93, $90, $94, $00 ; GTBPGB.
+|85C5DD| db $97, $91, $97, $95, $97, $91, $00 ; TRTYTR.
+|85C5E4| db $91, $95, $90, $91, $94, $93, $00 ; RYGRBP.
+|85C5EB| db $93, $94, $93, $95, $90, $97, $00 ; PBPYGT.
+|85C5F2| db $95, $90, $91, $93, $94, $95, $00 ; YGRPBY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC5F9:
-#_85C5F9: db $07 ; 7 rows
-#_85C5FA: db $00, $00, $94, $90, $00, $00, $00 ; ..BG...
-#_85C601: db $91, $95, $90, $94, $91, $00, $00 ; RYGBR..
-#_85C608: db $90, $93, $97, $90, $97, $00, $00 ; GPTGT..
-#_85C60F: db $94, $91, $93, $95, $93, $00, $00 ; BRPYP..
-#_85C616: db $97, $95, $94, $94, $95, $00, $00 ; TYBBY..
-#_85C61D: db $91, $90, $93, $97, $90, $00, $00 ; RGPTG..
-#_85C624: db $97, $95, $94, $91, $97, $00, $00 ; TYBRT..
+|85C5F9| db $07 ; 7 rows
+|85C5FA| db $00, $00, $94, $90, $00, $00, $00 ; ..BG...
+|85C601| db $91, $95, $90, $94, $91, $00, $00 ; RYGBR..
+|85C608| db $90, $93, $97, $90, $97, $00, $00 ; GPTGT..
+|85C60F| db $94, $91, $93, $95, $93, $00, $00 ; BRPYP..
+|85C616| db $97, $95, $94, $94, $95, $00, $00 ; TYBBY..
+|85C61D| db $91, $90, $93, $97, $90, $00, $00 ; RGPTG..
+|85C624| db $97, $95, $94, $91, $97, $00, $00 ; TYBRT..
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC62B:
-#_85C62B: db $07 ; 7 rows
-#_85C62C: db $91, $00, $00, $00, $00, $93, $00 ; R....P.
-#_85C633: db $94, $97, $00, $93, $95, $97, $00 ; BT.PYT.
-#_85C63A: db $91, $93, $00, $90, $90, $94, $00 ; RP.GGB.
-#_85C641: db $95, $94, $00, $95, $91, $90, $00 ; YB.YRG.
-#_85C648: db $93, $91, $00, $97, $93, $90, $00 ; PR.TPG.
-#_85C64F: db $90, $94, $00, $94, $90, $95, $00 ; GB.BGY.
-#_85C656: db $97, $95, $00, $91, $97, $91, $00 ; TY.RTR.
+|85C62B| db $07 ; 7 rows
+|85C62C| db $91, $00, $00, $00, $00, $93, $00 ; R....P.
+|85C633| db $94, $97, $00, $93, $95, $97, $00 ; BT.PYT.
+|85C63A| db $91, $93, $00, $90, $90, $94, $00 ; RP.GGB.
+|85C641| db $95, $94, $00, $95, $91, $90, $00 ; YB.YRG.
+|85C648| db $93, $91, $00, $97, $93, $90, $00 ; PR.TPG.
+|85C64F| db $90, $94, $00, $94, $90, $95, $00 ; GB.BGY.
+|85C656| db $97, $95, $00, $91, $97, $91, $00 ; TY.RTR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC65D:
-#_85C65D: db $07 ; 7 rows
-#_85C65E: db $91, $95, $00, $00, $94, $91, $00 ; RY..BR.
-#_85C665: db $97, $94, $00, $00, $97, $93, $00 ; TB..TP.
-#_85C66C: db $94, $90, $00, $00, $90, $95, $00 ; BG..GY.
-#_85C673: db $95, $91, $00, $00, $91, $94, $00 ; YR..RB.
-#_85C67A: db $97, $93, $00, $00, $94, $90, $00 ; TP..BG.
-#_85C681: db $90, $94, $90, $91, $95, $93, $00 ; GBGRYP.
-#_85C688: db $97, $93, $95, $97, $93, $97, $00 ; TPYTPT.
+|85C65D| db $07 ; 7 rows
+|85C65E| db $91, $95, $00, $00, $94, $91, $00 ; RY..BR.
+|85C665| db $97, $94, $00, $00, $97, $93, $00 ; TB..TP.
+|85C66C| db $94, $90, $00, $00, $90, $95, $00 ; BG..GY.
+|85C673| db $95, $91, $00, $00, $91, $94, $00 ; YR..RB.
+|85C67A| db $97, $93, $00, $00, $94, $90, $00 ; TP..BG.
+|85C681| db $90, $94, $90, $91, $95, $93, $00 ; GBGRYP.
+|85C688| db $97, $93, $95, $97, $93, $97, $00 ; TPYTPT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC68F:
-#_85C68F: db $07 ; 7 rows
-#_85C690: db $97, $00, $93, $90, $00, $90, $00 ; T.PG.G.
-#_85C697: db $91, $00, $94, $95, $00, $94, $00 ; R.BY.B.
-#_85C69E: db $93, $00, $90, $97, $00, $91, $00 ; P.GT.R.
-#_85C6A5: db $94, $00, $93, $91, $00, $95, $00 ; B.PR.Y.
-#_85C6AC: db $97, $00, $95, $94, $00, $91, $00 ; T.YB.R.
-#_85C6B3: db $95, $00, $91, $90, $00, $94, $00 ; Y.RG.B.
-#_85C6BA: db $90, $93, $97, $95, $93, $97, $00 ; GPTYPT.
+|85C68F| db $07 ; 7 rows
+|85C690| db $97, $00, $93, $90, $00, $90, $00 ; T.PG.G.
+|85C697| db $91, $00, $94, $95, $00, $94, $00 ; R.BY.B.
+|85C69E| db $93, $00, $90, $97, $00, $91, $00 ; P.GT.R.
+|85C6A5| db $94, $00, $93, $91, $00, $95, $00 ; B.PR.Y.
+|85C6AC| db $97, $00, $95, $94, $00, $91, $00 ; T.YB.R.
+|85C6B3| db $95, $00, $91, $90, $00, $94, $00 ; Y.RG.B.
+|85C6BA| db $90, $93, $97, $95, $93, $97, $00 ; GPTYPT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC6C1:
-#_85C6C1: db $07 ; 7 rows
-#_85C6C2: db $91, $00, $00, $00, $00, $95, $00 ; R....Y.
-#_85C6C9: db $97, $95, $00, $00, $00, $94, $00 ; TY...B.
-#_85C6D0: db $90, $91, $00, $00, $00, $90, $00 ; GR...G.
-#_85C6D7: db $97, $94, $91, $92, $93, $91, $00 ; TBRWPR.
-#_85C6DE: db $95, $90, $91, $90, $94, $97, $00 ; YGRGBT.
-#_85C6E5: db $93, $97, $93, $93, $95, $90, $00 ; PTPPYG.
-#_85C6EC: db $94, $93, $95, $94, $97, $91, $00 ; BPYBTR.
+|85C6C1| db $07 ; 7 rows
+|85C6C2| db $91, $00, $00, $00, $00, $95, $00 ; R....Y.
+|85C6C9| db $97, $95, $00, $00, $00, $94, $00 ; TY...B.
+|85C6D0| db $90, $91, $00, $00, $00, $90, $00 ; GR...G.
+|85C6D7| db $97, $94, $91, $92, $93, $91, $00 ; TBRWPR.
+|85C6DE| db $95, $90, $91, $90, $94, $97, $00 ; YGRGBT.
+|85C6E5| db $93, $97, $93, $93, $95, $90, $00 ; PTPPYG.
+|85C6EC| db $94, $93, $95, $94, $97, $91, $00 ; BPYBTR.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC6F3:
-#_85C6F3: db $01 ; 1 row
-#_85C6F4: db $90, $90, $94, $90, $94, $94, $00 ; GGBGBB.
+|85C6F3| db $01 ; 1 row
+|85C6F4| db $90, $90, $94, $90, $94, $94, $00 ; GGBGBB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC6FB:
-#_85C6FB: db $01 ; 1 row
-#_85C6FC: db $94, $92, $92, $92, $94, $94, $00 ; BWWWBB.
+|85C6FB| db $01 ; 1 row
+|85C6FC| db $94, $92, $92, $92, $94, $94, $00 ; BWWWBB.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC703:
-#_85C703: db $01 ; 1 row
-#_85C704: db $95, $91, $91, $95, $91, $95, $00 ; YRRYRY.
+|85C703| db $01 ; 1 row
+|85C704| db $95, $91, $91, $95, $91, $95, $00 ; YRRYRY.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC70B:
-#_85C70B: db $03 ; 3 rows
-#_85C70C: db $00, $00, $97, $93, $00, $00, $00 ; ..TP...
-#_85C713: db $00, $00, $97, $97, $00, $00, $00 ; ..TT...
-#_85C71A: db $00, $00, $93, $93, $00, $00, $00 ; ..PP...
+|85C70B| db $03 ; 3 rows
+|85C70C| db $00, $00, $97, $93, $00, $00, $00 ; ..TP...
+|85C713| db $00, $00, $97, $97, $00, $00, $00 ; ..TT...
+|85C71A| db $00, $00, $93, $93, $00, $00, $00 ; ..PP...
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC721:
-#_85C721: db $02 ; 2 rows
-#_85C722: db $90, $00, $00, $93, $00, $93, $00 ; G..P.P.
-#_85C729: db $90, $00, $00, $90, $00, $93, $00 ; G..G.P.
+|85C721| db $02 ; 2 rows
+|85C722| db $90, $00, $00, $93, $00, $93, $00 ; G..P.P.
+|85C729| db $90, $00, $00, $90, $00, $93, $00 ; G..G.P.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC730:
-#_85C730: db $03 ; 3 rows
-#_85C731: db $00, $00, $95, $92, $00, $00, $00 ; ..YW...
-#_85C738: db $00, $00, $92, $95, $00, $00, $00 ; ..WY...
-#_85C73F: db $00, $00, $92, $95, $00, $00, $00 ; ..WY...
+|85C730| db $03 ; 3 rows
+|85C731| db $00, $00, $95, $92, $00, $00, $00 ; ..YW...
+|85C738| db $00, $00, $92, $95, $00, $00, $00 ; ..WY...
+|85C73F| db $00, $00, $92, $95, $00, $00, $00 ; ..WY...
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC746:
-#_85C746: db $02 ; 2 rows
-#_85C747: db $00, $00, $00, $90, $90, $00, $00 ; ...GG..
-#_85C74E: db $00, $97, $90, $97, $97, $00, $00 ; .TGTT..
+|85C746| db $02 ; 2 rows
+|85C747| db $00, $00, $00, $90, $90, $00, $00 ; ...GG..
+|85C74E| db $00, $97, $90, $97, $97, $00, $00 ; .TGTT..
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC755:
-#_85C755: db $02 ; 2 rows
-#_85C756: db $94, $00, $00, $00, $00, $00, $00 ; B......
-#_85C75D: db $94, $91, $91, $94, $91, $00, $00 ; BRRBR..
+|85C755| db $02 ; 2 rows
+|85C756| db $94, $00, $00, $00, $00, $00, $00 ; B......
+|85C75D| db $94, $91, $91, $94, $91, $00, $00 ; BRRBR..
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC764:
-#_85C764: db $02 ; 2 rows
-#_85C765: db $94, $93, $90, $94, $93, $94, $00 ; BPGBPB.
-#_85C76C: db $93, $90, $93, $90, $94, $90, $00 ; PGPGBG.
+|85C764| db $02 ; 2 rows
+|85C765| db $94, $93, $90, $94, $93, $94, $00 ; BPGBPB.
+|85C76C| db $93, $90, $93, $90, $94, $90, $00 ; PGPGBG.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC773:
-#_85C773: db $02 ; 2 rows
-#_85C774: db $92, $91, $95, $91, $92, $95, $00 ; WRYRWY.
-#_85C77B: db $95, $91, $92, $91, $95, $92, $00 ; YRWRYW.
+|85C773| db $02 ; 2 rows
+|85C774| db $92, $91, $95, $91, $92, $95, $00 ; WRYRWY.
+|85C77B| db $95, $91, $92, $91, $95, $92, $00 ; YRWRYW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC782:
-#_85C782: db $04 ; 4 rows
-#_85C783: db $95, $00, $92, $00, $92, $00, $00 ; Y.W.W..
-#_85C78A: db $92, $00, $91, $00, $91, $00, $00 ; W.R.R..
-#_85C791: db $91, $00, $92, $00, $95, $00, $00 ; R.W.Y..
-#_85C798: db $95, $00, $95, $00, $91, $00, $00 ; Y.Y.R..
+|85C782| db $04 ; 4 rows
+|85C783| db $95, $00, $92, $00, $92, $00, $00 ; Y.W.W..
+|85C78A| db $92, $00, $91, $00, $91, $00, $00 ; W.R.R..
+|85C791| db $91, $00, $92, $00, $95, $00, $00 ; R.W.Y..
+|85C798| db $95, $00, $95, $00, $91, $00, $00 ; Y.Y.R..
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC79F:
-#_85C79F: db $05 ; 5 rows
-#_85C7A0: db $00, $00, $93, $94, $00, $00, $00 ; ..PB...
-#_85C7A7: db $00, $00, $94, $92, $00, $00, $00 ; ..BW...
-#_85C7AE: db $00, $00, $92, $92, $00, $00, $00 ; ..WW...
-#_85C7B5: db $00, $00, $94, $93, $00, $00, $00 ; ..BP...
-#_85C7BC: db $00, $93, $92, $93, $94, $00, $00 ; .PWPB..
+|85C79F| db $05 ; 5 rows
+|85C7A0| db $00, $00, $93, $94, $00, $00, $00 ; ..PB...
+|85C7A7| db $00, $00, $94, $92, $00, $00, $00 ; ..BW...
+|85C7AE| db $00, $00, $92, $92, $00, $00, $00 ; ..WW...
+|85C7B5| db $00, $00, $94, $93, $00, $00, $00 ; ..BP...
+|85C7BC| db $00, $93, $92, $93, $94, $00, $00 ; .PWPB..
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC7C3:
-#_85C7C3: db $04 ; 4 rows
-#_85C7C4: db $00, $92, $00, $00, $94, $00, $00 ; .W..B..
-#_85C7CB: db $95, $94, $90, $92, $95, $90, $00 ; YBGWYG.
-#_85C7D2: db $90, $95, $95, $92, $94, $94, $00 ; GYYWBB.
-#_85C7D9: db $90, $92, $94, $90, $95, $92, $00 ; GWBGYW.
+|85C7C3| db $04 ; 4 rows
+|85C7C4| db $00, $92, $00, $00, $94, $00, $00 ; .W..B..
+|85C7CB| db $95, $94, $90, $92, $95, $90, $00 ; YBGWYG.
+|85C7D2| db $90, $95, $95, $92, $94, $94, $00 ; GYYWBB.
+|85C7D9| db $90, $92, $94, $90, $95, $92, $00 ; GWBGYW.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataC7E0:
-#_85C7E0: db $04 ; 4 rows
-#_85C7E1: db $00, $95, $00, $00, $95, $00, $00 ; .Y..Y..
-#_85C7E8: db $91, $93, $97, $91, $93, $97, $00 ; RPTRPT.
-#_85C7EF: db $95, $97, $95, $91, $95, $91, $00 ; YTYRYR.
-#_85C7F6: db $93, $91, $93, $97, $93, $97, $00 ; PRPTPT.
+|85C7E0| db $04 ; 4 rows
+|85C7E1| db $00, $95, $00, $00, $95, $00, $00 ; .Y..Y..
+|85C7E8| db $91, $93, $97, $91, $93, $97, $00 ; RPTRPT.
+|85C7EF| db $95, $97, $95, $91, $95, $91, $00 ; YTYRYR.
+|85C7F6| db $93, $91, $93, $97, $93, $97, $00 ; PRPTPT.
 
 ;===================================================================================================
 ; TODO
 ;===================================================================================================
 MoreLevelPointers:
-#_85C7FD: dw LevelDataB443
-#_85C7FF: dw LevelDataB44B
-#_85C801: dw LevelDataB453
-#_85C803: dw LevelDataB462
-#_85C805: dw LevelDataB471
-#_85C807: dw LevelDataB479
-#_85C809: dw LevelDataB488
-#_85C80B: dw LevelDataB497
-#_85C80D: dw LevelDataC6F3
-#_85C80F: dw LevelDataC6FB
-#_85C811: dw LevelDataC703
-#_85C813: dw LevelDataC70B
-#_85C815: dw LevelDataC721
-#_85C817: dw LevelDataC730
-#_85C819: dw LevelDataC746
-#_85C81B: dw LevelDataC755
-#_85C81D: dw LevelData8376
-#_85C81F: dw LevelData8385
-#_85C821: dw LevelDataB741
-#_85C823: dw LevelDataB750
-#_85C825: dw LevelDataB75F
-#_85C827: dw LevelDataB775
-#_85C829: dw LevelDataC764
-#_85C82B: dw LevelDataC773
-#_85C82D: dw LevelData8394
-#_85C82F: dw LevelData83A3
-#_85C831: dw LevelData83B2
-#_85C833: dw LevelData83C1
-#_85C835: dw LevelDataB4A6
-#_85C837: dw LevelDataB4B5
-#_85C839: dw LevelDataC782
-#_85C83B: dw LevelDataC79F
-#_85C83D: dw LevelData83D0
-#_85C83F: dw LevelData83E6
-#_85C841: dw LevelDataB83E
-#_85C843: dw LevelDataB887
-#_85C845: dw LevelDataB8DE
-#_85C847: dw LevelDataB8FB
-#_85C849: dw LevelDataBA17
-#_85C84B: dw LevelDataBA34
-#_85C84D: dw LevelDataBA51
-#_85C84F: dw LevelDataBA75
-#_85C851: dw LevelDataBA92
-#_85C853: dw LevelDataBAAF
-#_85C855: dw LevelDataB4C4
-#_85C857: dw LevelDataB4DA
-#_85C859: dw LevelDataC7C3
-#_85C85B: dw LevelDataC7E0
-#_85C85D: dw LevelData89E5
-#_85C85F: dw LevelData8A67
-#_85C861: dw LevelData8A84
-#_85C863: dw LevelData8AE1
-#_85C865: dw LevelData8D15
-#_85C867: dw LevelData8D4E
-#_85C869: dw LevelDataC3CF
-#_85C86B: dw LevelDataC3EC
-#_85C86D: dw LevelDataC409
-#_85C86F: dw LevelDataC426
-#_85C871: dw LevelDataC451
-#_85C873: dw LevelDataC47C
-#_85C875: dw LevelDataC4A7
-#_85C877: dw LevelDataC4CB
-#_85C879: dw LevelDataC4F6
-#_85C87B: dw LevelDataC51A
-#_85C87D: dw LevelDataC53E
-#_85C87F: dw LevelDataC562
-#_85C881: dw LevelDataC586
-#_85C883: dw LevelDataC5AA
-#_85C885: dw LevelDataC5CE
-#_85C887: dw LevelDataC5F9
-#_85C889: dw LevelDataC62B
-#_85C88B: dw LevelDataC65D
-#_85C88D: dw LevelData9192
-#_85C88F: dw LevelData91B6
-#_85C891: dw LevelDataC68F
-#_85C893: dw LevelData95C5
-#_85C895: dw LevelData95F0
-#_85C897: dw LevelData99EA
-#_85C899: dw LevelData9A1C
-#_85C89B: dw LevelDataC6C1
-#_85C89D: dw LevelDataBC57
-#_85C89F: dw LevelDataBC82
-#_85C8A1: dw LevelDataBC2C
-#_85C8A3: dw LevelDataBCDF
-#_85C8A5: dw LevelData9622
-#_85C8A7: dw LevelData964D
-#_85C8A9: dw LevelData96FF
-#_85C8AB: dw LevelData972A
-#_85C8AD: dw LevelDataBCAD
-#_85C8AF: dw LevelDataB4F0
-#_85C8B1: dw LevelDataB51B
-#_85C8B3: dw LevelDataB546
-#_85C8B5: dw LevelDataB571
-#_85C8B7: dw LevelDataB59C
-#_85C8B9: dw LevelDataB5C7
-#_85C8BB: dw LevelDataB5F2
-#_85C8BD: dw LevelData9AE3
-#_85C8BF: dw LevelData9B23
-#_85C8C1: dw LevelData9B63
-#_85C8C3: dw LevelData9BA3
-#_85C8C5: dw LevelDataBE8D
-#_85C8C7: dw LevelDataBECD
-#_85C8C9: dw LevelDataA071
-#_85C8CB: dw LevelDataA0AA
-#_85C8CD: dw LevelData9BE3
-#_85C8CF: dw LevelDataC25D
-#_85C8D1: dw LevelDataBF3F
-#_85C8D3: dw LevelDataBFB1
-#_85C8D5: dw LevelDataBFEA
-#_85C8D7: dw LevelDataB61D
-#_85C8D9: dw LevelDataB64F
-#_85C8DB: dw LevelDataB688
-#_85C8DD: dw LevelDataC30F
-#_85C8DF: dw LevelDataC348
-#_85C8E1: dw LevelDataA1FF
-#_85C8E3: dw LevelDataA238
-#_85C8E5: dw LevelData9EE3
-#_85C8E7: dw LevelData9F2A
-#_85C8E9: dw LevelData9D39
-#_85C8EB: dw LevelDataC080
-#_85C8ED: dw LevelDataA1B8
-#_85C8EF: dw LevelData9E95
-#_85C8F1: dw LevelDataC28F
-#_85C8F3: dw LevelDataA16A
-#_85C8F5: dw LevelDataC0B9
-#_85C8F7: dw LevelDataC11D
-#_85C8F9: dw LevelDataC1A4
-#_85C8FB: dw LevelDataC388
-#_85C8FD: dw LevelData9C9D
-#_85C8FF: dw LevelData9CEB
-#_85C901: dw LevelData9DCE
-#_85C903: dw LevelDataA271
-#_85C905: dw LevelDataA2FF
-#_85C907: dw LevelData9D80
-#_85C909: dw LevelData9E0E
-#_85C90B: dw LevelData9C9D
-#_85C90D: dw LevelData9E4E
-#_85C90F: dw LevelDataA0EA
-#_85C911: dw LevelDataA12A
-#_85C913: dw LevelDataA346
-#_85C915: dw LevelDataA3DB
-#_85C917: dw LevelDataA4B7
-#_85C919: dw LevelDataA6CB
-#_85C91B: dw LevelData9CEB
-#_85C91D: dw LevelDataA2B8
-#_85C91F: dw LevelDataA38D
-#_85C921: dw LevelDataA98B
-#_85C923: dw LevelDataA9D9
-#_85C925: dw LevelDataA93D
-#_85C927: dw LevelDataA719
-#_85C929: dw LevelDataA760
-#_85C92B: dw LevelDataA760
-#_85C92D: dw LevelDataA553
-#_85C92F: dw LevelDataA59A
-#_85C931: dw LevelDataA5E1
-#_85C933: dw LevelDataA429
-#_85C935: dw LevelDataA470
-#_85C937: dw LevelDataB6C1
-#_85C939: dw LevelDataB701
-#_85C93B: dw LevelDataB701
+|85C7FD| dw LevelDataB443
+|85C7FF| dw LevelDataB44B
+|85C801| dw LevelDataB453
+|85C803| dw LevelDataB462
+|85C805| dw LevelDataB471
+|85C807| dw LevelDataB479
+|85C809| dw LevelDataB488
+|85C80B| dw LevelDataB497
+|85C80D| dw LevelDataC6F3
+|85C80F| dw LevelDataC6FB
+|85C811| dw LevelDataC703
+|85C813| dw LevelDataC70B
+|85C815| dw LevelDataC721
+|85C817| dw LevelDataC730
+|85C819| dw LevelDataC746
+|85C81B| dw LevelDataC755
+|85C81D| dw LevelData8376
+|85C81F| dw LevelData8385
+|85C821| dw LevelDataB741
+|85C823| dw LevelDataB750
+|85C825| dw LevelDataB75F
+|85C827| dw LevelDataB775
+|85C829| dw LevelDataC764
+|85C82B| dw LevelDataC773
+|85C82D| dw LevelData8394
+|85C82F| dw LevelData83A3
+|85C831| dw LevelData83B2
+|85C833| dw LevelData83C1
+|85C835| dw LevelDataB4A6
+|85C837| dw LevelDataB4B5
+|85C839| dw LevelDataC782
+|85C83B| dw LevelDataC79F
+|85C83D| dw LevelData83D0
+|85C83F| dw LevelData83E6
+|85C841| dw LevelDataB83E
+|85C843| dw LevelDataB887
+|85C845| dw LevelDataB8DE
+|85C847| dw LevelDataB8FB
+|85C849| dw LevelDataBA17
+|85C84B| dw LevelDataBA34
+|85C84D| dw LevelDataBA51
+|85C84F| dw LevelDataBA75
+|85C851| dw LevelDataBA92
+|85C853| dw LevelDataBAAF
+|85C855| dw LevelDataB4C4
+|85C857| dw LevelDataB4DA
+|85C859| dw LevelDataC7C3
+|85C85B| dw LevelDataC7E0
+|85C85D| dw LevelData89E5
+|85C85F| dw LevelData8A67
+|85C861| dw LevelData8A84
+|85C863| dw LevelData8AE1
+|85C865| dw LevelData8D15
+|85C867| dw LevelData8D4E
+|85C869| dw LevelDataC3CF
+|85C86B| dw LevelDataC3EC
+|85C86D| dw LevelDataC409
+|85C86F| dw LevelDataC426
+|85C871| dw LevelDataC451
+|85C873| dw LevelDataC47C
+|85C875| dw LevelDataC4A7
+|85C877| dw LevelDataC4CB
+|85C879| dw LevelDataC4F6
+|85C87B| dw LevelDataC51A
+|85C87D| dw LevelDataC53E
+|85C87F| dw LevelDataC562
+|85C881| dw LevelDataC586
+|85C883| dw LevelDataC5AA
+|85C885| dw LevelDataC5CE
+|85C887| dw LevelDataC5F9
+|85C889| dw LevelDataC62B
+|85C88B| dw LevelDataC65D
+|85C88D| dw LevelData9192
+|85C88F| dw LevelData91B6
+|85C891| dw LevelDataC68F
+|85C893| dw LevelData95C5
+|85C895| dw LevelData95F0
+|85C897| dw LevelData99EA
+|85C899| dw LevelData9A1C
+|85C89B| dw LevelDataC6C1
+|85C89D| dw LevelDataBC57
+|85C89F| dw LevelDataBC82
+|85C8A1| dw LevelDataBC2C
+|85C8A3| dw LevelDataBCDF
+|85C8A5| dw LevelData9622
+|85C8A7| dw LevelData964D
+|85C8A9| dw LevelData96FF
+|85C8AB| dw LevelData972A
+|85C8AD| dw LevelDataBCAD
+|85C8AF| dw LevelDataB4F0
+|85C8B1| dw LevelDataB51B
+|85C8B3| dw LevelDataB546
+|85C8B5| dw LevelDataB571
+|85C8B7| dw LevelDataB59C
+|85C8B9| dw LevelDataB5C7
+|85C8BB| dw LevelDataB5F2
+|85C8BD| dw LevelData9AE3
+|85C8BF| dw LevelData9B23
+|85C8C1| dw LevelData9B63
+|85C8C3| dw LevelData9BA3
+|85C8C5| dw LevelDataBE8D
+|85C8C7| dw LevelDataBECD
+|85C8C9| dw LevelDataA071
+|85C8CB| dw LevelDataA0AA
+|85C8CD| dw LevelData9BE3
+|85C8CF| dw LevelDataC25D
+|85C8D1| dw LevelDataBF3F
+|85C8D3| dw LevelDataBFB1
+|85C8D5| dw LevelDataBFEA
+|85C8D7| dw LevelDataB61D
+|85C8D9| dw LevelDataB64F
+|85C8DB| dw LevelDataB688
+|85C8DD| dw LevelDataC30F
+|85C8DF| dw LevelDataC348
+|85C8E1| dw LevelDataA1FF
+|85C8E3| dw LevelDataA238
+|85C8E5| dw LevelData9EE3
+|85C8E7| dw LevelData9F2A
+|85C8E9| dw LevelData9D39
+|85C8EB| dw LevelDataC080
+|85C8ED| dw LevelDataA1B8
+|85C8EF| dw LevelData9E95
+|85C8F1| dw LevelDataC28F
+|85C8F3| dw LevelDataA16A
+|85C8F5| dw LevelDataC0B9
+|85C8F7| dw LevelDataC11D
+|85C8F9| dw LevelDataC1A4
+|85C8FB| dw LevelDataC388
+|85C8FD| dw LevelData9C9D
+|85C8FF| dw LevelData9CEB
+|85C901| dw LevelData9DCE
+|85C903| dw LevelDataA271
+|85C905| dw LevelDataA2FF
+|85C907| dw LevelData9D80
+|85C909| dw LevelData9E0E
+|85C90B| dw LevelData9C9D
+|85C90D| dw LevelData9E4E
+|85C90F| dw LevelDataA0EA
+|85C911| dw LevelDataA12A
+|85C913| dw LevelDataA346
+|85C915| dw LevelDataA3DB
+|85C917| dw LevelDataA4B7
+|85C919| dw LevelDataA6CB
+|85C91B| dw LevelData9CEB
+|85C91D| dw LevelDataA2B8
+|85C91F| dw LevelDataA38D
+|85C921| dw LevelDataA98B
+|85C923| dw LevelDataA9D9
+|85C925| dw LevelDataA93D
+|85C927| dw LevelDataA719
+|85C929| dw LevelDataA760
+|85C92B| dw LevelDataA760
+|85C92D| dw LevelDataA553
+|85C92F| dw LevelDataA59A
+|85C931| dw LevelDataA5E1
+|85C933| dw LevelDataA429
+|85C935| dw LevelDataA470
+|85C937| dw LevelDataB6C1
+|85C939| dw LevelDataB701
+|85C93B| dw LevelDataB701
 
 ;===================================================================================================
 
 POINTERS_85C93D:
-#_85C93D: dw LevelDataC6F3
-#_85C93F: dw LevelDataC6FB
-#_85C941: dw LevelDataC703
-#_85C943: dw LevelDataC70B
-#_85C945: dw LevelDataC721
-#_85C947: dw LevelDataC730
-#_85C949: dw LevelDataC746
-#_85C94B: dw LevelDataC755
-#_85C94D: dw LevelDataB443
-#_85C94F: dw LevelDataB44B
-#_85C951: dw LevelDataB453
-#_85C953: dw LevelDataB462
-#_85C955: dw LevelDataB471
-#_85C957: dw LevelDataB479
-#_85C959: dw LevelDataB488
-#_85C95B: dw LevelDataB497
-#_85C95D: dw LevelData8376
-#_85C95F: dw LevelData8385
-#_85C961: dw LevelData8394
-#_85C963: dw LevelData83A3
-#_85C965: dw LevelData83B2
-#_85C967: dw LevelData83C1
-#_85C969: dw LevelDataB4A6
-#_85C96B: dw LevelDataB4B5
-#_85C96D: dw LevelDataB741
-#_85C96F: dw LevelDataB750
-#_85C971: dw LevelDataB75F
-#_85C973: dw LevelDataB775
-#_85C975: dw LevelDataC764
-#_85C977: dw LevelDataC773
-#_85C979: dw LevelDataC782
-#_85C97B: dw LevelDataC79F
-#_85C97D: dw LevelData83D0
-#_85C97F: dw LevelData83E6
-#_85C981: dw LevelDataB83E
-#_85C983: dw LevelDataB85B
-#_85C985: dw LevelDataB871
-#_85C987: dw LevelDataB887
-#_85C989: dw LevelDataB8A4
-#_85C98B: dw LevelDataB8C1
-#_85C98D: dw LevelDataB8DE
-#_85C98F: dw LevelDataB8FB
-#_85C991: dw LevelDataB83E
-#_85C993: dw LevelDataB85B
-#_85C995: dw LevelDataB871
-#_85C997: dw LevelDataB887
-#_85C999: dw LevelDataB8A4
-#_85C99B: dw LevelDataB8C1
-#_85C99D: dw LevelData864F
-#_85C99F: dw LevelData8665
-#_85C9A1: dw LevelDataBA17
-#_85C9A3: dw LevelDataBA34
-#_85C9A5: dw LevelDataBA51
-#_85C9A7: dw LevelDataBA75
-#_85C9A9: dw LevelDataBA92
-#_85C9AB: dw LevelDataBAAF
-#_85C9AD: dw LevelData89B9
-#_85C9AF: dw LevelData89CF
-#_85C9B1: dw LevelDataB91F
-#_85C9B3: dw LevelDataB935
-#_85C9B5: dw LevelDataB94B
-#_85C9B7: dw LevelDataB961
-#_85C9B9: dw LevelDataB977
-#_85C9BB: dw LevelDataB98D
-#_85C9BD: dw LevelData89B9
-#_85C9BF: dw LevelData89CF
-#_85C9C1: dw LevelDataB91F
-#_85C9C3: dw LevelDataB935
-#_85C9C5: dw LevelDataB94B
-#_85C9C7: dw LevelDataB961
-#_85C9C9: dw LevelDataB977
-#_85C9CB: dw LevelDataB98D
-#_85C9CD: dw LevelData864F
-#_85C9CF: dw LevelData8665
-#_85C9D1: dw LevelDataBA17
-#_85C9D3: dw LevelDataBA34
-#_85C9D5: dw LevelDataBA51
-#_85C9D7: dw LevelDataBA75
-#_85C9D9: dw LevelDataBA92
-#_85C9DB: dw LevelDataBAAF
-#_85C9DD: dw LevelData89E5
-#_85C9DF: dw LevelData8A02
-#_85C9E1: dw LevelData8A67
-#_85C9E3: dw LevelData8A84
-#_85C9E5: dw LevelData8D15
-#_85C9E7: dw LevelData8D4E
-#_85C9E9: dw LevelDataC3CF
-#_85C9EB: dw LevelDataC3EC
-#_85C9ED: dw LevelDataC409
-#_85C9EF: dw LevelDataC426
-#_85C9F1: dw LevelDataC451
-#_85C9F3: dw LevelDataC47C
-#_85C9F5: dw LevelDataC4A7
-#_85C9F7: dw LevelDataC4CB
-#_85C9F9: dw LevelDataC4F6
-#_85C9FB: dw LevelDataC51A
-#_85C9FD: dw LevelDataC409
-#_85C9FF: dw LevelDataC426
-#_85CA01: dw LevelDataC451
-#_85CA03: dw LevelDataC47C
-#_85CA05: dw LevelDataC4A7
-#_85CA07: dw LevelDataC4CB
-#_85CA09: dw LevelDataC4F6
-#_85CA0B: dw LevelDataC51A
-#_85CA0D: dw LevelData89E5
-#_85CA0F: dw LevelData8A02
-#_85CA11: dw LevelData8A67
-#_85CA13: dw LevelData8A84
-#_85CA15: dw LevelData8D15
-#_85CA17: dw LevelData8D4E
-#_85CA19: dw LevelDataC3CF
-#_85CA1B: dw LevelDataC3EC
-#_85CA1D: dw LevelData90E6
-#_85CA1F: dw LevelData9103
-#_85CA21: dw LevelDataB9A3
-#_85CA23: dw LevelDataB9C0
-#_85CA25: dw LevelDataB9DD
-#_85CA27: dw LevelDataB9FA
-#_85CA29: dw LevelDataBACC
-#_85CA2B: dw LevelDataBAE9
-#_85CA2D: dw LevelData90E6
-#_85CA2F: dw LevelData9103
-#_85CA31: dw LevelDataB9A3
-#_85CA33: dw LevelDataB9C0
-#_85CA35: dw LevelDataB9DD
-#_85CA37: dw LevelDataB9FA
-#_85CA39: dw LevelDataBACC
-#_85CA3B: dw LevelDataBAE9
-#_85CA3D: dw LevelData8DCF
-#_85CA3F: dw LevelData8DF3
-#_85CA41: dw LevelData8E17
-#_85CA43: dw LevelData8E3B
-#_85CA45: dw LevelDataBB06
-#_85CA47: dw LevelDataBB2A
-#_85CA49: dw LevelDataBB4E
-#_85CA4B: dw LevelDataBB79
-#_85CA4D: dw LevelData9192
-#_85CA4F: dw LevelData91B6
-#_85CA51: dw LevelData95C5
-#_85CA53: dw LevelData95F0
-#_85CA55: dw LevelDataC53E
-#_85CA57: dw LevelDataC562
-#_85CA59: dw LevelDataC586
-#_85CA5B: dw LevelDataC5AA
-#_85CA5D: dw LevelData9192
-#_85CA5F: dw LevelData91B6
-#_85CA61: dw LevelData95C5
-#_85CA63: dw LevelData95F0
-#_85CA65: dw LevelDataC53E
-#_85CA67: dw LevelDataC562
-#_85CA69: dw LevelDataC586
-#_85CA6B: dw LevelDataC5AA
-#_85CA6D: dw LevelData8DCF
-#_85CA6F: dw LevelData8DF3
-#_85CA71: dw LevelData8E17
-#_85CA73: dw LevelData8E3B
-#_85CA75: dw LevelDataBB06
-#_85CA77: dw LevelDataBB2A
-#_85CA79: dw LevelDataBB4E
-#_85CA7B: dw LevelDataBB79
-#_85CA7D: dw LevelDataC5CE
-#_85CA7F: dw LevelDataC5F9
-#_85CA81: dw LevelDataC62B
-#_85CA83: dw LevelDataC65D
-#_85CA85: dw LevelDataC68F
-#_85CA87: dw LevelDataC6C1
-#_85CA89: dw LevelDataBD0A
-#_85CA8B: dw LevelDataBD35
-#_85CA8D: dw LevelData8B21
-#_85CA8F: dw LevelData8B4C
-#_85CA91: dw LevelData8B77
-#_85CA93: dw LevelData923E
-#_85CA95: dw LevelDataBBA4
-#_85CA97: dw LevelDataBBCF
-#_85CA99: dw LevelDataBBFA
-#_85CA9B: dw LevelDataBD60
-#_85CA9D: dw LevelDataC5CE
-#_85CA9F: dw LevelDataC5F9
-#_85CAA1: dw LevelDataC62B
-#_85CAA3: dw LevelDataC65D
-#_85CAA5: dw LevelDataC68F
-#_85CAA7: dw LevelDataC6C1
-#_85CAA9: dw LevelDataBD0A
-#_85CAAB: dw LevelDataBD35
-#_85CAAD: dw LevelData8B21
-#_85CAAF: dw LevelData8B4C
-#_85CAB1: dw LevelData8B77
-#_85CAB3: dw LevelData923E
-#_85CAB5: dw LevelDataBBA4
-#_85CAB7: dw LevelDataBBCF
-#_85CAB9: dw LevelDataBBFA
-#_85CABB: dw LevelDataBD60
-#_85CABD: dw LevelDataBC2C
-#_85CABF: dw LevelDataBC57
-#_85CAC1: dw LevelDataBC82
-#_85CAC3: dw LevelDataBCAD
-#_85CAC5: dw LevelDataBCDF
-#_85CAC7: dw LevelDataBD8B
-#_85CAC9: dw LevelDataBDB6
-#_85CACB: dw LevelDataBDE1
-#_85CACD: dw LevelData92A2
-#_85CACF: dw LevelData92CD
-#_85CAD1: dw LevelData9622
-#_85CAD3: dw LevelData964D
-#_85CAD5: dw LevelData96C6
-#_85CAD7: dw LevelData96FF
-#_85CAD9: dw LevelData972A
-#_85CADB: dw LevelDataBE0C
-#_85CADD: dw LevelDataBC2C
-#_85CADF: dw LevelDataBC57
-#_85CAE1: dw LevelDataBC82
-#_85CAE3: dw LevelDataBCAD
-#_85CAE5: dw LevelDataBCDF
-#_85CAE7: dw LevelDataBD8B
-#_85CAE9: dw LevelDataBDB6
-#_85CAEB: dw LevelDataBDE1
-#_85CAED: dw LevelData92A2
-#_85CAEF: dw LevelData92CD
-#_85CAF1: dw LevelData9622
-#_85CAF3: dw LevelData964D
-#_85CAF5: dw LevelData96C6
-#_85CAF7: dw LevelData96FF
-#_85CAF9: dw LevelData972A
-#_85CAFB: dw LevelDataBE0C
-#_85CAFD: dw LevelDataBE37
-#_85CAFF: dw LevelDataBE62
-#_85CB01: dw LevelDataBF14
-#_85CB03: dw LevelDataC055
-#_85CB05: dw LevelDataC0F2
-#_85CB07: dw LevelDataBC57
-#_85CB09: dw LevelDataBC82
-#_85CB0B: dw LevelDataBD8B
-#_85CB0D: dw LevelDataB792
-#_85CB0F: dw LevelDataB7BD
-#_85CB11: dw LevelDataB7E8
-#_85CB13: dw LevelDataB813
-#_85CB15: dw LevelDataBE0C
-#_85CB17: dw LevelDataBC2C
-#_85CB19: dw LevelDataBCAD
-#_85CB1B: dw LevelDataBCDF
-#_85CB1D: dw LevelDataBE37
-#_85CB1F: dw LevelDataBE62
-#_85CB21: dw LevelDataBF14
-#_85CB23: dw LevelDataC055
-#_85CB25: dw LevelDataC0F2
-#_85CB27: dw LevelDataBC57
-#_85CB29: dw LevelDataBC82
-#_85CB2B: dw LevelDataBD8B
-#_85CB2D: dw LevelDataB792
-#_85CB2F: dw LevelDataB7BD
-#_85CB31: dw LevelDataB7E8
-#_85CB33: dw LevelDataB813
-#_85CB35: dw LevelDataBE0C
-#_85CB37: dw LevelDataBC2C
-#_85CB39: dw LevelDataBCAD
-#_85CB3B: dw LevelDataBCDF
-#_85CB3D: dw LevelDataBC2C
-#_85CB3F: dw LevelDataBC57
-#_85CB41: dw LevelDataBC82
-#_85CB43: dw LevelDataBCAD
-#_85CB45: dw LevelDataBCDF
-#_85CB47: dw LevelDataBD8B
-#_85CB49: dw LevelDataBDB6
-#_85CB4B: dw LevelDataBDE1
-#_85CB4D: dw LevelData92A2
-#_85CB4F: dw LevelData92CD
-#_85CB51: dw LevelData9622
-#_85CB53: dw LevelData964D
-#_85CB55: dw LevelData96C6
-#_85CB57: dw LevelData96FF
-#_85CB59: dw LevelData972A
-#_85CB5B: dw LevelDataBE0C
-#_85CB5D: dw LevelDataBE37
-#_85CB5F: dw LevelDataBE62
-#_85CB61: dw LevelDataBF14
-#_85CB63: dw LevelDataC055
-#_85CB65: dw LevelDataC0F2
-#_85CB67: dw LevelDataBC57
-#_85CB69: dw LevelDataBC82
-#_85CB6B: dw LevelDataBD8B
-#_85CB6D: dw LevelDataB792
-#_85CB6F: dw LevelDataB7BD
-#_85CB71: dw LevelDataB7E8
-#_85CB73: dw LevelDataB813
-#_85CB75: dw LevelDataBE0C
-#_85CB77: dw LevelDataBC2C
-#_85CB79: dw LevelDataBCAD
-#_85CB7B: dw LevelDataBCDF
-#_85CB7D: dw LevelData9AE3
-#_85CB7F: dw LevelData9B23
-#_85CB81: dw LevelData9B63
-#_85CB83: dw LevelData9BA3
-#_85CB85: dw LevelDataA071
-#_85CB87: dw LevelDataA0AA
-#_85CB89: dw LevelDataBE8D
-#_85CB8B: dw LevelDataBECD
-#_85CB8D: dw LevelDataBF3F
-#_85CB8F: dw LevelDataBF78
-#_85CB91: dw LevelDataBFB1
-#_85CB93: dw LevelDataBFEA
-#_85CB95: dw LevelDataC023
-#_85CB97: dw LevelDataC164
-#_85CB99: dw LevelDataC1E4
-#_85CB9B: dw LevelDataC21D
-#_85CB9D: dw LevelData9D39
-#_85CB9F: dw LevelData9E95
-#_85CBA1: dw LevelData9EE3
-#_85CBA3: dw LevelData9F2A
-#_85CBA5: dw LevelDataC2C8
-#_85CBA7: dw LevelDataA038
-#_85CBA9: dw LevelDataA16A
-#_85CBAB: dw LevelDataA1B8
-#_85CBAD: dw LevelDataA1FF
-#_85CBAF: dw LevelDataA238
-#_85CBB1: dw LevelDataA844
-#_85CBB3: dw LevelDataC080
-#_85CBB5: dw LevelDataC0B9
-#_85CBB7: dw LevelDataC11D
-#_85CBB9: dw LevelDataC1A4
-#_85CBBB: dw LevelDataC388
-#_85CBBD: dw LevelData9D80
-#_85CBBF: dw LevelData9E0E
-#_85CBC1: dw LevelData9E4E
-#_85CBC3: dw LevelDataA0EA
-#_85CBC5: dw LevelDataA12A
-#_85CBC7: dw LevelDataA2B8
-#_85CBC9: dw LevelDataA38D
-#_85CBCB: dw LevelDataA429
-#_85CBCD: dw LevelDataA470
-#_85CBCF: dw LevelDataA98B
-#_85CBD1: dw LevelDataA553
-#_85CBD3: dw LevelDataA59A
-#_85CBD5: dw LevelDataA5E1
-#_85CBD7: dw LevelDataA62F
-#_85CBD9: dw LevelDataA67D
-#_85CBDB: dw LevelDataA760
-#_85CBDD: dw LevelDataCC31
-#_85CBDF: dw LevelDataCC40
-#_85CBE1: dw LevelDataCC4F
-#_85CBE3: dw LevelDataCC5E
-#_85CBE5: dw LevelDataCC6D
-#_85CBE7: dw LevelDataCC83
-#_85CBE9: dw LevelDataCC92
-#_85CBEB: dw LevelDataCCA8
-#_85CBED: dw LevelDataCCBE
-#_85CBEF: dw LevelDataCCDB
-#_85CBF1: dw LevelDataCCEA
-#_85CBF3: dw LevelDataCD00
-#_85CBF5: dw LevelDataCD16
-#_85CBF7: dw LevelDataCD3A
-#_85CBF9: dw LevelDataCD5E
-#_85CBFB: dw LevelDataCD6D
-#_85CBFD: dw LevelDataCD7C
-#_85CBFF: dw LevelDataCD92
-#_85CC01: dw LevelDataCDB6
-#_85CC03: dw LevelDataCDD3
-#_85CC05: dw LevelDataCDE9
-#_85CC07: dw LevelDataCE06
-#_85CC09: dw LevelDataCE2A
-#_85CC0B: dw LevelDataCE4E
-#_85CC0D: dw LevelDataCE72
-#_85CC0F: dw LevelDataCE96
-#_85CC11: dw LevelDataCED6
-#_85CC13: dw LevelDataCF01
-#_85CC15: dw LevelDataCF41
-#_85CC17: dw LevelDataCF5E
-#_85CC19: dw LevelDataCF82
-#_85CC1B: dw LevelDataCFA6
-#_85CC1D: dw LevelDataCFD1
-#_85CC1F: dw LevelDataCFFC
-#_85CC21: dw LevelDataD019
-#_85CC23: dw LevelDataD03D
-#_85CC25: dw LevelDataD068
-#_85CC27: dw LevelDataD09A
-#_85CC29: dw LevelDataD0BE
-#_85CC2B: dw LevelDataD0E2
-#_85CC2D: dw LevelDataD114
-#_85CC2F: dw LevelDataD13F
+|85C93D| dw LevelDataC6F3
+|85C93F| dw LevelDataC6FB
+|85C941| dw LevelDataC703
+|85C943| dw LevelDataC70B
+|85C945| dw LevelDataC721
+|85C947| dw LevelDataC730
+|85C949| dw LevelDataC746
+|85C94B| dw LevelDataC755
+|85C94D| dw LevelDataB443
+|85C94F| dw LevelDataB44B
+|85C951| dw LevelDataB453
+|85C953| dw LevelDataB462
+|85C955| dw LevelDataB471
+|85C957| dw LevelDataB479
+|85C959| dw LevelDataB488
+|85C95B| dw LevelDataB497
+|85C95D| dw LevelData8376
+|85C95F| dw LevelData8385
+|85C961| dw LevelData8394
+|85C963| dw LevelData83A3
+|85C965| dw LevelData83B2
+|85C967| dw LevelData83C1
+|85C969| dw LevelDataB4A6
+|85C96B| dw LevelDataB4B5
+|85C96D| dw LevelDataB741
+|85C96F| dw LevelDataB750
+|85C971| dw LevelDataB75F
+|85C973| dw LevelDataB775
+|85C975| dw LevelDataC764
+|85C977| dw LevelDataC773
+|85C979| dw LevelDataC782
+|85C97B| dw LevelDataC79F
+|85C97D| dw LevelData83D0
+|85C97F| dw LevelData83E6
+|85C981| dw LevelDataB83E
+|85C983| dw LevelDataB85B
+|85C985| dw LevelDataB871
+|85C987| dw LevelDataB887
+|85C989| dw LevelDataB8A4
+|85C98B| dw LevelDataB8C1
+|85C98D| dw LevelDataB8DE
+|85C98F| dw LevelDataB8FB
+|85C991| dw LevelDataB83E
+|85C993| dw LevelDataB85B
+|85C995| dw LevelDataB871
+|85C997| dw LevelDataB887
+|85C999| dw LevelDataB8A4
+|85C99B| dw LevelDataB8C1
+|85C99D| dw LevelData864F
+|85C99F| dw LevelData8665
+|85C9A1| dw LevelDataBA17
+|85C9A3| dw LevelDataBA34
+|85C9A5| dw LevelDataBA51
+|85C9A7| dw LevelDataBA75
+|85C9A9| dw LevelDataBA92
+|85C9AB| dw LevelDataBAAF
+|85C9AD| dw LevelData89B9
+|85C9AF| dw LevelData89CF
+|85C9B1| dw LevelDataB91F
+|85C9B3| dw LevelDataB935
+|85C9B5| dw LevelDataB94B
+|85C9B7| dw LevelDataB961
+|85C9B9| dw LevelDataB977
+|85C9BB| dw LevelDataB98D
+|85C9BD| dw LevelData89B9
+|85C9BF| dw LevelData89CF
+|85C9C1| dw LevelDataB91F
+|85C9C3| dw LevelDataB935
+|85C9C5| dw LevelDataB94B
+|85C9C7| dw LevelDataB961
+|85C9C9| dw LevelDataB977
+|85C9CB| dw LevelDataB98D
+|85C9CD| dw LevelData864F
+|85C9CF| dw LevelData8665
+|85C9D1| dw LevelDataBA17
+|85C9D3| dw LevelDataBA34
+|85C9D5| dw LevelDataBA51
+|85C9D7| dw LevelDataBA75
+|85C9D9| dw LevelDataBA92
+|85C9DB| dw LevelDataBAAF
+|85C9DD| dw LevelData89E5
+|85C9DF| dw LevelData8A02
+|85C9E1| dw LevelData8A67
+|85C9E3| dw LevelData8A84
+|85C9E5| dw LevelData8D15
+|85C9E7| dw LevelData8D4E
+|85C9E9| dw LevelDataC3CF
+|85C9EB| dw LevelDataC3EC
+|85C9ED| dw LevelDataC409
+|85C9EF| dw LevelDataC426
+|85C9F1| dw LevelDataC451
+|85C9F3| dw LevelDataC47C
+|85C9F5| dw LevelDataC4A7
+|85C9F7| dw LevelDataC4CB
+|85C9F9| dw LevelDataC4F6
+|85C9FB| dw LevelDataC51A
+|85C9FD| dw LevelDataC409
+|85C9FF| dw LevelDataC426
+|85CA01| dw LevelDataC451
+|85CA03| dw LevelDataC47C
+|85CA05| dw LevelDataC4A7
+|85CA07| dw LevelDataC4CB
+|85CA09| dw LevelDataC4F6
+|85CA0B| dw LevelDataC51A
+|85CA0D| dw LevelData89E5
+|85CA0F| dw LevelData8A02
+|85CA11| dw LevelData8A67
+|85CA13| dw LevelData8A84
+|85CA15| dw LevelData8D15
+|85CA17| dw LevelData8D4E
+|85CA19| dw LevelDataC3CF
+|85CA1B| dw LevelDataC3EC
+|85CA1D| dw LevelData90E6
+|85CA1F| dw LevelData9103
+|85CA21| dw LevelDataB9A3
+|85CA23| dw LevelDataB9C0
+|85CA25| dw LevelDataB9DD
+|85CA27| dw LevelDataB9FA
+|85CA29| dw LevelDataBACC
+|85CA2B| dw LevelDataBAE9
+|85CA2D| dw LevelData90E6
+|85CA2F| dw LevelData9103
+|85CA31| dw LevelDataB9A3
+|85CA33| dw LevelDataB9C0
+|85CA35| dw LevelDataB9DD
+|85CA37| dw LevelDataB9FA
+|85CA39| dw LevelDataBACC
+|85CA3B| dw LevelDataBAE9
+|85CA3D| dw LevelData8DCF
+|85CA3F| dw LevelData8DF3
+|85CA41| dw LevelData8E17
+|85CA43| dw LevelData8E3B
+|85CA45| dw LevelDataBB06
+|85CA47| dw LevelDataBB2A
+|85CA49| dw LevelDataBB4E
+|85CA4B| dw LevelDataBB79
+|85CA4D| dw LevelData9192
+|85CA4F| dw LevelData91B6
+|85CA51| dw LevelData95C5
+|85CA53| dw LevelData95F0
+|85CA55| dw LevelDataC53E
+|85CA57| dw LevelDataC562
+|85CA59| dw LevelDataC586
+|85CA5B| dw LevelDataC5AA
+|85CA5D| dw LevelData9192
+|85CA5F| dw LevelData91B6
+|85CA61| dw LevelData95C5
+|85CA63| dw LevelData95F0
+|85CA65| dw LevelDataC53E
+|85CA67| dw LevelDataC562
+|85CA69| dw LevelDataC586
+|85CA6B| dw LevelDataC5AA
+|85CA6D| dw LevelData8DCF
+|85CA6F| dw LevelData8DF3
+|85CA71| dw LevelData8E17
+|85CA73| dw LevelData8E3B
+|85CA75| dw LevelDataBB06
+|85CA77| dw LevelDataBB2A
+|85CA79| dw LevelDataBB4E
+|85CA7B| dw LevelDataBB79
+|85CA7D| dw LevelDataC5CE
+|85CA7F| dw LevelDataC5F9
+|85CA81| dw LevelDataC62B
+|85CA83| dw LevelDataC65D
+|85CA85| dw LevelDataC68F
+|85CA87| dw LevelDataC6C1
+|85CA89| dw LevelDataBD0A
+|85CA8B| dw LevelDataBD35
+|85CA8D| dw LevelData8B21
+|85CA8F| dw LevelData8B4C
+|85CA91| dw LevelData8B77
+|85CA93| dw LevelData923E
+|85CA95| dw LevelDataBBA4
+|85CA97| dw LevelDataBBCF
+|85CA99| dw LevelDataBBFA
+|85CA9B| dw LevelDataBD60
+|85CA9D| dw LevelDataC5CE
+|85CA9F| dw LevelDataC5F9
+|85CAA1| dw LevelDataC62B
+|85CAA3| dw LevelDataC65D
+|85CAA5| dw LevelDataC68F
+|85CAA7| dw LevelDataC6C1
+|85CAA9| dw LevelDataBD0A
+|85CAAB| dw LevelDataBD35
+|85CAAD| dw LevelData8B21
+|85CAAF| dw LevelData8B4C
+|85CAB1| dw LevelData8B77
+|85CAB3| dw LevelData923E
+|85CAB5| dw LevelDataBBA4
+|85CAB7| dw LevelDataBBCF
+|85CAB9| dw LevelDataBBFA
+|85CABB| dw LevelDataBD60
+|85CABD| dw LevelDataBC2C
+|85CABF| dw LevelDataBC57
+|85CAC1| dw LevelDataBC82
+|85CAC3| dw LevelDataBCAD
+|85CAC5| dw LevelDataBCDF
+|85CAC7| dw LevelDataBD8B
+|85CAC9| dw LevelDataBDB6
+|85CACB| dw LevelDataBDE1
+|85CACD| dw LevelData92A2
+|85CACF| dw LevelData92CD
+|85CAD1| dw LevelData9622
+|85CAD3| dw LevelData964D
+|85CAD5| dw LevelData96C6
+|85CAD7| dw LevelData96FF
+|85CAD9| dw LevelData972A
+|85CADB| dw LevelDataBE0C
+|85CADD| dw LevelDataBC2C
+|85CADF| dw LevelDataBC57
+|85CAE1| dw LevelDataBC82
+|85CAE3| dw LevelDataBCAD
+|85CAE5| dw LevelDataBCDF
+|85CAE7| dw LevelDataBD8B
+|85CAE9| dw LevelDataBDB6
+|85CAEB| dw LevelDataBDE1
+|85CAED| dw LevelData92A2
+|85CAEF| dw LevelData92CD
+|85CAF1| dw LevelData9622
+|85CAF3| dw LevelData964D
+|85CAF5| dw LevelData96C6
+|85CAF7| dw LevelData96FF
+|85CAF9| dw LevelData972A
+|85CAFB| dw LevelDataBE0C
+|85CAFD| dw LevelDataBE37
+|85CAFF| dw LevelDataBE62
+|85CB01| dw LevelDataBF14
+|85CB03| dw LevelDataC055
+|85CB05| dw LevelDataC0F2
+|85CB07| dw LevelDataBC57
+|85CB09| dw LevelDataBC82
+|85CB0B| dw LevelDataBD8B
+|85CB0D| dw LevelDataB792
+|85CB0F| dw LevelDataB7BD
+|85CB11| dw LevelDataB7E8
+|85CB13| dw LevelDataB813
+|85CB15| dw LevelDataBE0C
+|85CB17| dw LevelDataBC2C
+|85CB19| dw LevelDataBCAD
+|85CB1B| dw LevelDataBCDF
+|85CB1D| dw LevelDataBE37
+|85CB1F| dw LevelDataBE62
+|85CB21| dw LevelDataBF14
+|85CB23| dw LevelDataC055
+|85CB25| dw LevelDataC0F2
+|85CB27| dw LevelDataBC57
+|85CB29| dw LevelDataBC82
+|85CB2B| dw LevelDataBD8B
+|85CB2D| dw LevelDataB792
+|85CB2F| dw LevelDataB7BD
+|85CB31| dw LevelDataB7E8
+|85CB33| dw LevelDataB813
+|85CB35| dw LevelDataBE0C
+|85CB37| dw LevelDataBC2C
+|85CB39| dw LevelDataBCAD
+|85CB3B| dw LevelDataBCDF
+|85CB3D| dw LevelDataBC2C
+|85CB3F| dw LevelDataBC57
+|85CB41| dw LevelDataBC82
+|85CB43| dw LevelDataBCAD
+|85CB45| dw LevelDataBCDF
+|85CB47| dw LevelDataBD8B
+|85CB49| dw LevelDataBDB6
+|85CB4B| dw LevelDataBDE1
+|85CB4D| dw LevelData92A2
+|85CB4F| dw LevelData92CD
+|85CB51| dw LevelData9622
+|85CB53| dw LevelData964D
+|85CB55| dw LevelData96C6
+|85CB57| dw LevelData96FF
+|85CB59| dw LevelData972A
+|85CB5B| dw LevelDataBE0C
+|85CB5D| dw LevelDataBE37
+|85CB5F| dw LevelDataBE62
+|85CB61| dw LevelDataBF14
+|85CB63| dw LevelDataC055
+|85CB65| dw LevelDataC0F2
+|85CB67| dw LevelDataBC57
+|85CB69| dw LevelDataBC82
+|85CB6B| dw LevelDataBD8B
+|85CB6D| dw LevelDataB792
+|85CB6F| dw LevelDataB7BD
+|85CB71| dw LevelDataB7E8
+|85CB73| dw LevelDataB813
+|85CB75| dw LevelDataBE0C
+|85CB77| dw LevelDataBC2C
+|85CB79| dw LevelDataBCAD
+|85CB7B| dw LevelDataBCDF
+|85CB7D| dw LevelData9AE3
+|85CB7F| dw LevelData9B23
+|85CB81| dw LevelData9B63
+|85CB83| dw LevelData9BA3
+|85CB85| dw LevelDataA071
+|85CB87| dw LevelDataA0AA
+|85CB89| dw LevelDataBE8D
+|85CB8B| dw LevelDataBECD
+|85CB8D| dw LevelDataBF3F
+|85CB8F| dw LevelDataBF78
+|85CB91| dw LevelDataBFB1
+|85CB93| dw LevelDataBFEA
+|85CB95| dw LevelDataC023
+|85CB97| dw LevelDataC164
+|85CB99| dw LevelDataC1E4
+|85CB9B| dw LevelDataC21D
+|85CB9D| dw LevelData9D39
+|85CB9F| dw LevelData9E95
+|85CBA1| dw LevelData9EE3
+|85CBA3| dw LevelData9F2A
+|85CBA5| dw LevelDataC2C8
+|85CBA7| dw LevelDataA038
+|85CBA9| dw LevelDataA16A
+|85CBAB| dw LevelDataA1B8
+|85CBAD| dw LevelDataA1FF
+|85CBAF| dw LevelDataA238
+|85CBB1| dw LevelDataA844
+|85CBB3| dw LevelDataC080
+|85CBB5| dw LevelDataC0B9
+|85CBB7| dw LevelDataC11D
+|85CBB9| dw LevelDataC1A4
+|85CBBB| dw LevelDataC388
+|85CBBD| dw LevelData9D80
+|85CBBF| dw LevelData9E0E
+|85CBC1| dw LevelData9E4E
+|85CBC3| dw LevelDataA0EA
+|85CBC5| dw LevelDataA12A
+|85CBC7| dw LevelDataA2B8
+|85CBC9| dw LevelDataA38D
+|85CBCB| dw LevelDataA429
+|85CBCD| dw LevelDataA470
+|85CBCF| dw LevelDataA98B
+|85CBD1| dw LevelDataA553
+|85CBD3| dw LevelDataA59A
+|85CBD5| dw LevelDataA5E1
+|85CBD7| dw LevelDataA62F
+|85CBD9| dw LevelDataA67D
+|85CBDB| dw LevelDataA760
+
+;===================================================================================================
+
+POINTERS_85CBDD:
+|85CBDD| dw LevelDataCC31
+|85CBDF| dw LevelDataCC40
+|85CBE1| dw LevelDataCC4F
+|85CBE3| dw LevelDataCC5E
+|85CBE5| dw LevelDataCC6D
+|85CBE7| dw LevelDataCC83
+|85CBE9| dw LevelDataCC92
+|85CBEB| dw LevelDataCCA8
+|85CBED| dw LevelDataCCBE
+|85CBEF| dw LevelDataCCDB
+|85CBF1| dw LevelDataCCEA
+|85CBF3| dw LevelDataCD00
+|85CBF5| dw LevelDataCD16
+|85CBF7| dw LevelDataCD3A
+|85CBF9| dw LevelDataCD5E
+|85CBFB| dw LevelDataCD6D
+|85CBFD| dw LevelDataCD7C
+|85CBFF| dw LevelDataCD92
+|85CC01| dw LevelDataCDB6
+|85CC03| dw LevelDataCDD3
+|85CC05| dw LevelDataCDE9
+|85CC07| dw LevelDataCE06
+|85CC09| dw LevelDataCE2A
+|85CC0B| dw LevelDataCE4E
+|85CC0D| dw LevelDataCE72
+|85CC0F| dw LevelDataCE96
+|85CC11| dw LevelDataCED6
+|85CC13| dw LevelDataCF01
+|85CC15| dw LevelDataCF41
+|85CC17| dw LevelDataCF5E
+|85CC19| dw LevelDataCF82
+|85CC1B| dw LevelDataCFA6
+|85CC1D| dw LevelDataCFD1
+|85CC1F| dw LevelDataCFFC
+|85CC21| dw LevelDataD019
+|85CC23| dw LevelDataD03D
+|85CC25| dw LevelDataD068
+|85CC27| dw LevelDataD09A
+|85CC29| dw LevelDataD0BE
+|85CC2B| dw LevelDataD0E2
+|85CC2D| dw LevelDataD114
+|85CC2F| dw LevelDataD13F
 
 ;===================================================================================================
 ; TODO more levels
 ;===================================================================================================
 LevelDataCC31:
-#_85CC31: db $02 ; 2 rows
-#_85CC32: db $91, $91, $00, $00, $00, $00, $00 ; RR.....
-#_85CC39: db $93, $93, $91, $00, $00, $95, $95 ; PPR..YY
+|85CC31| db $02 ; 2 rows
+|85CC32| db $91, $91, $00, $00, $00, $00, $00 ; RR.....
+|85CC39| db $93, $93, $91, $00, $00, $95, $95 ; PPR..YY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCC40:
-#_85CC40: db $02 ; 2 rows
-#_85CC41: db $90, $90, $00, $00, $00, $00, $00 ; GG.....
-#_85CC48: db $97, $92, $92, $92, $90, $97, $97 ; TWWWGTT
+|85CC40| db $02 ; 2 rows
+|85CC41| db $90, $90, $00, $00, $00, $00, $00 ; GG.....
+|85CC48| db $97, $92, $92, $92, $90, $97, $97 ; TWWWGTT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCC4F:
-#_85CC4F: db $02 ; 2 rows
-#_85CC50: db $00, $00, $93, $97, $95, $00, $00 ; ..PTY..
-#_85CC57: db $93, $93, $95, $95, $91, $91, $97 ; PPYYRRT
+|85CC4F| db $02 ; 2 rows
+|85CC50| db $00, $00, $93, $97, $95, $00, $00 ; ..PTY..
+|85CC57| db $93, $93, $95, $95, $91, $91, $97 ; PPYYRRT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCC5E:
-#_85CC5E: db $02 ; 2 rows
-#_85CC5F: db $92, $92, $97, $90, $92, $92, $94 ; WWTGWWB
-#_85CC66: db $97, $90, $90, $94, $97, $97, $94 ; TGGBTTB
+|85CC5E| db $02 ; 2 rows
+|85CC5F| db $92, $92, $97, $90, $92, $92, $94 ; WWTGWWB
+|85CC66| db $97, $90, $90, $94, $97, $97, $94 ; TGGBTTB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCC6D:
-#_85CC6D: db $03 ; 3 rows
-#_85CC6E: db $90, $90, $00, $00, $00, $94, $94 ; GG...BB
-#_85CC75: db $91, $94, $94, $91, $95, $95, $91 ; RBBRYYR
-#_85CC7C: db $94, $95, $90, $91, $90, $91, $95 ; BYGRGRY
+|85CC6D| db $03 ; 3 rows
+|85CC6E| db $90, $90, $00, $00, $00, $94, $94 ; GG...BB
+|85CC75| db $91, $94, $94, $91, $95, $95, $91 ; RBBRYYR
+|85CC7C| db $94, $95, $90, $91, $90, $91, $95 ; BYGRGRY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCC83:
-#_85CC83: db $02 ; 2 rows
-#_85CC84: db $90, $95, $94, $91, $95, $90, $92 ; GYBRYGW
-#_85CC8B: db $90, $95, $94, $91, $95, $90, $92 ; GYBRYGW
+|85CC83| db $02 ; 2 rows
+|85CC84| db $90, $95, $94, $91, $95, $90, $92 ; GYBRYGW
+|85CC8B| db $90, $95, $94, $91, $95, $90, $92 ; GYBRYGW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCC92:
-#_85CC92: db $03 ; 3 rows
-#_85CC93: db $00, $97, $95, $97, $00, $00, $00 ; .TYT...
-#_85CC9A: db $94, $92, $93, $92, $93, $95, $97 ; BWPWPYT
-#_85CCA1: db $95, $92, $95, $93, $94, $94, $97 ; YWYPBBT
+|85CC92| db $03 ; 3 rows
+|85CC93| db $00, $97, $95, $97, $00, $00, $00 ; .TYT...
+|85CC9A| db $94, $92, $93, $92, $93, $95, $97 ; BWPWPYT
+|85CCA1| db $95, $92, $95, $93, $94, $94, $97 ; YWYPBBT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCCA8:
-#_85CCA8: db $03 ; 3 rows
-#_85CCA9: db $00, $00, $91, $93, $93, $00, $00 ; ..RPP..
-#_85CCB0: db $92, $92, $97, $95, $95, $91, $91 ; WWTYYRR
-#_85CCB7: db $91, $95, $92, $97, $92, $97, $93 ; RYWTWTP
+|85CCA8| db $03 ; 3 rows
+|85CCA9| db $00, $00, $91, $93, $93, $00, $00 ; ..RPP..
+|85CCB0| db $92, $92, $97, $95, $95, $91, $91 ; WWTYYRR
+|85CCB7| db $91, $95, $92, $97, $92, $97, $93 ; RYWTWTP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCCBE:
-#_85CCBE: db $04 ; 4 rows
-#_85CCBF: db $00, $00, $91, $91, $95, $00, $00 ; ..RRY..
-#_85CCC6: db $00, $94, $97, $95, $91, $92, $00 ; .BTYRW.
-#_85CCCD: db $94, $97, $91, $94, $92, $97, $95 ; BTRBWTY
-#_85CCD4: db $92, $91, $95, $94, $97, $92, $97 ; WRYBTWT
+|85CCBE| db $04 ; 4 rows
+|85CCBF| db $00, $00, $91, $91, $95, $00, $00 ; ..RRY..
+|85CCC6| db $00, $94, $97, $95, $91, $92, $00 ; .BTYRW.
+|85CCCD| db $94, $97, $91, $94, $92, $97, $95 ; BTRBWTY
+|85CCD4| db $92, $91, $95, $94, $97, $92, $97 ; WRYBTWT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCCDB:
-#_85CCDB: db $02 ; 2 rows
-#_85CCDC: db $92, $94, $90, $95, $94, $92, $90 ; WBGYBWG
-#_85CCE3: db $95, $95, $94, $92, $93, $95, $93 ; YYBWPYP
+|85CCDB| db $02 ; 2 rows
+|85CCDC| db $92, $94, $90, $95, $94, $92, $90 ; WBGYBWG
+|85CCE3| db $95, $95, $94, $92, $93, $95, $93 ; YYBWPYP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCCEA:
-#_85CCEA: db $03 ; 3 rows
-#_85CCEB: db $00, $94, $90, $95, $92, $93, $00 ; .BGYWP.
-#_85CCF2: db $94, $90, $93, $95, $90, $95, $93 ; BGPYGYP
-#_85CCF9: db $90, $93, $92, $94, $94, $92, $95 ; GPWBBWY
+|85CCEA| db $03 ; 3 rows
+|85CCEB| db $00, $94, $90, $95, $92, $93, $00 ; .BGYWP.
+|85CCF2| db $94, $90, $93, $95, $90, $95, $93 ; BGPYGYP
+|85CCF9| db $90, $93, $92, $94, $94, $92, $95 ; GPWBBWY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCD00:
-#_85CD00: db $03 ; 3 rows
-#_85CD01: db $91, $97, $97, $91, $92, $95, $97 ; RTTRWYT
-#_85CD08: db $95, $95, $90, $90, $97, $92, $95 ; YYGGTWY
-#_85CD0F: db $90, $92, $91, $91, $90, $91, $92 ; GWRRGRW
+|85CD00| db $03 ; 3 rows
+|85CD01| db $91, $97, $97, $91, $92, $95, $97 ; RTTRWYT
+|85CD08| db $95, $95, $90, $90, $97, $92, $95 ; YYGGTWY
+|85CD0F| db $90, $92, $91, $91, $90, $91, $92 ; GWRRGRW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCD16:
-#_85CD16: db $05 ; 5 rows
-#_85CD17: db $97, $91, $00, $00, $00, $95, $92 ; TR...YW
-#_85CD1E: db $92, $95, $00, $00, $00, $91, $93 ; WY...RP
-#_85CD25: db $93, $92, $00, $00, $00, $94, $97 ; PW...BT
-#_85CD2C: db $94, $94, $95, $97, $95, $92, $97 ; BBYTYWT
-#_85CD33: db $91, $91, $93, $93, $94, $95, $92 ; RRPPBYW
+|85CD16| db $05 ; 5 rows
+|85CD17| db $97, $91, $00, $00, $00, $95, $92 ; TR...YW
+|85CD1E| db $92, $95, $00, $00, $00, $91, $93 ; WY...RP
+|85CD25| db $93, $92, $00, $00, $00, $94, $97 ; PW...BT
+|85CD2C| db $94, $94, $95, $97, $95, $92, $97 ; BBYTYWT
+|85CD33| db $91, $91, $93, $93, $94, $95, $92 ; RRPPBYW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCD3A:
-#_85CD3A: db $05 ; 5 rows
-#_85CD3B: db $95, $97, $00, $90, $00, $97, $95 ; YT.G.TY
-#_85CD42: db $94, $90, $00, $92, $00, $90, $94 ; BG.W.GB
-#_85CD49: db $92, $95, $00, $94, $00, $95, $92 ; WY.B.YW
-#_85CD50: db $97, $90, $00, $95, $00, $90, $97 ; TG.Y.GT
-#_85CD57: db $92, $94, $00, $97, $00, $94, $92 ; WB.T.BW
+|85CD3A| db $05 ; 5 rows
+|85CD3B| db $95, $97, $00, $90, $00, $97, $95 ; YT.G.TY
+|85CD42| db $94, $90, $00, $92, $00, $90, $94 ; BG.W.GB
+|85CD49| db $92, $95, $00, $94, $00, $95, $92 ; WY.B.YW
+|85CD50| db $97, $90, $00, $95, $00, $90, $97 ; TG.Y.GT
+|85CD57| db $92, $94, $00, $97, $00, $94, $92 ; WB.T.BW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCD5E:
-#_85CD5E: db $02 ; 2 rows
-#_85CD5F: db $00, $95, $94, $91, $91, $95, $00 ; .YBRRY.
-#_85CD66: db $94, $90, $91, $90, $95, $91, $94 ; BGRGYRB
+|85CD5E| db $02 ; 2 rows
+|85CD5F| db $00, $95, $94, $91, $91, $95, $00 ; .YBRRY.
+|85CD66| db $94, $90, $91, $90, $95, $91, $94 ; BGRGYRB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCD6D:
-#_85CD6D: db $02 ; 2 rows
-#_85CD6E: db $95, $93, $97, $95, $93, $92, $93 ; YPTYPWP
-#_85CD75: db $93, $92, $92, $97, $97, $95, $95 ; PWWTTYY
+|85CD6D| db $02 ; 2 rows
+|85CD6E| db $95, $93, $97, $95, $93, $92, $93 ; YPTYPWP
+|85CD75| db $93, $92, $92, $97, $97, $95, $95 ; PWWTTYY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCD7C:
-#_85CD7C: db $03 ; 3 rows
-#_85CD7D: db $00, $00, $90, $95, $00, $00, $00 ; ..GY...
-#_85CD84: db $94, $94, $95, $91, $92, $95, $95 ; BBYRWYY
-#_85CD8B: db $91, $91, $92, $90, $90, $92, $94 ; RRWGGWB
+|85CD7C| db $03 ; 3 rows
+|85CD7D| db $00, $00, $90, $95, $00, $00, $00 ; ..GY...
+|85CD84| db $94, $94, $95, $91, $92, $95, $95 ; BBYRWYY
+|85CD8B| db $91, $91, $92, $90, $90, $92, $94 ; RRWGGWB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCD92:
-#_85CD92: db $05 ; 5 rows
-#_85CD93: db $00, $95, $93, $91, $97, $94, $00 ; .YPRTB.
-#_85CD9A: db $00, $94, $95, $94, $91, $91, $00 ; .BYBRR.
-#_85CDA1: db $00, $93, $97, $95, $95, $97, $00 ; .PTYYT.
-#_85CDA8: db $00, $91, $94, $97, $91, $94, $00 ; .RBTRB.
-#_85CDAF: db $00, $93, $95, $93, $93, $97, $00 ; .PYPPT.
+|85CD92| db $05 ; 5 rows
+|85CD93| db $00, $95, $93, $91, $97, $94, $00 ; .YPRTB.
+|85CD9A| db $00, $94, $95, $94, $91, $91, $00 ; .BYBRR.
+|85CDA1| db $00, $93, $97, $95, $95, $97, $00 ; .PTYYT.
+|85CDA8| db $00, $91, $94, $97, $91, $94, $00 ; .RBTRB.
+|85CDAF| db $00, $93, $95, $93, $93, $97, $00 ; .PYPPT.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCDB6:
-#_85CDB6: db $04 ; 4 rows
-#_85CDB7: db $90, $93, $97, $93, $95, $95, $90 ; GPTPYYG
-#_85CDBE: db $95, $97, $95, $90, $97, $91, $97 ; YTYGTRT
-#_85CDC5: db $93, $90, $91, $93, $91, $90, $93 ; PGRPRGP
-#_85CDCC: db $91, $97, $91, $95, $93, $97, $95 ; RTRYPTY
+|85CDB6| db $04 ; 4 rows
+|85CDB7| db $90, $93, $97, $93, $95, $95, $90 ; GPTPYYG
+|85CDBE| db $95, $97, $95, $90, $97, $91, $97 ; YTYGTRT
+|85CDC5| db $93, $90, $91, $93, $91, $90, $93 ; PGRPRGP
+|85CDCC| db $91, $97, $91, $95, $93, $97, $95 ; RTRYPTY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCDD3:
-#_85CDD3: db $03 ; 3 rows
-#_85CDD4: db $91, $93, $93, $95, $94, $94, $95 ; RPPYBBY
-#_85CDDB: db $94, $95, $91, $92, $95, $93, $94 ; BYRWYPB
-#_85CDE2: db $92, $92, $95, $91, $92, $91, $93 ; WWYRWRP
+|85CDD3| db $03 ; 3 rows
+|85CDD4| db $91, $93, $93, $95, $94, $94, $95 ; RPPYBBY
+|85CDDB| db $94, $95, $91, $92, $95, $93, $94 ; BYRWYPB
+|85CDE2| db $92, $92, $95, $91, $92, $91, $93 ; WWYRWRP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCDE9:
-#_85CDE9: db $04 ; 4 rows
-#_85CDEA: db $93, $97, $95, $92, $95, $97, $93 ; PTYWYTP
-#_85CDF1: db $97, $90, $94, $90, $94, $90, $97 ; TGBGBGT
-#_85CDF8: db $94, $97, $92, $90, $92, $97, $94 ; BTWGWTB
-#_85CDFF: db $93, $97, $95, $92, $95, $97, $93 ; PTYWYTP
+|85CDE9| db $04 ; 4 rows
+|85CDEA| db $93, $97, $95, $92, $95, $97, $93 ; PTYWYTP
+|85CDF1| db $97, $90, $94, $90, $94, $90, $97 ; TGBGBGT
+|85CDF8| db $94, $97, $92, $90, $92, $97, $94 ; BTWGWTB
+|85CDFF| db $93, $97, $95, $92, $95, $97, $93 ; PTYWYTP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCE06:
-#_85CE06: db $05 ; 5 rows
-#_85CE07: db $90, $93, $95, $94, $95, $97, $97 ; GPYBYTT
-#_85CE0E: db $92, $95, $94, $97, $97, $93, $94 ; WYBTTPB
-#_85CE15: db $93, $92, $90, $95, $90, $93, $92 ; PWGYGPW
-#_85CE1C: db $97, $93, $97, $94, $90, $94, $95 ; TPTBGBY
-#_85CE23: db $90, $95, $90, $92, $94, $92, $93 ; GYGWBWP
+|85CE06| db $05 ; 5 rows
+|85CE07| db $90, $93, $95, $94, $95, $97, $97 ; GPYBYTT
+|85CE0E| db $92, $95, $94, $97, $97, $93, $94 ; WYBTTPB
+|85CE15| db $93, $92, $90, $95, $90, $93, $92 ; PWGYGPW
+|85CE1C| db $97, $93, $97, $94, $90, $94, $95 ; TPTBGBY
+|85CE23| db $90, $95, $90, $92, $94, $92, $93 ; GYGWBWP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCE2A:
-#_85CE2A: db $05 ; 5 rows
-#_85CE2B: db $94, $93, $97, $95, $95, $93, $95 ; BPTYYPY
-#_85CE32: db $97, $94, $93, $97, $93, $94, $97 ; TBPTPBT
-#_85CE39: db $94, $95, $95, $97, $94, $97, $93 ; BYYTBTP
-#_85CE40: db $97, $93, $97, $95, $93, $95, $93 ; TPTYPYP
-#_85CE47: db $95, $97, $94, $95, $93, $94, $95 ; YTBYPBY
+|85CE2A| db $05 ; 5 rows
+|85CE2B| db $94, $93, $97, $95, $95, $93, $95 ; BPTYYPY
+|85CE32| db $97, $94, $93, $97, $93, $94, $97 ; TBPTPBT
+|85CE39| db $94, $95, $95, $97, $94, $97, $93 ; BYYTBTP
+|85CE40| db $97, $93, $97, $95, $93, $95, $93 ; TPTYPYP
+|85CE47| db $95, $97, $94, $95, $93, $94, $95 ; YTBYPBY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCE4E:
-#_85CE4E: db $05 ; 5 rows
-#_85CE4F: db $94, $00, $97, $93, $91, $00, $91 ; B.TPR.R
-#_85CE56: db $95, $00, $95, $97, $94, $00, $94 ; Y.YTB.B
-#_85CE5D: db $93, $00, $93, $94, $93, $00, $97 ; P.PBP.T
-#_85CE64: db $97, $00, $91, $91, $95, $00, $95 ; T.RRY.Y
-#_85CE6B: db $91, $00, $94, $95, $97, $00, $93 ; R.BYT.P
+|85CE4E| db $05 ; 5 rows
+|85CE4F| db $94, $00, $97, $93, $91, $00, $91 ; B.TPR.R
+|85CE56| db $95, $00, $95, $97, $94, $00, $94 ; Y.YTB.B
+|85CE5D| db $93, $00, $93, $94, $93, $00, $97 ; P.PBP.T
+|85CE64| db $97, $00, $91, $91, $95, $00, $95 ; T.RRY.Y
+|85CE6B| db $91, $00, $94, $95, $97, $00, $93 ; R.BYT.P
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCE72:
-#_85CE72: db $05 ; 5 rows
-#_85CE73: db $94, $90, $95, $95, $00, $92, $93 ; BGYY.WP
-#_85CE7A: db $97, $95, $90, $94, $00, $93, $90 ; TYGB.PG
-#_85CE81: db $93, $92, $92, $90, $00, $97, $94 ; PWWG.TB
-#_85CE88: db $95, $94, $90, $92, $00, $93, $95 ; YBGW.PY
-#_85CE8F: db $92, $97, $93, $93, $00, $90, $97 ; WTPP.GT
+|85CE72| db $05 ; 5 rows
+|85CE73| db $94, $90, $95, $95, $00, $92, $93 ; BGYY.WP
+|85CE7A| db $97, $95, $90, $94, $00, $93, $90 ; TYGB.PG
+|85CE81| db $93, $92, $92, $90, $00, $97, $94 ; PWWG.TB
+|85CE88| db $95, $94, $90, $92, $00, $93, $95 ; YBGW.PY
+|85CE8F| db $92, $97, $93, $93, $00, $90, $97 ; WTPP.GT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCE96:
-#_85CE96: db $09 ; 9 rows
-#_85CE97: db $90, $00, $94, $00, $97, $94, $00 ; G.B.TB.
-#_85CE9E: db $95, $00, $95, $00, $95, $90, $00 ; Y.Y.YG.
-#_85CEA5: db $90, $00, $97, $00, $97, $95, $00 ; G.T.TY.
-#_85CEAC: db $93, $00, $94, $00, $93, $91, $00 ; P.B.PR.
-#_85CEB3: db $95, $00, $90, $00, $90, $93, $00 ; Y.G.GP.
-#_85CEBA: db $91, $00, $93, $00, $91, $94, $00 ; R.P.RB.
-#_85CEC1: db $93, $00, $90, $00, $94, $97, $00 ; P.G.BT.
-#_85CEC8: db $97, $00, $91, $00, $97, $91, $00 ; T.R.TR.
-#_85CECF: db $94, $00, $91, $00, $95, $93, $00 ; B.R.YP.
+|85CE96| db $09 ; 9 rows
+|85CE97| db $90, $00, $94, $00, $97, $94, $00 ; G.B.TB.
+|85CE9E| db $95, $00, $95, $00, $95, $90, $00 ; Y.Y.YG.
+|85CEA5| db $90, $00, $97, $00, $97, $95, $00 ; G.T.TY.
+|85CEAC| db $93, $00, $94, $00, $93, $91, $00 ; P.B.PR.
+|85CEB3| db $95, $00, $90, $00, $90, $93, $00 ; Y.G.GP.
+|85CEBA| db $91, $00, $93, $00, $91, $94, $00 ; R.P.RB.
+|85CEC1| db $93, $00, $90, $00, $94, $97, $00 ; P.G.BT.
+|85CEC8| db $97, $00, $91, $00, $97, $91, $00 ; T.R.TR.
+|85CECF| db $94, $00, $91, $00, $95, $93, $00 ; B.R.YP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCED6:
-#_85CED6: db $06 ; 6 rows
-#_85CED7: db $90, $93, $91, $93, $97, $92, $91 ; GPRPTWR
-#_85CEDE: db $90, $97, $90, $97, $90, $97, $90 ; GTGTGTG
-#_85CEE5: db $97, $92, $91, $93, $92, $91, $97 ; TWRPWRT
-#_85CEEC: db $92, $97, $93, $93, $97, $97, $91 ; WTPPTTR
-#_85CEF3: db $97, $90, $97, $92, $91, $97, $93 ; TGTWRTP
-#_85CEFA: db $90, $92, $92, $97, $93, $91, $97 ; GWWTPRT
+|85CED6| db $06 ; 6 rows
+|85CED7| db $90, $93, $91, $93, $97, $92, $91 ; GPRPTWR
+|85CEDE| db $90, $97, $90, $97, $90, $97, $90 ; GTGTGTG
+|85CEE5| db $97, $92, $91, $93, $92, $91, $97 ; TWRPWRT
+|85CEEC| db $92, $97, $93, $93, $97, $97, $91 ; WTPPTTR
+|85CEF3| db $97, $90, $97, $92, $91, $97, $93 ; TGTWRTP
+|85CEFA| db $90, $92, $92, $97, $93, $91, $97 ; GWWTPRT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCF01:
-#_85CF01: db $09 ; 9 rows
-#_85CF02: db $91, $00, $97, $94, $95, $00, $91 ; R.TBY.R
-#_85CF09: db $94, $00, $95, $94, $92, $00, $92 ; B.YBW.W
-#_85CF10: db $97, $00, $97, $97, $93, $00, $95 ; T.TTP.Y
-#_85CF17: db $92, $00, $91, $93, $94, $00, $97 ; W.RPB.T
-#_85CF1E: db $93, $00, $95, $92, $91, $00, $92 ; P.YWR.W
-#_85CF25: db $95, $00, $93, $91, $97, $00, $93 ; Y.PRT.P
-#_85CF2C: db $91, $00, $92, $94, $92, $00, $97 ; R.WBW.T
-#_85CF33: db $92, $00, $94, $95, $91, $00, $94 ; W.BYR.B
-#_85CF3A: db $94, $00, $93, $97, $93, $00, $95 ; B.PTP.Y
+|85CF01| db $09 ; 9 rows
+|85CF02| db $91, $00, $97, $94, $95, $00, $91 ; R.TBY.R
+|85CF09| db $94, $00, $95, $94, $92, $00, $92 ; B.YBW.W
+|85CF10| db $97, $00, $97, $97, $93, $00, $95 ; T.TTP.Y
+|85CF17| db $92, $00, $91, $93, $94, $00, $97 ; W.RPB.T
+|85CF1E| db $93, $00, $95, $92, $91, $00, $92 ; P.YWR.W
+|85CF25| db $95, $00, $93, $91, $97, $00, $93 ; Y.PRT.P
+|85CF2C| db $91, $00, $92, $94, $92, $00, $97 ; R.WBW.T
+|85CF33| db $92, $00, $94, $95, $91, $00, $94 ; W.BYR.B
+|85CF3A| db $94, $00, $93, $97, $93, $00, $95 ; B.PTP.Y
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCF41:
-#_85CF41: db $04 ; 4 rows
-#_85CF42: db $95, $97, $93, $92, $93, $95, $92 ; YTPWPYW
-#_85CF49: db $91, $94, $91, $95, $97, $94, $90 ; RBRYTBG
-#_85CF50: db $92, $97, $90, $92, $94, $93, $95 ; WTGWBPY
-#_85CF57: db $90, $91, $93, $90, $97, $91, $94 ; GRPGTRB
+|85CF41| db $04 ; 4 rows
+|85CF42| db $95, $97, $93, $92, $93, $95, $92 ; YTPWPYW
+|85CF49| db $91, $94, $91, $95, $97, $94, $90 ; RBRYTBG
+|85CF50| db $92, $97, $90, $92, $94, $93, $95 ; WTGWBPY
+|85CF57| db $90, $91, $93, $90, $97, $91, $94 ; GRPGTRB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCF5E:
-#_85CF5E: db $05 ; 5 rows
-#_85CF5F: db $94, $93, $97, $91, $95, $94, $97 ; BPTRYBT
-#_85CF66: db $92, $90, $95, $92, $90, $93, $90 ; WGYWGPG
-#_85CF6D: db $97, $94, $91, $93, $97, $91, $94 ; TBRPTRB
-#_85CF74: db $91, $95, $92, $90, $95, $92, $95 ; RYWGYWY
-#_85CF7B: db $93, $92, $97, $91, $94, $90, $93 ; PWTRBGP
+|85CF5E| db $05 ; 5 rows
+|85CF5F| db $94, $93, $97, $91, $95, $94, $97 ; BPTRYBT
+|85CF66| db $92, $90, $95, $92, $90, $93, $90 ; WGYWGPG
+|85CF6D| db $97, $94, $91, $93, $97, $91, $94 ; TBRPTRB
+|85CF74| db $91, $95, $92, $90, $95, $92, $95 ; RYWGYWY
+|85CF7B| db $93, $92, $97, $91, $94, $90, $93 ; PWTRBGP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCF82:
-#_85CF82: db $05 ; 5 rows
-#_85CF83: db $95, $97, $90, $91, $93, $00, $90 ; YTGRP.G
-#_85CF8A: db $93, $94, $91, $93, $94, $00, $91 ; PBRPB.R
-#_85CF91: db $97, $90, $95, $97, $90, $00, $95 ; TGYTG.Y
-#_85CF98: db $94, $91, $93, $94, $91, $00, $93 ; BRPBR.P
-#_85CF9F: db $90, $95, $97, $90, $95, $00, $97 ; GYTGY.T
+|85CF82| db $05 ; 5 rows
+|85CF83| db $95, $97, $90, $91, $93, $00, $90 ; YTGRP.G
+|85CF8A| db $93, $94, $91, $93, $94, $00, $91 ; PBRPB.R
+|85CF91| db $97, $90, $95, $97, $90, $00, $95 ; TGYTG.Y
+|85CF98| db $94, $91, $93, $94, $91, $00, $93 ; BRPBR.P
+|85CF9F| db $90, $95, $97, $90, $95, $00, $97 ; GYTGY.T
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCFA6:
-#_85CFA6: db $06 ; 6 rows
-#_85CFA7: db $97, $00, $90, $00, $94, $91, $94 ; T.G.BRB
-#_85CFAE: db $93, $00, $91, $00, $97, $90, $93 ; P.R.TGP
-#_85CFB5: db $92, $00, $95, $00, $92, $97, $92 ; W.Y.WTW
-#_85CFBC: db $94, $00, $93, $00, $90, $93, $91 ; B.P.GPR
-#_85CFC3: db $90, $00, $94, $00, $91, $94, $95 ; G.B.RBY
-#_85CFCA: db $95, $00, $92, $00, $95, $92, $97 ; Y.W.YWT
+|85CFA6| db $06 ; 6 rows
+|85CFA7| db $97, $00, $90, $00, $94, $91, $94 ; T.G.BRB
+|85CFAE| db $93, $00, $91, $00, $97, $90, $93 ; P.R.TGP
+|85CFB5| db $92, $00, $95, $00, $92, $97, $92 ; W.Y.WTW
+|85CFBC| db $94, $00, $93, $00, $90, $93, $91 ; B.P.GPR
+|85CFC3| db $90, $00, $94, $00, $91, $94, $95 ; G.B.RBY
+|85CFCA| db $95, $00, $92, $00, $95, $92, $97 ; Y.W.YWT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCFD1:
-#_85CFD1: db $06 ; 6 rows
-#_85CFD2: db $91, $95, $93, $91, $92, $90, $93 ; RYPRWGP
-#_85CFD9: db $97, $92, $97, $94, $95, $94, $95 ; TWTBYBY
-#_85CFE0: db $90, $91, $93, $91, $90, $97, $93 ; GRPRGTP
-#_85CFE7: db $95, $92, $94, $95, $93, $91, $92 ; YWBYPRW
-#_85CFEE: db $94, $90, $97, $90, $94, $97, $94 ; BGTGBTB
-#_85CFF5: db $97, $95, $92, $93, $91, $92, $90 ; TYWPRWG
+|85CFD1| db $06 ; 6 rows
+|85CFD2| db $91, $95, $93, $91, $92, $90, $93 ; RYPRWGP
+|85CFD9| db $97, $92, $97, $94, $95, $94, $95 ; TWTBYBY
+|85CFE0| db $90, $91, $93, $91, $90, $97, $93 ; GRPRGTP
+|85CFE7| db $95, $92, $94, $95, $93, $91, $92 ; YWBYPRW
+|85CFEE| db $94, $90, $97, $90, $94, $97, $94 ; BGTGBTB
+|85CFF5| db $97, $95, $92, $93, $91, $92, $90 ; TYWPRWG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataCFFC:
-#_85CFFC: db $04 ; 4 rows
-#_85CFFD: db $90, $94, $00, $00, $00, $95, $92 ; GB...YW
-#_85D004: db $91, $95, $92, $95, $94, $93, $90 ; RYWYBPG
-#_85D00B: db $94, $93, $93, $95, $90, $90, $91 ; BPPYGGR
-#_85D012: db $92, $91, $90, $94, $92, $91, $95 ; WRGBWRY
+|85CFFC| db $04 ; 4 rows
+|85CFFD| db $90, $94, $00, $00, $00, $95, $92 ; GB...YW
+|85D004| db $91, $95, $92, $95, $94, $93, $90 ; RYWYBPG
+|85D00B| db $94, $93, $93, $95, $90, $90, $91 ; BPPYGGR
+|85D012| db $92, $91, $90, $94, $92, $91, $95 ; WRGBWRY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD019:
-#_85D019: db $05 ; 5 rows
-#_85D01A: db $91, $97, $97, $92, $00, $97, $90 ; RTTW.TG
-#_85D021: db $92, $94, $91, $90, $00, $95, $91 ; WBRG.YR
-#_85D028: db $95, $91, $92, $94, $00, $94, $95 ; YRWB.BY
-#_85D02F: db $90, $92, $95, $91, $00, $90, $94 ; GWYR.GB
-#_85D036: db $97, $95, $94, $97, $00, $91, $97 ; TYBT.RT
+|85D019| db $05 ; 5 rows
+|85D01A| db $91, $97, $97, $92, $00, $97, $90 ; RTTW.TG
+|85D021| db $92, $94, $91, $90, $00, $95, $91 ; WBRG.YR
+|85D028| db $95, $91, $92, $94, $00, $94, $95 ; YRWB.BY
+|85D02F| db $90, $92, $95, $91, $00, $90, $94 ; GWYR.GB
+|85D036| db $97, $95, $94, $97, $00, $91, $97 ; TYBT.RT
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD03D:
-#_85D03D: db $06 ; 6 rows
-#_85D03E: db $93, $90, $95, $94, $91, $90, $97 ; PGYBRGT
-#_85D045: db $95, $92, $97, $90, $93, $95, $92 ; YWTGPYW
-#_85D04C: db $92, $94, $93, $91, $92, $91, $97 ; WBPRWRT
-#_85D053: db $97, $91, $97, $95, $94, $90, $93 ; TRTYBGP
-#_85D05A: db $93, $92, $90, $93, $92, $95, $94 ; PWGPWYB
-#_85D061: db $94, $91, $94, $95, $91, $97, $90 ; BRBYRTG
+|85D03D| db $06 ; 6 rows
+|85D03E| db $93, $90, $95, $94, $91, $90, $97 ; PGYBRGT
+|85D045| db $95, $92, $97, $90, $93, $95, $92 ; YWTGPYW
+|85D04C| db $92, $94, $93, $91, $92, $91, $97 ; WBPRWRT
+|85D053| db $97, $91, $97, $95, $94, $90, $93 ; TRTYBGP
+|85D05A| db $93, $92, $90, $93, $92, $95, $94 ; PWGPWYB
+|85D061| db $94, $91, $94, $95, $91, $97, $90 ; BRBYRTG
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD068:
-#_85D068: db $07 ; 7 rows
-#_85D069: db $97, $94, $00, $90, $97, $95, $94 ; TB.GTYB
-#_85D070: db $91, $95, $00, $92, $93, $91, $90 ; RY.WPRG
-#_85D077: db $93, $90, $00, $94, $95, $97, $93 ; PG.BYTP
-#_85D07E: db $95, $93, $00, $97, $90, $94, $95 ; YP.TGBY
-#_85D085: db $92, $90, $00, $91, $92, $93, $91 ; WG.RWPR
-#_85D08C: db $94, $91, $00, $95, $92, $90, $93 ; BR.YWGP
-#_85D093: db $94, $97, $00, $93, $91, $97, $92 ; BT.PRTW
+|85D068| db $07 ; 7 rows
+|85D069| db $97, $94, $00, $90, $97, $95, $94 ; TB.GTYB
+|85D070| db $91, $95, $00, $92, $93, $91, $90 ; RY.WPRG
+|85D077| db $93, $90, $00, $94, $95, $97, $93 ; PG.BYTP
+|85D07E| db $95, $93, $00, $97, $90, $94, $95 ; YP.TGBY
+|85D085| db $92, $90, $00, $91, $92, $93, $91 ; WG.RWPR
+|85D08C| db $94, $91, $00, $95, $92, $90, $93 ; BR.YWGP
+|85D093| db $94, $97, $00, $93, $91, $97, $92 ; BT.PRTW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD09A:
-#_85D09A: db $05 ; 5 rows
-#_85D09B: db $92, $93, $91, $95, $94, $93, $92 ; WPRYBPW
-#_85D0A2: db $97, $90, $97, $92, $91, $90, $97 ; TGTWRGT
-#_85D0A9: db $91, $95, $94, $90, $93, $94, $91 ; RYBGPBR
-#_85D0B0: db $94, $92, $97, $91, $94, $97, $95 ; BWTRBTY
-#_85D0B7: db $90, $93, $95, $93, $95, $90, $92 ; GPYPYGW
+|85D09A| db $05 ; 5 rows
+|85D09B| db $92, $93, $91, $95, $94, $93, $92 ; WPRYBPW
+|85D0A2| db $97, $90, $97, $92, $91, $90, $97 ; TGTWRGT
+|85D0A9| db $91, $95, $94, $90, $93, $94, $91 ; RYBGPBR
+|85D0B0| db $94, $92, $97, $91, $94, $97, $95 ; BWTRBTY
+|85D0B7| db $90, $93, $95, $93, $95, $90, $92 ; GPYPYGW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD0BE:
-#_85D0BE: db $05 ; 5 rows
-#_85D0BF: db $90, $95, $94, $90, $93, $95, $95 ; GYBGPYY
-#_85D0C6: db $95, $94, $90, $95, $94, $93, $91 ; YBGYBPR
-#_85D0CD: db $95, $94, $91, $91, $95, $94, $90 ; YBRRYBG
-#_85D0D4: db $93, $94, $93, $94, $90, $95, $94 ; PBPBGYB
-#_85D0DB: db $95, $91, $91, $94, $93, $90, $93 ; YRRBPGP
+|85D0BE| db $05 ; 5 rows
+|85D0BF| db $90, $95, $94, $90, $93, $95, $95 ; GYBGPYY
+|85D0C6| db $95, $94, $90, $95, $94, $93, $91 ; YBGYBPR
+|85D0CD| db $95, $94, $91, $91, $95, $94, $90 ; YBRRYBG
+|85D0D4| db $93, $94, $93, $94, $90, $95, $94 ; PBPBGYB
+|85D0DB| db $95, $91, $91, $94, $93, $90, $93 ; YRRBPGP
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD0E2:
-#_85D0E2: db $07 ; 7 rows
-#_85D0E3: db $97, $96, $00, $93, $92, $93, $00 ; TK.PWP.
-#_85D0EA: db $97, $96, $00, $93, $92, $93, $00 ; TK.PWP.
-#_85D0F1: db $96, $97, $00, $92, $92, $93, $00 ; KT.WWP.
-#_85D0F8: db $96, $97, $00, $93, $93, $92, $00 ; KT.PPW.
-#_85D0FF: db $97, $97, $00, $92, $93, $92, $00 ; TT.WPW.
-#_85D106: db $97, $96, $00, $92, $93, $92, $00 ; TK.WPW.
-#_85D10D: db $96, $96, $00, $92, $92, $93, $00 ; KK.WWP.
+|85D0E2| db $07 ; 7 rows
+|85D0E3| db $97, $96, $00, $93, $92, $93, $00 ; TK.PWP.
+|85D0EA| db $97, $96, $00, $93, $92, $93, $00 ; TK.PWP.
+|85D0F1| db $96, $97, $00, $92, $92, $93, $00 ; KT.WWP.
+|85D0F8| db $96, $97, $00, $93, $93, $92, $00 ; KT.PPW.
+|85D0FF| db $97, $97, $00, $92, $93, $92, $00 ; TT.WPW.
+|85D106| db $97, $96, $00, $92, $93, $92, $00 ; TK.WPW.
+|85D10D| db $96, $96, $00, $92, $92, $93, $00 ; KK.WWP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD114:
-#_85D114: db $06 ; 6 rows
-#_85D115: db $94, $90, $97, $95, $93, $94, $97 ; BGTYPBT
-#_85D11C: db $92, $95, $91, $94, $95, $90, $91 ; WYRBYGR
-#_85D123: db $97, $94, $97, $97, $94, $95, $90 ; TBTTBYG
-#_85D12A: db $94, $93, $91, $93, $92, $97, $93 ; BPRPWTP
-#_85D131: db $91, $97, $95, $90, $95, $92, $94 ; RTYGYWB
-#_85D138: db $97, $92, $93, $95, $91, $94, $95 ; TWPYRBY
+|85D114| db $06 ; 6 rows
+|85D115| db $94, $90, $97, $95, $93, $94, $97 ; BGTYPBT
+|85D11C| db $92, $95, $91, $94, $95, $90, $91 ; WYRBYGR
+|85D123| db $97, $94, $97, $97, $94, $95, $90 ; TBTTBYG
+|85D12A| db $94, $93, $91, $93, $92, $97, $93 ; BPRPWTP
+|85D131| db $91, $97, $95, $90, $95, $92, $94 ; RTYGYWB
+|85D138| db $97, $92, $93, $95, $91, $94, $95 ; TWPYRBY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD13F:
-#_85D13F: db $07 ; 7 rows
-#_85D140: db $90, $97, $93, $94, $91, $95, $90 ; GTPBRYG
-#_85D147: db $96, $92, $91, $96, $97, $92, $97 ; KWRKTWT
-#_85D14E: db $95, $90, $96, $95, $93, $94, $93 ; YGKYPBP
-#_85D155: db $92, $91, $97, $90, $97, $95, $92 ; WRTGTYW
-#_85D15C: db $95, $94, $92, $91, $93, $96, $94 ; YBWRPKB
-#_85D163: db $96, $93, $96, $94, $97, $92, $95 ; KPKBTWY
-#_85D16A: db $94, $91, $90, $95, $90, $93, $91 ; BRGYGPR
+|85D13F| db $07 ; 7 rows
+|85D140| db $90, $97, $93, $94, $91, $95, $90 ; GTPBRYG
+|85D147| db $96, $92, $91, $96, $97, $92, $97 ; KWRKTWT
+|85D14E| db $95, $90, $96, $95, $93, $94, $93 ; YGKYPBP
+|85D155| db $92, $91, $97, $90, $97, $95, $92 ; WRTGTYW
+|85D15C| db $95, $94, $92, $91, $93, $96, $94 ; YBWRPKB
+|85D163| db $96, $93, $96, $94, $97, $92, $95 ; KPKBTWY
+|85D16A| db $94, $91, $90, $95, $90, $93, $91 ; BRGYGPR
 
 ;===================================================================================================
 ; TODO even more pointers
 ;===================================================================================================
 POINTERS_85D171:
-#_85D171: dw LevelDataD181
-#_85D173: dw LevelDataD1EE
-#_85D175: dw LevelDataD190
-#_85D177: dw LevelDataD20B
-#_85D179: dw LevelDataD1B4
-#_85D17B: dw LevelDataD22F
-#_85D17D: dw LevelDataD1D1
-#_85D17F: dw LevelDataD253
+|85D171| dw LevelDataD181
+|85D173| dw LevelDataD1EE
+|85D175| dw LevelDataD190
+|85D177| dw LevelDataD20B
+|85D179| dw LevelDataD1B4
+|85D17B| dw LevelDataD22F
+|85D17D| dw LevelDataD1D1
+|85D17F| dw LevelDataD253
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD181:
-#_85D181: db $02 ; 2 rows
-#_85D182: db $95, $95, $91, $92, $91, $94, $91 ; YYRWRBR
-#_85D189: db $94, $94, $91, $92, $92, $92, $94 ; BBRWWWB
+|85D181| db $02 ; 2 rows
+|85D182| db $95, $95, $91, $92, $91, $94, $91 ; YYRWRBR
+|85D189| db $94, $94, $91, $92, $92, $92, $94 ; BBRWWWB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD190:
-#_85D190: db $05 ; 5 rows
-#_85D191: db $97, $97, $95, $91, $95, $95, $94 ; TTYRYYB
-#_85D198: db $94, $94, $91, $95, $92, $91, $91 ; BBRYWRR
-#_85D19F: db $93, $92, $91, $93, $95, $92, $97 ; PWRPYWT
-#_85D1A6: db $97, $97, $91, $97, $94, $95, $95 ; TTRTBYY
-#_85D1AD: db $91, $93, $95, $93, $95, $97, $92 ; RPYPYTW
+|85D190| db $05 ; 5 rows
+|85D191| db $97, $97, $95, $91, $95, $95, $94 ; TTYRYYB
+|85D198| db $94, $94, $91, $95, $92, $91, $91 ; BBRYWRR
+|85D19F| db $93, $92, $91, $93, $95, $92, $97 ; PWRPYWT
+|85D1A6| db $97, $97, $91, $97, $94, $95, $95 ; TTRTBYY
+|85D1AD| db $91, $93, $95, $93, $95, $97, $92 ; RPYPYTW
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD1B4:
-#_85D1B4: db $04 ; 4 rows
-#_85D1B5: db $97, $91, $97, $95, $95, $93, $91 ; TRTYYPR
-#_85D1BC: db $90, $92, $95, $93, $90, $94, $90 ; GWYPGBG
-#_85D1C3: db $93, $91, $94, $92, $97, $91, $94 ; PRBWTRB
-#_85D1CA: db $91, $90, $90, $94, $93, $95, $95 ; RGGBPYY
+|85D1B4| db $04 ; 4 rows
+|85D1B5| db $97, $91, $97, $95, $95, $93, $91 ; TRTYYPR
+|85D1BC| db $90, $92, $95, $93, $90, $94, $90 ; GWYPGBG
+|85D1C3| db $93, $91, $94, $92, $97, $91, $94 ; PRBWTRB
+|85D1CA| db $91, $90, $90, $94, $93, $95, $95 ; RGGBPYY
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD1D1:
-#_85D1D1: db $04 ; 4 rows
-#_85D1D2: db $97, $93, $91, $94, $92, $92, $91 ; TPRBWWR
-#_85D1D9: db $92, $94, $97, $93, $94, $91, $97 ; WBTPBRT
-#_85D1E0: db $94, $91, $93, $97, $93, $94, $97 ; BRPTPBT
-#_85D1E7: db $94, $94, $97, $94, $97, $97, $94 ; BBTBTTB
+|85D1D1| db $04 ; 4 rows
+|85D1D2| db $97, $93, $91, $94, $92, $92, $91 ; TPRBWWR
+|85D1D9| db $92, $94, $97, $93, $94, $91, $97 ; WBTPBRT
+|85D1E0| db $94, $91, $93, $97, $93, $94, $97 ; BRPTPBT
+|85D1E7| db $94, $94, $97, $94, $97, $97, $94 ; BBTBTTB
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD1EE:
-#_85D1EE: db $04 ; 4 rows
-#_85D1EF: db $91, $92, $93, $93, $97, $92, $00 ; RWPPTW.
-#_85D1F6: db $97, $95, $90, $94, $94, $97, $00 ; TYGBBT.
-#_85D1FD: db $95, $90, $91, $91, $92, $91, $00 ; YGRRWR.
-#_85D204: db $94, $95, $94, $92, $90, $90, $00 ; BYBWGG.
+|85D1EE| db $04 ; 4 rows
+|85D1EF| db $91, $92, $93, $93, $97, $92, $00 ; RWPPTW.
+|85D1F6| db $97, $95, $90, $94, $94, $97, $00 ; TYGBBT.
+|85D1FD| db $95, $90, $91, $91, $92, $91, $00 ; YGRRWR.
+|85D204| db $94, $95, $94, $92, $90, $90, $00 ; BYBWGG.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD20B:
-#_85D20B: db $05 ; 5 rows
-#_85D20C: db $94, $94, $95, $90, $90, $91, $00 ; BBYGGR.
-#_85D213: db $91, $97, $95, $91, $91, $93, $00 ; RTYRRP.
-#_85D21A: db $94, $97, $90, $95, $93, $91, $00 ; BTGYPR.
-#_85D221: db $92, $90, $91, $93, $95, $92, $00 ; WGRPYW.
-#_85D228: db $92, $93, $90, $90, $91, $93, $00 ; WPGGRP.
+|85D20B| db $05 ; 5 rows
+|85D20C| db $94, $94, $95, $90, $90, $91, $00 ; BBYGGR.
+|85D213| db $91, $97, $95, $91, $91, $93, $00 ; RTYRRP.
+|85D21A| db $94, $97, $90, $95, $93, $91, $00 ; BTGYPR.
+|85D221| db $92, $90, $91, $93, $95, $92, $00 ; WGRPYW.
+|85D228| db $92, $93, $90, $90, $91, $93, $00 ; WPGGRP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD22F:
-#_85D22F: db $05 ; 5 rows
-#_85D230: db $94, $94, $90, $97, $90, $97, $00 ; BBGTGT.
-#_85D237: db $93, $90, $93, $94, $93, $90, $00 ; PGPBPG.
-#_85D23E: db $91, $91, $97, $95, $94, $92, $00 ; RRTYBW.
-#_85D245: db $93, $97, $95, $91, $95, $92, $00 ; PTYRYW.
-#_85D24C: db $97, $97, $90, $90, $91, $93, $00 ; TTGGRP.
+|85D22F| db $05 ; 5 rows
+|85D230| db $94, $94, $90, $97, $90, $97, $00 ; BBGTGT.
+|85D237| db $93, $90, $93, $94, $93, $90, $00 ; PGPBPG.
+|85D23E| db $91, $91, $97, $95, $94, $92, $00 ; RRTYBW.
+|85D245| db $93, $97, $95, $91, $95, $92, $00 ; PTYRYW.
+|85D24C| db $97, $97, $90, $90, $91, $93, $00 ; TTGGRP.
 
 ;---------------------------------------------------------------------------------------------------
 
 LevelDataD253:
-#_85D253: db $05 ; 5 rows
-#_85D254: db $97, $93, $95, $95, $94, $90, $00 ; TPYYBG.
-#_85D25B: db $97, $93, $97, $92, $95, $95, $00 ; TPTWYY.
-#_85D262: db $94, $93, $92, $94, $91, $90, $00 ; BPWBRG.
-#_85D269: db $94, $92, $91, $91, $94, $91, $00 ; BWRRBR.
-#_85D270: db $92, $93, $92, $92, $95, $94, $00 ; WPWWYB.
+|85D253| db $05 ; 5 rows
+|85D254| db $97, $93, $95, $95, $94, $90, $00 ; TPYYBG.
+|85D25B| db $97, $93, $97, $92, $95, $95, $00 ; TPTWYY.
+|85D262| db $94, $93, $92, $94, $91, $90, $00 ; BPWBRG.
+|85D269| db $94, $92, $91, $91, $94, $91, $00 ; BWRRBR.
+|85D270| db $92, $93, $92, $92, $95, $94, $00 ; WPWWYB.
 
 ;===================================================================================================
 ; TODO I don't think the rest of this is level data...
 ;===================================================================================================
 POINTERS_85D277:
-#_85D277: dw DATA_85D287
-#_85D279: dw DATA_85D2C7
-#_85D27B: dw DATA_85D297
-#_85D27D: dw DATA_85D2D7
-#_85D27F: dw DATA_85D2A7
-#_85D281: dw DATA_85D2E7
-#_85D283: dw DATA_85D2B7
-#_85D285: dw DATA_85D2F7
+|85D277| dw DATA_85D287
+|85D279| dw DATA_85D2C7
+|85D27B| dw DATA_85D297
+|85D27D| dw DATA_85D2D7
+|85D27F| dw DATA_85D2A7
+|85D281| dw DATA_85D2E7
+|85D283| dw DATA_85D2B7
+|85D285| dw DATA_85D2F7
 
 ;---------------------------------------------------------------------------------------------------
 
 DATA_85D287:
-#_85D287: db $05, $11, $22, $31, $44, $52, $44, $14
-#_85D28F: db $34, $24, $02, $41, $51, $51, $14, $14
+|85D287| db $05, $11, $22, $31, $44, $52, $44, $14
+|85D28F| db $34, $24, $02, $41, $51, $51, $14, $14
 
 ;---------------------------------------------------------------------------------------------------
 
 DATA_85D297:
-#_85D297: db $35, $27, $51, $12, $44, $23, $04, $01
-#_85D29F: db $33, $11, $32, $41, $32, $21, $11, $44
+|85D297| db $35, $27, $51, $12, $44, $23, $04, $01
+|85D29F| db $33, $11, $32, $41, $32, $21, $11, $44
 
 ;---------------------------------------------------------------------------------------------------
 
 DATA_85D2A7:
-#_85D2A7: db $37, $21, $54, $15, $43, $20, $02, $00
-#_85D2AF: db $33, $12, $37, $40, $32, $23, $11, $44
+|85D2A7| db $37, $21, $54, $15, $43, $20, $02, $00
+|85D2AF| db $33, $12, $37, $40, $32, $23, $11, $44
 
 ;---------------------------------------------------------------------------------------------------
 
 DATA_85D2B7:
-#_85D2B7: db $54, $47, $04, $11, $33, $47, $22, $41
-#_85D2BF: db $57, $52, $01, $47, $20, $27, $30, $17
+|85D2B7| db $54, $47, $04, $11, $33, $47, $22, $41
+|85D2BF| db $57, $52, $01, $47, $20, $27, $30, $17
 
 ;---------------------------------------------------------------------------------------------------
 
 DATA_85D2C7:
-#_85D2C7: db $35, $13, $04, $10, $41, $22, $14, $35
-#_85D2CF: db $55, $17, $20, $37, $41, $14, $05, $42
+|85D2C7| db $35, $13, $04, $10, $41, $22, $14, $35
+|85D2CF| db $55, $17, $20, $37, $41, $14, $05, $42
 
 ;---------------------------------------------------------------------------------------------------
 
 DATA_85D2D7:
-#_85D2D7: db $25, $50, $43, $10, $22, $10, $43, $44
-#_85D2DF: db $35, $00, $31, $54, $12, $37, $43, $17
+|85D2D7| db $25, $50, $43, $10, $22, $10, $43, $44
+|85D2DF| db $35, $00, $31, $54, $12, $37, $43, $17
 
 ;---------------------------------------------------------------------------------------------------
 
 DATA_85D2E7:
-#_85D2E7: db $34, $20, $17, $43, $11, $35, $50, $02
-#_85D2EF: db $10, $42, $47, $32, $51, $44, $50, $45
+|85D2E7| db $34, $20, $17, $43, $11, $35, $50, $02
+|85D2EF| db $10, $42, $47, $32, $51, $44, $50, $45
 
 ;---------------------------------------------------------------------------------------------------
 
 DATA_85D2F7:
-#_85D2F7: db $25, $34, $22, $30, $43, $11, $00, $54
-#_85D2FF: db $11, $30, $27, $10, $40, $47, $40, $47
+|85D2F7| db $25, $34, $22, $30, $43, $11, $00, $54
+|85D2FF| db $11, $30, $27, $10, $40, $47, $40, $47
 
 ;===================================================================================================
 
 POINTERS_85D307:
-#_85D307: dw POINTERS_85D323
-#_85D309: dw POINTERS_85D335
-#_85D30B: dw POINTERS_85D347
-#_85D30D: dw POINTERS_85D359
-#_85D30F: dw POINTERS_85D36B
-#_85D311: dw POINTERS_85D37D
-#_85D313: dw POINTERS_85D38F
+|85D307| dw POINTERS_85D323
+|85D309| dw POINTERS_85D335
+|85D30B| dw POINTERS_85D347
+|85D30D| dw POINTERS_85D359
+|85D30F| dw POINTERS_85D36B
+|85D311| dw POINTERS_85D37D
+|85D313| dw POINTERS_85D38F
 
 ;===================================================================================================
 
 POINTERS_85D315:
-#_85D315: dw POINTERS_85D359
-#_85D317: dw POINTERS_85D323
-#_85D319: dw POINTERS_85D347
-#_85D31B: dw POINTERS_85D335
-#_85D31D: dw POINTERS_85D36B
-#_85D31F: dw POINTERS_85D37D
-#_85D321: dw POINTERS_85D38F
+|85D315| dw POINTERS_85D359
+|85D317| dw POINTERS_85D323
+|85D319| dw POINTERS_85D347
+|85D31B| dw POINTERS_85D335
+|85D31D| dw POINTERS_85D36B
+|85D31F| dw POINTERS_85D37D
+|85D321| dw POINTERS_85D38F
 
 ;===================================================================================================
 
 POINTERS_85D323:
-#_85D323: dw DATA_85D43B
-#_85D325: dw DATA_85D4E2
-#_85D327: dw DATA_85D454
-#_85D329: dw DATA_85D502
-#_85D32B: dw DATA_85D466
-#_85D32D: dw DATA_85D51B
-#_85D32F: dw DATA_85D47F
-#_85D331: dw DATA_85D534
-#_85D333: dw DATA_85D4B4
+|85D323| dw DATA_85D43B
+|85D325| dw DATA_85D4E2
+|85D327| dw DATA_85D454
+|85D329| dw DATA_85D502
+|85D32B| dw DATA_85D466
+|85D32D| dw DATA_85D51B
+|85D32F| dw DATA_85D47F
+|85D331| dw DATA_85D534
+|85D333| dw DATA_85D4B4
 
 ;===================================================================================================
 
 POINTERS_85D335:
-#_85D335: dw DATA_85D562
-#_85D337: dw DATA_85D5FB
-#_85D339: dw DATA_85D574
-#_85D33B: dw DATA_85D622
-#_85D33D: dw DATA_85D594
-#_85D33F: dw DATA_85D649
-#_85D341: dw DATA_85D5BB
-#_85D343: dw DATA_85D669
-#_85D345: dw DATA_85D5D4
+|85D335| dw DATA_85D562
+|85D337| dw DATA_85D5FB
+|85D339| dw DATA_85D574
+|85D33B| dw DATA_85D622
+|85D33D| dw DATA_85D594
+|85D33F| dw DATA_85D649
+|85D341| dw DATA_85D5BB
+|85D343| dw DATA_85D669
+|85D345| dw DATA_85D5D4
 
 ;===================================================================================================
 
 POINTERS_85D347:
-#_85D347: dw DATA_85D690
-#_85D349: dw DATA_85D73E
-#_85D34B: dw DATA_85D6B0
-#_85D34D: dw DATA_85D757
-#_85D34F: dw DATA_85D6C2
-#_85D351: dw DATA_85D770
-#_85D353: dw DATA_85D6E9
-#_85D355: dw DATA_85D790
-#_85D357: dw DATA_85D717
+|85D347| dw DATA_85D690
+|85D349| dw DATA_85D73E
+|85D34B| dw DATA_85D6B0
+|85D34D| dw DATA_85D757
+|85D34F| dw DATA_85D6C2
+|85D351| dw DATA_85D770
+|85D353| dw DATA_85D6E9
+|85D355| dw DATA_85D790
+|85D357| dw DATA_85D717
 
 ;===================================================================================================
 
 POINTERS_85D359:
-#_85D359: dw DATA_85D7B7
-#_85D35B: dw DATA_85D83B
-#_85D35D: dw DATA_85D7C9
-#_85D35F: dw DATA_85D877
-#_85D361: dw DATA_85D7E2
-#_85D363: dw DATA_85D890
-#_85D365: dw DATA_85D7FB
-#_85D367: dw DATA_85D8B0
-#_85D369: dw DATA_85D81B
+|85D359| dw DATA_85D7B7
+|85D35B| dw DATA_85D83B
+|85D35D| dw DATA_85D7C9
+|85D35F| dw DATA_85D877
+|85D361| dw DATA_85D7E2
+|85D363| dw DATA_85D890
+|85D365| dw DATA_85D7FB
+|85D367| dw DATA_85D8B0
+|85D369| dw DATA_85D81B
 
 ;===================================================================================================
 
 POINTERS_85D36B:
-#_85D36B: dw DATA_85D8E5
-#_85D36D: dw DATA_85D977
-#_85D36F: dw DATA_85D8F7
-#_85D371: dw DATA_85D9A5
-#_85D373: dw DATA_85D909
-#_85D375: dw DATA_85D9C5
-#_85D377: dw DATA_85D922
-#_85D379: dw DATA_85D9EC
-#_85D37B: dw DATA_85D950
+|85D36B| dw DATA_85D8E5
+|85D36D| dw DATA_85D977
+|85D36F| dw DATA_85D8F7
+|85D371| dw DATA_85D9A5
+|85D373| dw DATA_85D909
+|85D375| dw DATA_85D9C5
+|85D377| dw DATA_85D922
+|85D379| dw DATA_85D9EC
+|85D37B| dw DATA_85D950
 
 ;===================================================================================================
 
 POINTERS_85D37D:
-#_85D37D: dw DATA_85DA1A
-#_85D37F: dw DATA_85DA97
-#_85D381: dw DATA_85DA2C
-#_85D383: dw DATA_85DAB7
-#_85D385: dw DATA_85DA4C
-#_85D387: dw DATA_85DB08
-#_85D389: dw DATA_85DA5E
-#_85D38B: dw DATA_85DB59
-#_85D38D: dw DATA_85DA77
+|85D37D| dw DATA_85DA1A
+|85D37F| dw DATA_85DA97
+|85D381| dw DATA_85DA2C
+|85D383| dw DATA_85DAB7
+|85D385| dw DATA_85DA4C
+|85D387| dw DATA_85DB08
+|85D389| dw DATA_85DA5E
+|85D38B| dw DATA_85DB59
+|85D38D| dw DATA_85DA77
 
 ;===================================================================================================
 
 POINTERS_85D38F:
-#_85D38F: dw DATA_85DBAA
-#_85D391: dw DATA_85DC3C
-#_85D393: dw DATA_85DBC3
-#_85D395: dw DATA_85DC6A
-#_85D397: dw DATA_85DBD5
-#_85D399: dw DATA_85DC91
-#_85D39B: dw DATA_85DC11
-#_85D39D: dw DATA_85DCBF
-#_85D39F: dw DATA_85DC23
+|85D38F| dw DATA_85DBAA
+|85D391| dw DATA_85DC3C
+|85D393| dw DATA_85DBC3
+|85D395| dw DATA_85DC6A
+|85D397| dw DATA_85DBD5
+|85D399| dw DATA_85DC91
+|85D39B| dw DATA_85DC11
+|85D39D| dw DATA_85DCBF
+|85D39F| dw DATA_85DC23
 
 ;===================================================================================================
 
 POINTERS_85D3A1:
-#_85D3A1: dw POINTERS_85D3BD
-#_85D3A3: dw POINTERS_85D3CF
-#_85D3A5: dw POINTERS_85D3E1
-#_85D3A7: dw POINTERS_85D3F3
-#_85D3A9: dw POINTERS_85D405
-#_85D3AB: dw POINTERS_85D417
-#_85D3AD: dw POINTERS_85D429
+|85D3A1| dw POINTERS_85D3BD
+|85D3A3| dw POINTERS_85D3CF
+|85D3A5| dw POINTERS_85D3E1
+|85D3A7| dw POINTERS_85D3F3
+|85D3A9| dw POINTERS_85D405
+|85D3AB| dw POINTERS_85D417
+|85D3AD| dw POINTERS_85D429
 
 ;===================================================================================================
 
 POINTERS_85D3AF:
-#_85D3AF: dw POINTERS_85D3F3
-#_85D3B1: dw POINTERS_85D3BD
-#_85D3B3: dw POINTERS_85D3E1
-#_85D3B5: dw POINTERS_85D3CF
-#_85D3B7: dw POINTERS_85D405
-#_85D3B9: dw POINTERS_85D417
-#_85D3BB: dw POINTERS_85D429
+|85D3AF| dw POINTERS_85D3F3
+|85D3B1| dw POINTERS_85D3BD
+|85D3B3| dw POINTERS_85D3E1
+|85D3B5| dw POINTERS_85D3CF
+|85D3B7| dw POINTERS_85D405
+|85D3B9| dw POINTERS_85D417
+|85D3BB| dw POINTERS_85D429
 
 ;===================================================================================================
 
 POINTERS_85D3BD:
-#_85D3BD: dw DATA_85D451
-#_85D3BF: dw DATA_85D4FF
-#_85D3C1: dw DATA_85D463
-#_85D3C3: dw DATA_85D518
-#_85D3C5: dw DATA_85D47C
-#_85D3C7: dw DATA_85D531
-#_85D3C9: dw DATA_85D4B1
-#_85D3CB: dw DATA_85D55F
-#_85D3CD: dw DATA_85D4DF
+|85D3BD| dw DATA_85D451
+|85D3BF| dw DATA_85D4FF
+|85D3C1| dw DATA_85D463
+|85D3C3| dw DATA_85D518
+|85D3C5| dw DATA_85D47C
+|85D3C7| dw DATA_85D531
+|85D3C9| dw DATA_85D4B1
+|85D3CB| dw DATA_85D55F
+|85D3CD| dw DATA_85D4DF
 
 ;===================================================================================================
 
 POINTERS_85D3CF:
-#_85D3CF: dw DATA_85D571
-#_85D3D1: dw DATA_85D61F
-#_85D3D3: dw DATA_85D591
-#_85D3D5: dw DATA_85D646
-#_85D3D7: dw DATA_85D5B8
-#_85D3D9: dw DATA_85D666
-#_85D3DB: dw DATA_85D5D1
-#_85D3DD: dw DATA_85D68D
-#_85D3DF: dw DATA_85D5F8
+|85D3CF| dw DATA_85D571
+|85D3D1| dw DATA_85D61F
+|85D3D3| dw DATA_85D591
+|85D3D5| dw DATA_85D646
+|85D3D7| dw DATA_85D5B8
+|85D3D9| dw DATA_85D666
+|85D3DB| dw DATA_85D5D1
+|85D3DD| dw DATA_85D68D
+|85D3DF| dw DATA_85D5F8
 
 ;===================================================================================================
 
 POINTERS_85D3E1:
-#_85D3E1: dw DATA_85D6AD
-#_85D3E3: dw DATA_85D754
-#_85D3E5: dw DATA_85D6BF
-#_85D3E7: dw DATA_85D76D
-#_85D3E9: dw DATA_85D6E6
-#_85D3EB: dw DATA_85D78D
-#_85D3ED: dw DATA_85D714
-#_85D3EF: dw DATA_85D7B4
-#_85D3F1: dw DATA_85D73B
+|85D3E1| dw DATA_85D6AD
+|85D3E3| dw DATA_85D754
+|85D3E5| dw DATA_85D6BF
+|85D3E7| dw DATA_85D76D
+|85D3E9| dw DATA_85D6E6
+|85D3EB| dw DATA_85D78D
+|85D3ED| dw DATA_85D714
+|85D3EF| dw DATA_85D7B4
+|85D3F1| dw DATA_85D73B
 
 ;===================================================================================================
 
 POINTERS_85D3F3:
-#_85D3F3: dw DATA_85D7C6
-#_85D3F5: dw DATA_85D874
-#_85D3F7: dw DATA_85D7DF
-#_85D3F9: dw DATA_85D88D
-#_85D3FB: dw DATA_85D7F8
-#_85D3FD: dw DATA_85D8AD
-#_85D3FF: dw DATA_85D818
-#_85D401: dw DATA_85D8E2
-#_85D403: dw DATA_85D838
+|85D3F3| dw DATA_85D7C6
+|85D3F5| dw DATA_85D874
+|85D3F7| dw DATA_85D7DF
+|85D3F9| dw DATA_85D88D
+|85D3FB| dw DATA_85D7F8
+|85D3FD| dw DATA_85D8AD
+|85D3FF| dw DATA_85D818
+|85D401| dw DATA_85D8E2
+|85D403| dw DATA_85D838
 
 ;===================================================================================================
 
 POINTERS_85D405:
-#_85D405: dw DATA_85D8F4
-#_85D407: dw DATA_85D9A2
-#_85D409: dw DATA_85D906
-#_85D40B: dw DATA_85D9C2
-#_85D40D: dw DATA_85D91F
-#_85D40F: dw DATA_85D9E9
-#_85D411: dw DATA_85D94D
-#_85D413: dw DATA_85DA17
-#_85D415: dw DATA_85D974
+|85D405| dw DATA_85D8F4
+|85D407| dw DATA_85D9A2
+|85D409| dw DATA_85D906
+|85D40B| dw DATA_85D9C2
+|85D40D| dw DATA_85D91F
+|85D40F| dw DATA_85D9E9
+|85D411| dw DATA_85D94D
+|85D413| dw DATA_85DA17
+|85D415| dw DATA_85D974
 
 ;===================================================================================================
 
 POINTERS_85D417:
-#_85D417: dw DATA_85DA29
-#_85D419: dw DATA_85DAB4
-#_85D41B: dw DATA_85DA49
-#_85D41D: dw DATA_85DB05
-#_85D41F: dw DATA_85DA5B
-#_85D421: dw DATA_85DB56
-#_85D423: dw DATA_85DA74
-#_85D425: dw DATA_85DBA7
-#_85D427: dw DATA_85DA94
+|85D417| dw DATA_85DA29
+|85D419| dw DATA_85DAB4
+|85D41B| dw DATA_85DA49
+|85D41D| dw DATA_85DB05
+|85D41F| dw DATA_85DA5B
+|85D421| dw DATA_85DB56
+|85D423| dw DATA_85DA74
+|85D425| dw DATA_85DBA7
+|85D427| dw DATA_85DA94
 
 ;===================================================================================================
 
 POINTERS_85D429:
-#_85D429: dw DATA_85DBC0
-#_85D42B: dw DATA_85DC67
-#_85D42D: dw DATA_85DBD2
-#_85D42F: dw DATA_85DC8E
-#_85D431: dw DATA_85DC0E
-#_85D433: dw DATA_85DCBC
-#_85D435: dw DATA_85DC20
-#_85D437: dw DATA_85DCF8
-#_85D439: dw DATA_85DC39
+|85D429| dw DATA_85DBC0
+|85D42B| dw DATA_85DC67
+|85D42D| dw DATA_85DBD2
+|85D42F| dw DATA_85DC8E
+|85D431| dw DATA_85DC0E
+|85D433| dw DATA_85DCBC
+|85D435| dw DATA_85DC20
+|85D437| dw DATA_85DCF8
+|85D439| dw DATA_85DC39
 
 ;===================================================================================================
 
-#_85D43B: db $03,$00,$00,$11
-#_85D43F: db $00,$00,$00,$00,$00,$00,$91,$00
-#_85D447: db $00,$00,$00,$00,$00,$00,$91,$00
-#_85D44F: db $00,$00,$03,$0C,$00,$02,$00,$92
-#_85D457: db $00,$92,$00,$00,$00,$00,$12,$00
-#_85D45F: db $92,$00,$00,$00,$03,$0C,$00,$03
-#_85D467: db $91,$91,$00,$00,$00,$00,$00,$90
-#_85D46F: db $93,$00,$11,$00,$00,$00,$90,$93
-#_85D477: db $00,$13,$10,$00,$00,$03,$0C,$00
-#_85D47F: db $07,$00,$00,$10,$00,$00,$00,$00
-#_85D487: db $00,$00,$13,$00,$00,$00,$00,$00
-#_85D48F: db $00,$11,$00,$00,$00,$00,$00,$00
-#_85D497: db $00,$00,$00,$00,$00,$00,$90,$90
-#_85D49F: db $00,$90,$00,$00,$00,$93,$91,$00
-#_85D4A7: db $93,$00,$00,$00,$13,$91,$00,$93
-#_85D4AF: db $93,$00,$03,$09,$00,$06,$00,$00
-#_85D4B7: db $00,$00,$12,$00,$00,$00,$00,$00
-#_85D4BF: db $00,$91,$00,$00,$00,$00,$00,$00
-#_85D4C7: db $90,$00,$00,$00,$00,$00,$00,$00
-#_85D4CF: db $00,$00,$10,$92,$00,$91,$91,$00
-#_85D4D7: db $00,$92,$11,$00,$90,$90,$00,$00
-#_85D4DF: db $05,$0A,$38,$04,$00,$00,$00,$00
-#_85D4E7: db $00,$91,$00,$00,$00,$00,$00,$00
-#_85D4EF: db $91,$00,$00,$00,$00,$00,$00,$91
-#_85D4F7: db $00,$11,$00,$00,$00,$00,$91,$00
-#_85D4FF: db $05,$0C,$00,$03,$00,$00,$00,$00
-#_85D507: db $00,$11,$00,$00,$91,$91,$91,$91
-#_85D50F: db $90,$00,$12,$10,$92,$92,$92,$90
-#_85D517: db $00,$01,$0B,$00,$03,$00,$91,$00
-#_85D51F: db $00,$11,$00,$00,$00,$91,$00,$00
-#_85D527: db $91,$00,$00,$92,$92,$90,$90,$12
-#_85D52F: db $10,$00,$01,$0B,$00,$06,$00,$00
-#_85D537: db $00,$12,$00,$00,$00,$00,$00,$00
-#_85D53F: db $91,$00,$00,$00,$00,$00,$00,$91
-#_85D547: db $00,$00,$00,$00,$00,$00,$92,$00
-#_85D54F: db $00,$00,$11,$00,$00,$92,$00,$00
-#_85D557: db $00,$91,$00,$00,$92,$00,$00,$00
-#_85D55F: db $03,$0C,$00,$02,$00,$00,$11,$00
-#_85D567: db $00,$00,$00,$91,$91,$12,$00,$92
-#_85D56F: db $92,$00,$04,$0C,$38,$04,$00,$00
-#_85D577: db $90,$00,$00,$00,$00,$00,$00,$90
-#_85D57F: db $00,$00,$00,$00,$00,$00,$91,$00
-#_85D587: db $00,$00,$00,$11,$91,$10,$00,$00
-#_85D58F: db $00,$00,$02,$0B,$00,$05,$00,$00
-#_85D597: db $00,$00,$00,$00,$00,$00,$00,$00
-#_85D59F: db $00,$00,$00,$00,$00,$00,$11,$91
-#_85D5A7: db $00,$00,$00,$00,$00,$13,$93,$00
-#_85D5AF: db $00,$00,$00,$91,$93,$93,$00,$00
-#_85D5B7: db $00,$02,$0B,$00,$03,$00,$00,$11
-#_85D5BF: db $00,$00,$00,$00,$00,$00,$90,$00
-#_85D5C7: db $90,$00,$00,$00,$00,$10,$91,$91
-#_85D5CF: db $00,$00,$02,$0C,$00,$05,$00,$00
-#_85D5D7: db $00,$00,$93,$00,$00,$00,$00,$00
-#_85D5DF: db $00,$93,$00,$00,$00,$00,$00,$00
-#_85D5E7: db $11,$00,$00,$10,$91,$90,$92,$13
-#_85D5EF: db $00,$00,$91,$12,$90,$92,$93,$00
-#_85D5F7: db $00,$04,$0A,$00,$05,$00,$00,$90
-#_85D5FF: db $00,$00,$00,$00,$00,$00,$11,$00
-#_85D607: db $00,$00,$00,$00,$00,$90,$00,$00
-#_85D60F: db $00,$00,$00,$00,$10,$91,$12,$00
-#_85D617: db $00,$00,$92,$92,$92,$91,$00,$00
-#_85D61F: db $02,$0B,$00,$05,$00,$00,$00,$00
-#_85D627: db $90,$00,$00,$00,$00,$00,$00,$93
-#_85D62F: db $00,$00,$00,$00,$00,$00,$91,$00
-#_85D637: db $00,$00,$00,$93,$00,$13,$00,$00
-#_85D63F: db $11,$93,$90,$10,$91,$00,$00,$04
-#_85D647: db $0B,$00,$04,$00,$00,$00,$92,$00
-#_85D64F: db $00,$00,$00,$00,$00,$95,$00,$00
-#_85D657: db $00,$00,$00,$00,$91,$12,$00,$00
-#_85D65F: db $00,$11,$91,$95,$15,$92,$00,$03
-#_85D667: db $0B,$00,$05,$00,$00,$00,$00,$90
-#_85D66F: db $00,$00,$00,$00,$00,$00,$90,$00
-#_85D677: db $00,$00,$00,$00,$00,$11,$00,$00
-#_85D67F: db $00,$00,$91,$00,$90,$00,$00,$00
-#_85D687: db $00,$91,$00,$10,$00,$00,$04,$0C
-#_85D68F: db $00,$04,$00,$00,$11,$00,$00,$00
-#_85D697: db $00,$00,$00,$00,$00,$00,$00,$00
-#_85D69F: db $00,$00,$91,$00,$00,$00,$00,$00
-#_85D6A7: db $00,$91,$00,$00,$00,$00,$03,$0A
-#_85D6AF: db $00,$02,$00,$00,$12,$00,$00,$00
-#_85D6B7: db $00,$00,$00,$00,$92,$92,$00,$00
-#_85D6BF: db $03,$0C,$00,$05,$00,$00,$90,$00
-#_85D6C7: db $00,$00,$00,$00,$00,$13,$10,$90
-#_85D6CF: db $00,$00,$00,$00,$91,$93,$93,$00
-#_85D6D7: db $00,$00,$00,$12,$91,$11,$00,$00
-#_85D6DF: db $00,$00,$00,$92,$92,$00,$00,$03
-#_85D6E7: db $0C,$00,$06,$00,$00,$12,$00,$00
-#_85D6EF: db $00,$00,$00,$00,$91,$00,$00,$00
-#_85D6F7: db $00,$00,$00,$92,$00,$00,$00,$00
-#_85D6FF: db $00,$00,$92,$91,$00,$00,$00,$00
-#_85D707: db $00,$92,$93,$11,$00,$00,$00,$00
-#_85D70F: db $00,$93,$13,$00,$00,$03,$0C,$00
-#_85D717: db $05,$00,$00,$00,$92,$00,$00,$00
-#_85D71F: db $00,$00,$00,$90,$00,$00,$00,$00
-#_85D727: db $00,$00,$90,$00,$00,$00,$00,$00
-#_85D72F: db $00,$00,$00,$00,$00,$00,$00,$92
-#_85D737: db $12,$10,$00,$00,$04,$0B,$00,$03
-#_85D73F: db $00,$94,$00,$00,$00,$00,$00,$00
-#_85D747: db $93,$00,$94,$00,$00,$00,$00,$93
-#_85D74F: db $00,$13,$14,$00,$00,$03,$0C,$38
-#_85D757: db $03,$00,$00,$00,$00,$00,$00,$00
-#_85D75F: db $00,$10,$92,$91,$12,$00,$00,$00
-#_85D767: db $92,$90,$90,$91,$11,$00,$04,$0A
-#_85D76F: db $00,$04,$00,$00,$10,$00,$00,$00
-#_85D777: db $00,$00,$00,$91,$00,$00,$00,$00
-#_85D77F: db $00,$00,$91,$00,$00,$00,$00,$00
-#_85D787: db $11,$90,$90,$00,$00,$00,$02,$0B
-#_85D78F: db $00,$05,$00,$00,$11,$00,$00,$00
-#_85D797: db $00,$00,$00,$93,$00,$00,$00,$00
-#_85D79F: db $00,$00,$94,$00,$00,$00,$00,$00
-#_85D7A7: db $00,$94,$00,$93,$00,$00,$00,$13
-#_85D7AF: db $91,$00,$91,$14,$00,$04,$0C,$38
-#_85D7B7: db $02,$00,$12,$00,$00,$92,$92,$00
-#_85D7BF: db $00,$11,$00,$00,$91,$91,$00,$01
-#_85D7C7: db $0C,$00,$03,$00,$91,$00,$00,$00
-#_85D7CF: db $00,$00,$00,$91,$00,$00,$00,$11
-#_85D7D7: db $00,$00,$13,$00,$00,$93,$93,$00
-#_85D7DF: db $01,$0C,$00,$03,$00,$90,$00,$00
-#_85D7E7: db $00,$00,$00,$00,$11,$00,$00,$00
-#_85D7EF: db $00,$00,$90,$10,$91,$91,$00,$91
-#_85D7F7: db $00,$01,$0B,$00,$04,$00,$91,$00
-#_85D7FF: db $00,$00,$00,$00,$00,$91,$00,$00
-#_85D807: db $00,$00,$00,$00,$93,$00,$00,$00
-#_85D80F: db $11,$00,$00,$93,$00,$00,$00,$13
-#_85D817: db $00,$01,$0C,$00,$04,$00,$00,$12
-#_85D81F: db $00,$00,$00,$00,$00,$93,$93,$92
-#_85D827: db $11,$00,$00,$00,$13,$92,$90,$10
-#_85D82F: db $00,$00,$00,$92,$90,$91,$91,$00
-#_85D837: db $00,$02,$09,$00,$08,$00,$00,$10
-#_85D83F: db $00,$00,$00,$00,$00,$00,$13,$00
-#_85D847: db $00,$00,$00,$00,$00,$12,$00,$00
-#_85D84F: db $00,$00,$00,$00,$11,$00,$00,$00
-#_85D857: db $00,$00,$90,$90,$90,$00,$00,$00
-#_85D85F: db $00,$93,$93,$93,$00,$00,$00,$00
-#_85D867: db $92,$92,$92,$00,$00,$00,$00,$91
-#_85D86F: db $91,$91,$00,$00,$00,$02,$08,$00
-#_85D877: db $03,$00,$11,$00,$00,$00,$00,$00
-#_85D87F: db $00,$00,$92,$00,$00,$00,$00,$91
-#_85D887: db $91,$91,$92,$12,$00,$00,$02,$0B
-#_85D88F: db $00,$04,$00,$00,$00,$00,$00,$12
-#_85D897: db $00,$00,$00,$00,$00,$10,$92,$00
-#_85D89F: db $00,$00,$00,$00,$91,$00,$00,$91
-#_85D8A7: db $00,$11,$90,$90,$92,$00,$06,$0B
-#_85D8AF: db $38,$07,$00,$13,$00,$00,$00,$00
-#_85D8B7: db $00,$00,$10,$00,$00,$00,$00,$00
-#_85D8BF: db $00,$92,$00,$00,$00,$00,$00,$00
-#_85D8C7: db $11,$00,$00,$00,$00,$00,$00,$90
-#_85D8CF: db $00,$00,$00,$00,$00,$93,$93,$93
-#_85D8D7: db $92,$91,$90,$00,$90,$90,$90,$12
-#_85D8DF: db $91,$10,$00,$01,$0A,$00,$02,$94
-#_85D8E7: db $94,$00,$00,$00,$12,$00,$92,$92
-#_85D8EF: db $92,$92,$00,$00,$00,$06,$0C,$38
-#_85D8F7: db $02,$93,$93,$00,$00,$10,$93,$00
-#_85D8FF: db $90,$90,$00,$90,$90,$93,$00,$04
-#_85D907: db $0B,$00,$03,$00,$11,$00,$12,$00
-#_85D90F: db $00,$00,$93,$93,$93,$93,$00,$13
-#_85D917: db $00,$91,$91,$92,$92,$00,$00,$00
-#_85D91F: db $06,$0C,$38,$06,$00,$00,$00,$00
-#_85D927: db $13,$00,$00,$00,$00,$00,$00,$00
-#_85D92F: db $00,$00,$00,$90,$90,$90,$93,$00
-#_85D937: db $00,$00,$91,$91,$93,$91,$00,$00
-#_85D93F: db $00,$92,$93,$92,$92,$00,$00,$00
-#_85D947: db $93,$12,$11,$10,$00,$00,$05,$08
-#_85D94F: db $00,$05,$00,$00,$00,$11,$00,$00
-#_85D957: db $00,$00,$00,$00,$91,$00,$00,$00
-#_85D95F: db $00,$00,$91,$92,$00,$00,$00,$00
-#_85D967: db $91,$10,$92,$00,$00,$00,$91,$90
-#_85D96F: db $12,$90,$00,$00,$00,$05,$0C,$38
-#_85D977: db $06,$00,$00,$00,$90,$00,$00,$00
-#_85D97F: db $00,$00,$00,$10,$00,$00,$00,$00
-#_85D987: db $00,$00,$11,$00,$00,$00,$00,$00
-#_85D98F: db $00,$90,$00,$00,$00,$00,$91,$00
-#_85D997: db $90,$00,$00,$00,$00,$91,$00,$90
-#_85D99F: db $00,$00,$00,$03,$0C,$00,$04,$00
-#_85D9A7: db $00,$93,$00,$00,$00,$00,$00,$00
-#_85D9AF: db $93,$00,$00,$00,$00,$00,$00,$93
-#_85D9B7: db $00,$00,$00,$00,$92,$92,$93,$00
-#_85D9BF: db $13,$00,$00,$04,$0C,$38,$05,$00
-#_85D9C7: db $00,$00,$00,$00,$00,$00,$00,$00
-#_85D9CF: db $90,$91,$10,$00,$00,$00,$00,$90
-#_85D9D7: db $91,$93,$00,$00,$00,$00,$90,$91
-#_85D9DF: db $93,$00,$00,$11,$13,$90,$91,$93
-#_85D9E7: db $00,$00,$04,$08,$00,$06,$00,$00
-#_85D9EF: db $13,$00,$00,$00,$00,$00,$00,$93
-#_85D9F7: db $00,$00,$00,$00,$00,$00,$00,$00
-#_85D9FF: db $00,$00,$00,$00,$00,$93,$00,$00
-#_85DA07: db $00,$00,$00,$00,$93,$94,$00,$00
-#_85DA0F: db $00,$00,$00,$93,$94,$00,$00,$00
-#_85DA17: db $03,$09,$00,$02,$00,$92,$00,$12
-#_85DA1F: db $11,$00,$00,$00,$91,$91,$91,$92
-#_85DA27: db $00,$00,$03,$0B,$38,$04,$00,$00
-#_85DA2F: db $94,$11,$00,$00,$00,$00,$93,$13
-#_85DA37: db $00,$00,$00,$00,$12,$14,$91,$91
-#_85DA3F: db $00,$00,$00,$94,$92,$92,$93,$00
-#_85DA47: db $00,$00,$04,$0A,$00,$02,$00,$00
-#_85DA4F: db $12,$91,$00,$00,$00,$00,$92,$91
-#_85DA57: db $92,$92,$11,$00,$05,$0B,$00,$03
-#_85DA5F: db $00,$00,$00,$00,$12,$00,$00,$00
-#_85DA67: db $00,$00,$10,$00,$00,$00,$00,$90
-#_85DA6F: db $90,$92,$92,$00,$00,$05,$0B,$00
-#_85DA77: db $04,$00,$00,$11,$00,$00,$00,$00
-#_85DA7F: db $00,$92,$92,$00,$12,$00,$00,$00
-#_85DA87: db $90,$91,$00,$90,$00,$00,$00,$10
-#_85DA8F: db $91,$00,$00,$00,$00,$05,$0C,$38
-#_85DA97: db $04,$00,$00,$00,$93,$00,$00,$00
-#_85DA9F: db $00,$00,$00,$00,$00,$00,$00,$00
-#_85DAA7: db $91,$91,$13,$12,$00,$00,$11,$92
-#_85DAAF: db $92,$92,$93,$00,$00,$04,$0A,$38
-#_85DAB7: db $0B,$00,$00,$00,$14,$00,$00,$00
-#_85DABF: db $00,$00,$00,$11,$96,$00,$00,$00
-#_85DAC7: db $17,$00,$00,$16,$00,$00,$90,$97
-#_85DACF: db $00,$94,$17,$00,$00,$90,$91,$15
-#_85DAD7: db $10,$94,$16,$00,$91,$97,$91,$97
-#_85DADF: db $96,$94,$00,$10,$95,$97,$13,$90
-#_85DAE7: db $15,$00,$90,$97,$92,$95,$95,$90
-#_85DAEF: db $00,$95,$11,$93,$94,$94,$96,$00
-#_85DAF7: db $91,$93,$10,$12,$11,$96,$00,$90
-#_85DAFF: db $90,$91,$91,$92,$14,$00,$04,$04
-#_85DB07: db $38,$0B,$00,$17,$00,$13,$00,$00
-#_85DB0F: db $00,$00,$91,$14,$14,$95,$17,$00
-#_85DB17: db $96,$11,$92,$11,$15,$10,$00,$16
-#_85DB1F: db $94,$90,$90,$10,$00,$00,$94,$17
-#_85DB27: db $91,$13,$94,$94,$00,$97,$91,$97
-#_85DB2F: db $97,$92,$97,$00,$92,$12,$15,$94
-#_85DB37: db $93,$97,$00,$95,$95,$96,$12,$95
-#_85DB3F: db $93,$00,$96,$16,$92,$10,$94,$11
-#_85DB47: db $00,$90,$90,$90,$91,$91,$14,$00
-#_85DB4F: db $96,$91,$97,$97,$93,$93,$00,$06
-#_85DB57: db $05,$38,$0B,$00,$00,$00,$92,$00
-#_85DB5F: db $00,$00,$93,$00,$97,$11,$00,$00
-#_85DB67: db $00,$10,$00,$10,$95,$12,$00,$00
-#_85DB6F: db $00,$93,$90,$17,$91,$92,$00,$15
-#_85DB77: db $97,$97,$90,$97,$14,$00,$13,$13
-#_85DB7F: db $10,$14,$15,$92,$00,$12,$94,$94
-#_85DB87: db $92,$12,$95,$00,$93,$90,$91,$97
-#_85DB8F: db $17,$94,$00,$90,$13,$93,$90,$90
-#_85DB97: db $94,$00,$92,$95,$95,$91,$12,$91
-#_85DB9F: db $00,$92,$93,$93,$92,$11,$92,$00
-#_85DBA7: db $01,$05,$00,$03,$00,$12,$00,$00
-#_85DBAF: db $00,$00,$00,$15,$91,$00,$00,$00
-#_85DBB7: db $00,$00,$91,$92,$92,$95,$95,$11
-#_85DBBF: db $00,$05,$0B,$00,$02,$00,$00,$00
-#_85DBC7: db $00,$10,$00,$00,$12,$90,$90,$00
-#_85DBCF: db $12,$92,$00,$02,$0B,$38,$08,$00
-#_85DBD7: db $00,$13,$00,$00,$00,$00,$00,$00
-#_85DBDF: db $10,$00,$00,$00,$00,$00,$00,$12
-#_85DBE7: db $00,$00,$00,$00,$00,$00,$00,$00
-#_85DBEF: db $00,$00,$00,$00,$00,$92,$00,$00
-#_85DBF7: db $00,$00,$00,$92,$90,$00,$00,$00
-#_85DBFF: db $00,$00,$90,$93,$00,$14,$00,$00
-#_85DC07: db $00,$93,$94,$00,$94,$00,$00,$03
-#_85DC0F: db $08,$00,$02,$00,$93,$00,$00,$91
-#_85DC17: db $11,$00,$00,$91,$00,$00,$93,$13
-#_85DC1F: db $00,$01,$0C,$00,$03,$00,$00,$00
-#_85DC27: db $00,$00,$00,$00,$00,$90,$93,$93
-#_85DC2F: db $00,$00,$00,$00,$13,$90,$10,$00
-#_85DC37: db $00,$00,$03,$0A,$00,$06,$00,$00
-#_85DC3F: db $10,$00,$00,$00,$00,$00,$00,$93
-#_85DC47: db $00,$00,$00,$00,$00,$00,$00,$00
-#_85DC4F: db $00,$00,$00,$00,$00,$13,$00,$00
-#_85DC57: db $00,$00,$00,$93,$90,$00,$00,$00
-#_85DC5F: db $00,$00,$90,$92,$00,$92,$12,$00
-#_85DC67: db $03,$09,$00,$05,$00,$00,$11,$00
-#_85DC6F: db $00,$00,$00,$00,$00,$10,$00,$00
-#_85DC77: db $00,$00,$00,$00,$13,$00,$00,$00
-#_85DC7F: db $00,$90,$93,$12,$92,$91,$00,$00
-#_85DC87: db $90,$93,$00,$92,$91,$00,$00,$03
-#_85DC8F: db $0C,$00,$06,$00,$00,$00,$10,$00
-#_85DC97: db $00,$00,$00,$00,$00,$11,$00,$00
-#_85DC9F: db $00,$00,$00,$00,$90,$12,$00,$00
-#_85DCA7: db $00,$00,$00,$91,$92,$00,$00,$00
-#_85DCAF: db $00,$00,$90,$91,$00,$00,$00,$00
-#_85DCB7: db $00,$90,$92,$91,$00,$03,$0C,$00
-#_85DCBF: db $08,$00,$17,$00,$97,$97,$97,$00
-#_85DCC7: db $00,$16,$00,$96,$96,$96,$00,$00
-#_85DCCF: db $15,$00,$95,$95,$95,$00,$00,$14
-#_85DCD7: db $00,$94,$94,$94,$00,$00,$12,$00
-#_85DCDF: db $92,$92,$92,$00,$00,$13,$00,$93
-#_85DCE7: db $93,$93,$00,$00,$11,$00,$91,$91
-#_85DCEF: db $91,$00,$00,$10,$00,$90,$90,$90
-#_85DCF7: db $00,$01,$0C,$00
+|85D43B| db $03,$00,$00,$11
+|85D43F| db $00,$00,$00,$00,$00,$00,$91,$00
+|85D447| db $00,$00,$00,$00,$00,$00,$91,$00
+|85D44F| db $00,$00,$03,$0C,$00,$02,$00,$92
+|85D457| db $00,$92,$00,$00,$00,$00,$12,$00
+|85D45F| db $92,$00,$00,$00,$03,$0C,$00,$03
+|85D467| db $91,$91,$00,$00,$00,$00,$00,$90
+|85D46F| db $93,$00,$11,$00,$00,$00,$90,$93
+|85D477| db $00,$13,$10,$00,$00,$03,$0C,$00
+|85D47F| db $07,$00,$00,$10,$00,$00,$00,$00
+|85D487| db $00,$00,$13,$00,$00,$00,$00,$00
+|85D48F| db $00,$11,$00,$00,$00,$00,$00,$00
+|85D497| db $00,$00,$00,$00,$00,$00,$90,$90
+|85D49F| db $00,$90,$00,$00,$00,$93,$91,$00
+|85D4A7| db $93,$00,$00,$00,$13,$91,$00,$93
+|85D4AF| db $93,$00,$03,$09,$00,$06,$00,$00
+|85D4B7| db $00,$00,$12,$00,$00,$00,$00,$00
+|85D4BF| db $00,$91,$00,$00,$00,$00,$00,$00
+|85D4C7| db $90,$00,$00,$00,$00,$00,$00,$00
+|85D4CF| db $00,$00,$10,$92,$00,$91,$91,$00
+|85D4D7| db $00,$92,$11,$00,$90,$90,$00,$00
+|85D4DF| db $05,$0A,$38,$04,$00,$00,$00,$00
+|85D4E7| db $00,$91,$00,$00,$00,$00,$00,$00
+|85D4EF| db $91,$00,$00,$00,$00,$00,$00,$91
+|85D4F7| db $00,$11,$00,$00,$00,$00,$91,$00
+|85D4FF| db $05,$0C,$00,$03,$00,$00,$00,$00
+|85D507| db $00,$11,$00,$00,$91,$91,$91,$91
+|85D50F| db $90,$00,$12,$10,$92,$92,$92,$90
+|85D517| db $00,$01,$0B,$00,$03,$00,$91,$00
+|85D51F| db $00,$11,$00,$00,$00,$91,$00,$00
+|85D527| db $91,$00,$00,$92,$92,$90,$90,$12
+|85D52F| db $10,$00,$01,$0B,$00,$06,$00,$00
+|85D537| db $00,$12,$00,$00,$00,$00,$00,$00
+|85D53F| db $91,$00,$00,$00,$00,$00,$00,$91
+|85D547| db $00,$00,$00,$00,$00,$00,$92,$00
+|85D54F| db $00,$00,$11,$00,$00,$92,$00,$00
+|85D557| db $00,$91,$00,$00,$92,$00,$00,$00
+|85D55F| db $03,$0C,$00,$02,$00,$00,$11,$00
+|85D567| db $00,$00,$00,$91,$91,$12,$00,$92
+|85D56F| db $92,$00,$04,$0C,$38,$04,$00,$00
+|85D577| db $90,$00,$00,$00,$00,$00,$00,$90
+|85D57F| db $00,$00,$00,$00,$00,$00,$91,$00
+|85D587| db $00,$00,$00,$11,$91,$10,$00,$00
+|85D58F| db $00,$00,$02,$0B,$00,$05,$00,$00
+|85D597| db $00,$00,$00,$00,$00,$00,$00,$00
+|85D59F| db $00,$00,$00,$00,$00,$00,$11,$91
+|85D5A7| db $00,$00,$00,$00,$00,$13,$93,$00
+|85D5AF| db $00,$00,$00,$91,$93,$93,$00,$00
+|85D5B7| db $00,$02,$0B,$00,$03,$00,$00,$11
+|85D5BF| db $00,$00,$00,$00,$00,$00,$90,$00
+|85D5C7| db $90,$00,$00,$00,$00,$10,$91,$91
+|85D5CF| db $00,$00,$02,$0C,$00,$05,$00,$00
+|85D5D7| db $00,$00,$93,$00,$00,$00,$00,$00
+|85D5DF| db $00,$93,$00,$00,$00,$00,$00,$00
+|85D5E7| db $11,$00,$00,$10,$91,$90,$92,$13
+|85D5EF| db $00,$00,$91,$12,$90,$92,$93,$00
+|85D5F7| db $00,$04,$0A,$00,$05,$00,$00,$90
+|85D5FF| db $00,$00,$00,$00,$00,$00,$11,$00
+|85D607| db $00,$00,$00,$00,$00,$90,$00,$00
+|85D60F| db $00,$00,$00,$00,$10,$91,$12,$00
+|85D617| db $00,$00,$92,$92,$92,$91,$00,$00
+|85D61F| db $02,$0B,$00,$05,$00,$00,$00,$00
+|85D627| db $90,$00,$00,$00,$00,$00,$00,$93
+|85D62F| db $00,$00,$00,$00,$00,$00,$91,$00
+|85D637| db $00,$00,$00,$93,$00,$13,$00,$00
+|85D63F| db $11,$93,$90,$10,$91,$00,$00,$04
+|85D647| db $0B,$00,$04,$00,$00,$00,$92,$00
+|85D64F| db $00,$00,$00,$00,$00,$95,$00,$00
+|85D657| db $00,$00,$00,$00,$91,$12,$00,$00
+|85D65F| db $00,$11,$91,$95,$15,$92,$00,$03
+|85D667| db $0B,$00,$05,$00,$00,$00,$00,$90
+|85D66F| db $00,$00,$00,$00,$00,$00,$90,$00
+|85D677| db $00,$00,$00,$00,$00,$11,$00,$00
+|85D67F| db $00,$00,$91,$00,$90,$00,$00,$00
+|85D687| db $00,$91,$00,$10,$00,$00,$04,$0C
+|85D68F| db $00,$04,$00,$00,$11,$00,$00,$00
+|85D697| db $00,$00,$00,$00,$00,$00,$00,$00
+|85D69F| db $00,$00,$91,$00,$00,$00,$00,$00
+|85D6A7| db $00,$91,$00,$00,$00,$00,$03,$0A
+|85D6AF| db $00,$02,$00,$00,$12,$00,$00,$00
+|85D6B7| db $00,$00,$00,$00,$92,$92,$00,$00
+|85D6BF| db $03,$0C,$00,$05,$00,$00,$90,$00
+|85D6C7| db $00,$00,$00,$00,$00,$13,$10,$90
+|85D6CF| db $00,$00,$00,$00,$91,$93,$93,$00
+|85D6D7| db $00,$00,$00,$12,$91,$11,$00,$00
+|85D6DF| db $00,$00,$00,$92,$92,$00,$00,$03
+|85D6E7| db $0C,$00,$06,$00,$00,$12,$00,$00
+|85D6EF| db $00,$00,$00,$00,$91,$00,$00,$00
+|85D6F7| db $00,$00,$00,$92,$00,$00,$00,$00
+|85D6FF| db $00,$00,$92,$91,$00,$00,$00,$00
+|85D707| db $00,$92,$93,$11,$00,$00,$00,$00
+|85D70F| db $00,$93,$13,$00,$00,$03,$0C,$00
+|85D717| db $05,$00,$00,$00,$92,$00,$00,$00
+|85D71F| db $00,$00,$00,$90,$00,$00,$00,$00
+|85D727| db $00,$00,$90,$00,$00,$00,$00,$00
+|85D72F| db $00,$00,$00,$00,$00,$00,$00,$92
+|85D737| db $12,$10,$00,$00,$04,$0B,$00,$03
+|85D73F| db $00,$94,$00,$00,$00,$00,$00,$00
+|85D747| db $93,$00,$94,$00,$00,$00,$00,$93
+|85D74F| db $00,$13,$14,$00,$00,$03,$0C,$38
+|85D757| db $03,$00,$00,$00,$00,$00,$00,$00
+|85D75F| db $00,$10,$92,$91,$12,$00,$00,$00
+|85D767| db $92,$90,$90,$91,$11,$00,$04,$0A
+|85D76F| db $00,$04,$00,$00,$10,$00,$00,$00
+|85D777| db $00,$00,$00,$91,$00,$00,$00,$00
+|85D77F| db $00,$00,$91,$00,$00,$00,$00,$00
+|85D787| db $11,$90,$90,$00,$00,$00,$02,$0B
+|85D78F| db $00,$05,$00,$00,$11,$00,$00,$00
+|85D797| db $00,$00,$00,$93,$00,$00,$00,$00
+|85D79F| db $00,$00,$94,$00,$00,$00,$00,$00
+|85D7A7| db $00,$94,$00,$93,$00,$00,$00,$13
+|85D7AF| db $91,$00,$91,$14,$00,$04,$0C,$38
+|85D7B7| db $02,$00,$12,$00,$00,$92,$92,$00
+|85D7BF| db $00,$11,$00,$00,$91,$91,$00,$01
+|85D7C7| db $0C,$00,$03,$00,$91,$00,$00,$00
+|85D7CF| db $00,$00,$00,$91,$00,$00,$00,$11
+|85D7D7| db $00,$00,$13,$00,$00,$93,$93,$00
+|85D7DF| db $01,$0C,$00,$03,$00,$90,$00,$00
+|85D7E7| db $00,$00,$00,$00,$11,$00,$00,$00
+|85D7EF| db $00,$00,$90,$10,$91,$91,$00,$91
+|85D7F7| db $00,$01,$0B,$00,$04,$00,$91,$00
+|85D7FF| db $00,$00,$00,$00,$00,$91,$00,$00
+|85D807| db $00,$00,$00,$00,$93,$00,$00,$00
+|85D80F| db $11,$00,$00,$93,$00,$00,$00,$13
+|85D817| db $00,$01,$0C,$00,$04,$00,$00,$12
+|85D81F| db $00,$00,$00,$00,$00,$93,$93,$92
+|85D827| db $11,$00,$00,$00,$13,$92,$90,$10
+|85D82F| db $00,$00,$00,$92,$90,$91,$91,$00
+|85D837| db $00,$02,$09,$00,$08,$00,$00,$10
+|85D83F| db $00,$00,$00,$00,$00,$00,$13,$00
+|85D847| db $00,$00,$00,$00,$00,$12,$00,$00
+|85D84F| db $00,$00,$00,$00,$11,$00,$00,$00
+|85D857| db $00,$00,$90,$90,$90,$00,$00,$00
+|85D85F| db $00,$93,$93,$93,$00,$00,$00,$00
+|85D867| db $92,$92,$92,$00,$00,$00,$00,$91
+|85D86F| db $91,$91,$00,$00,$00,$02,$08,$00
+|85D877| db $03,$00,$11,$00,$00,$00,$00,$00
+|85D87F| db $00,$00,$92,$00,$00,$00,$00,$91
+|85D887| db $91,$91,$92,$12,$00,$00,$02,$0B
+|85D88F| db $00,$04,$00,$00,$00,$00,$00,$12
+|85D897| db $00,$00,$00,$00,$00,$10,$92,$00
+|85D89F| db $00,$00,$00,$00,$91,$00,$00,$91
+|85D8A7| db $00,$11,$90,$90,$92,$00,$06,$0B
+|85D8AF| db $38,$07,$00,$13,$00,$00,$00,$00
+|85D8B7| db $00,$00,$10,$00,$00,$00,$00,$00
+|85D8BF| db $00,$92,$00,$00,$00,$00,$00,$00
+|85D8C7| db $11,$00,$00,$00,$00,$00,$00,$90
+|85D8CF| db $00,$00,$00,$00,$00,$93,$93,$93
+|85D8D7| db $92,$91,$90,$00,$90,$90,$90,$12
+|85D8DF| db $91,$10,$00,$01,$0A,$00,$02,$94
+|85D8E7| db $94,$00,$00,$00,$12,$00,$92,$92
+|85D8EF| db $92,$92,$00,$00,$00,$06,$0C,$38
+|85D8F7| db $02,$93,$93,$00,$00,$10,$93,$00
+|85D8FF| db $90,$90,$00,$90,$90,$93,$00,$04
+|85D907| db $0B,$00,$03,$00,$11,$00,$12,$00
+|85D90F| db $00,$00,$93,$93,$93,$93,$00,$13
+|85D917| db $00,$91,$91,$92,$92,$00,$00,$00
+|85D91F| db $06,$0C,$38,$06,$00,$00,$00,$00
+|85D927| db $13,$00,$00,$00,$00,$00,$00,$00
+|85D92F| db $00,$00,$00,$90,$90,$90,$93,$00
+|85D937| db $00,$00,$91,$91,$93,$91,$00,$00
+|85D93F| db $00,$92,$93,$92,$92,$00,$00,$00
+|85D947| db $93,$12,$11,$10,$00,$00,$05,$08
+|85D94F| db $00,$05,$00,$00,$00,$11,$00,$00
+|85D957| db $00,$00,$00,$00,$91,$00,$00,$00
+|85D95F| db $00,$00,$91,$92,$00,$00,$00,$00
+|85D967| db $91,$10,$92,$00,$00,$00,$91,$90
+|85D96F| db $12,$90,$00,$00,$00,$05,$0C,$38
+|85D977| db $06,$00,$00,$00,$90,$00,$00,$00
+|85D97F| db $00,$00,$00,$10,$00,$00,$00,$00
+|85D987| db $00,$00,$11,$00,$00,$00,$00,$00
+|85D98F| db $00,$90,$00,$00,$00,$00,$91,$00
+|85D997| db $90,$00,$00,$00,$00,$91,$00,$90
+|85D99F| db $00,$00,$00,$03,$0C,$00,$04,$00
+|85D9A7| db $00,$93,$00,$00,$00,$00,$00,$00
+|85D9AF| db $93,$00,$00,$00,$00,$00,$00,$93
+|85D9B7| db $00,$00,$00,$00,$92,$92,$93,$00
+|85D9BF| db $13,$00,$00,$04,$0C,$38,$05,$00
+|85D9C7| db $00,$00,$00,$00,$00,$00,$00,$00
+|85D9CF| db $90,$91,$10,$00,$00,$00,$00,$90
+|85D9D7| db $91,$93,$00,$00,$00,$00,$90,$91
+|85D9DF| db $93,$00,$00,$11,$13,$90,$91,$93
+|85D9E7| db $00,$00,$04,$08,$00,$06,$00,$00
+|85D9EF| db $13,$00,$00,$00,$00,$00,$00,$93
+|85D9F7| db $00,$00,$00,$00,$00,$00,$00,$00
+|85D9FF| db $00,$00,$00,$00,$00,$93,$00,$00
+|85DA07| db $00,$00,$00,$00,$93,$94,$00,$00
+|85DA0F| db $00,$00,$00,$93,$94,$00,$00,$00
+|85DA17| db $03,$09,$00,$02,$00,$92,$00,$12
+|85DA1F| db $11,$00,$00,$00,$91,$91,$91,$92
+|85DA27| db $00,$00,$03,$0B,$38,$04,$00,$00
+|85DA2F| db $94,$11,$00,$00,$00,$00,$93,$13
+|85DA37| db $00,$00,$00,$00,$12,$14,$91,$91
+|85DA3F| db $00,$00,$00,$94,$92,$92,$93,$00
+|85DA47| db $00,$00,$04,$0A,$00,$02,$00,$00
+|85DA4F| db $12,$91,$00,$00,$00,$00,$92,$91
+|85DA57| db $92,$92,$11,$00,$05,$0B,$00,$03
+|85DA5F| db $00,$00,$00,$00,$12,$00,$00,$00
+|85DA67| db $00,$00,$10,$00,$00,$00,$00,$90
+|85DA6F| db $90,$92,$92,$00,$00,$05,$0B,$00
+|85DA77| db $04,$00,$00,$11,$00,$00,$00,$00
+|85DA7F| db $00,$92,$92,$00,$12,$00,$00,$00
+|85DA87| db $90,$91,$00,$90,$00,$00,$00,$10
+|85DA8F| db $91,$00,$00,$00,$00,$05,$0C,$38
+|85DA97| db $04,$00,$00,$00,$93,$00,$00,$00
+|85DA9F| db $00,$00,$00,$00,$00,$00,$00,$00
+|85DAA7| db $91,$91,$13,$12,$00,$00,$11,$92
+|85DAAF| db $92,$92,$93,$00,$00,$04,$0A,$38
+|85DAB7| db $0B,$00,$00,$00,$14,$00,$00,$00
+|85DABF| db $00,$00,$00,$11,$96,$00,$00,$00
+|85DAC7| db $17,$00,$00,$16,$00,$00,$90,$97
+|85DACF| db $00,$94,$17,$00,$00,$90,$91,$15
+|85DAD7| db $10,$94,$16,$00,$91,$97,$91,$97
+|85DADF| db $96,$94,$00,$10,$95,$97,$13,$90
+|85DAE7| db $15,$00,$90,$97,$92,$95,$95,$90
+|85DAEF| db $00,$95,$11,$93,$94,$94,$96,$00
+|85DAF7| db $91,$93,$10,$12,$11,$96,$00,$90
+|85DAFF| db $90,$91,$91,$92,$14,$00,$04,$04
+|85DB07| db $38,$0B,$00,$17,$00,$13,$00,$00
+|85DB0F| db $00,$00,$91,$14,$14,$95,$17,$00
+|85DB17| db $96,$11,$92,$11,$15,$10,$00,$16
+|85DB1F| db $94,$90,$90,$10,$00,$00,$94,$17
+|85DB27| db $91,$13,$94,$94,$00,$97,$91,$97
+|85DB2F| db $97,$92,$97,$00,$92,$12,$15,$94
+|85DB37| db $93,$97,$00,$95,$95,$96,$12,$95
+|85DB3F| db $93,$00,$96,$16,$92,$10,$94,$11
+|85DB47| db $00,$90,$90,$90,$91,$91,$14,$00
+|85DB4F| db $96,$91,$97,$97,$93,$93,$00,$06
+|85DB57| db $05,$38,$0B,$00,$00,$00,$92,$00
+|85DB5F| db $00,$00,$93,$00,$97,$11,$00,$00
+|85DB67| db $00,$10,$00,$10,$95,$12,$00,$00
+|85DB6F| db $00,$93,$90,$17,$91,$92,$00,$15
+|85DB77| db $97,$97,$90,$97,$14,$00,$13,$13
+|85DB7F| db $10,$14,$15,$92,$00,$12,$94,$94
+|85DB87| db $92,$12,$95,$00,$93,$90,$91,$97
+|85DB8F| db $17,$94,$00,$90,$13,$93,$90,$90
+|85DB97| db $94,$00,$92,$95,$95,$91,$12,$91
+|85DB9F| db $00,$92,$93,$93,$92,$11,$92,$00
+|85DBA7| db $01,$05,$00,$03,$00,$12,$00,$00
+|85DBAF| db $00,$00,$00,$15,$91,$00,$00,$00
+|85DBB7| db $00,$00,$91,$92,$92,$95,$95,$11
+|85DBBF| db $00,$05,$0B,$00,$02,$00,$00,$00
+|85DBC7| db $00,$10,$00,$00,$12,$90,$90,$00
+|85DBCF| db $12,$92,$00,$02,$0B,$38,$08,$00
+|85DBD7| db $00,$13,$00,$00,$00,$00,$00,$00
+|85DBDF| db $10,$00,$00,$00,$00,$00,$00,$12
+|85DBE7| db $00,$00,$00,$00,$00,$00,$00,$00
+|85DBEF| db $00,$00,$00,$00,$00,$92,$00,$00
+|85DBF7| db $00,$00,$00,$92,$90,$00,$00,$00
+|85DBFF| db $00,$00,$90,$93,$00,$14,$00,$00
+|85DC07| db $00,$93,$94,$00,$94,$00,$00,$03
+|85DC0F| db $08,$00,$02,$00,$93,$00,$00,$91
+|85DC17| db $11,$00,$00,$91,$00,$00,$93,$13
+|85DC1F| db $00,$01,$0C,$00,$03,$00,$00,$00
+|85DC27| db $00,$00,$00,$00,$00,$90,$93,$93
+|85DC2F| db $00,$00,$00,$00,$13,$90,$10,$00
+|85DC37| db $00,$00,$03,$0A,$00,$06,$00,$00
+|85DC3F| db $10,$00,$00,$00,$00,$00,$00,$93
+|85DC47| db $00,$00,$00,$00,$00,$00,$00,$00
+|85DC4F| db $00,$00,$00,$00,$00,$13,$00,$00
+|85DC57| db $00,$00,$00,$93,$90,$00,$00,$00
+|85DC5F| db $00,$00,$90,$92,$00,$92,$12,$00
+|85DC67| db $03,$09,$00,$05,$00,$00,$11,$00
+|85DC6F| db $00,$00,$00,$00,$00,$10,$00,$00
+|85DC77| db $00,$00,$00,$00,$13,$00,$00,$00
+|85DC7F| db $00,$90,$93,$12,$92,$91,$00,$00
+|85DC87| db $90,$93,$00,$92,$91,$00,$00,$03
+|85DC8F| db $0C,$00,$06,$00,$00,$00,$10,$00
+|85DC97| db $00,$00,$00,$00,$00,$11,$00,$00
+|85DC9F| db $00,$00,$00,$00,$90,$12,$00,$00
+|85DCA7| db $00,$00,$00,$91,$92,$00,$00,$00
+|85DCAF| db $00,$00,$90,$91,$00,$00,$00,$00
+|85DCB7| db $00,$90,$92,$91,$00,$03,$0C,$00
+|85DCBF| db $08,$00,$17,$00,$97,$97,$97,$00
+|85DCC7| db $00,$16,$00,$96,$96,$96,$00,$00
+|85DCCF| db $15,$00,$95,$95,$95,$00,$00,$14
+|85DCD7| db $00,$94,$94,$94,$00,$00,$12,$00
+|85DCDF| db $92,$92,$92,$00,$00,$13,$00,$93
+|85DCE7| db $93,$93,$00,$00,$11,$00,$91,$91
+|85DCEF| db $91,$00,$00,$10,$00,$90,$90,$90
+|85DCF7| db $00,$01,$0C,$00
 
 ;===================================================================================================
 ; FREE ROM
@@ -6275,481 +6279,481 @@ padbyte $FF : pad $85F000
 ;===================================================================================================
 
 ROUTINE_85F000:
-#_85F000: PHP
-#_85F001: PHB
-#_85F002: PHK
-#_85F003: PLB
-#_85F004: REP #$30
-#_85F006: STZ.w $0683
-#_85F009: STZ.w $0685
-#_85F00C: SEP #$30
-#_85F00E: STZ.w $068C
-#_85F011: STZ.w $0680
-#_85F014: STZ.w $068A
-#_85F017: STZ.w $0688
-#_85F01A: LDA.b #$FF
-#_85F01C: STA.w $0687
-#_85F01F: LDA.w $0693
-#_85F022: BNE CODE_85F05A
-#_85F024: LDA.w $0695
-#_85F027: BNE CODE_85F05F
-#_85F029: LDA.w $1B85
-#_85F02C: ASL A
-#_85F02D: TAX
-#_85F02E: JSR.w (PTR16_85F052,X)
+|85F000| PHP
+|85F001| PHB
+|85F002| PHK
+|85F003| PLB
+|85F004| REP #$30
+|85F006| STZ.w $0683
+|85F009| STZ.w $0685
+|85F00C| SEP #$30
+|85F00E| STZ.w $068C
+|85F011| STZ.w $0680
+|85F014| STZ.w $068A
+|85F017| STZ.w $0688
+|85F01A| LDA.b #$FF
+|85F01C| STA.w $0687
+|85F01F| LDA.w $0693
+|85F022| BNE CODE_85F05A
+|85F024| LDA.w $0695
+|85F027| BNE CODE_85F05F
+|85F029| LDA.w $1B85
+|85F02C| ASL A
+|85F02D| TAX
+|85F02E| JSR.w (PTR16_85F052,X)
 
 CODE_85F031:
-#_85F031: SEP #$30
-#_85F033: LDA.w $068F
-#_85F036: BEQ CODE_85F03D
-#_85F038: LDA.w $0699
-#_85F03B: BNE CODE_85F04F
+|85F031| SEP #$30
+|85F033| LDA.w $068F
+|85F036| BEQ CODE_85F03D
+|85F038| LDA.w $0699
+|85F03B| BNE CODE_85F04F
 
 CODE_85F03D:
-#_85F03D: STZ.w $0812
-#_85F040: STZ.w $0813
-#_85F043: STZ.w $0814
-#_85F046: STZ.w $0815
-#_85F049: STZ.w $0816
-#_85F04C: STZ.w $0817
+|85F03D| STZ.w $0812
+|85F040| STZ.w $0813
+|85F043| STZ.w $0814
+|85F046| STZ.w $0815
+|85F049| STZ.w $0816
+|85F04C| STZ.w $0817
 
 CODE_85F04F:
-#_85F04F: PLB
-#_85F050: PLP
-#_85F051: RTL
+|85F04F| PLB
+|85F050| PLP
+|85F051| RTL
 
 PTR16_85F052:
-#_85F052: dw ROUTINE_85F064
-#_85F054: dw ROUTINE_85F0EA
-#_85F056: dw ROUTINE_85F064
-#_85F058: dw ROUTINE_85F159
+|85F052| dw ROUTINE_85F064
+|85F054| dw ROUTINE_85F0EA
+|85F056| dw ROUTINE_85F064
+|85F058| dw ROUTINE_85F159
 
 CODE_85F05A:
-#_85F05A: JSR ROUTINE_85F20A
-#_85F05D: BRA CODE_85F031
+|85F05A| JSR ROUTINE_85F20A
+|85F05D| BRA CODE_85F031
 
 CODE_85F05F:
-#_85F05F: JSR ROUTINE_85F1ED
-#_85F062: BRA CODE_85F031
+|85F05F| JSR ROUTINE_85F1ED
+|85F062| BRA CODE_85F031
 
 ;===================================================================================================
 
 ROUTINE_85F064:
-#_85F064: REP #$30
-#_85F066: LDA.w $0699
-#_85F069: CMP.w #$007F
-#_85F06C: BCS CODE_85F0A5
-#_85F06E: ASL A
-#_85F06F: TAX
-#_85F070: LDA.l RoundProperties,X
-#_85F074: STA.b $12
-#_85F076: SEP #$30
-#_85F078: LDA.l $700065
-#_85F07C: AND.b #$01
-#_85F07E: TAY
-#_85F07F: LDA.b ($12),Y
-#_85F081: STA.w $0683
-#_85F084: LDY.b #$02
-#_85F086: LDA.b ($12),Y
-#_85F088: STA.w $0682
-#_85F08B: INY
-#_85F08C: LDA.b ($12),Y
-#_85F08E: STA.w $0680
-#_85F091: INY
-#_85F092: LDA.b ($12),Y
-#_85F094: STA.w $0688
-#_85F097: INY
-#_85F098: LDA.b ($12),Y
-#_85F09A: STA.w $0687
-#_85F09D: INY
-#_85F09E: LDA.b ($12),Y
-#_85F0A0: STA.w $068A
-#_85F0A3: BRA CODE_85F0DE
+|85F064| REP #$30
+|85F066| LDA.w $0699
+|85F069| CMP.w #$007F
+|85F06C| BCS CODE_85F0A5
+|85F06E| ASL A
+|85F06F| TAX
+|85F070| LDA.l RoundProperties,X
+|85F074| STA.b $12
+|85F076| SEP #$30
+|85F078| LDA.l $700065
+|85F07C| AND.b #$01
+|85F07E| TAY
+|85F07F| LDA.b ($12),Y
+|85F081| STA.w $0683
+|85F084| LDY.b #$02
+|85F086| LDA.b ($12),Y
+|85F088| STA.w $0682
+|85F08B| INY
+|85F08C| LDA.b ($12),Y
+|85F08E| STA.w $0680
+|85F091| INY
+|85F092| LDA.b ($12),Y
+|85F094| STA.w $0688
+|85F097| INY
+|85F098| LDA.b ($12),Y
+|85F09A| STA.w $0687
+|85F09D| INY
+|85F09E| LDA.b ($12),Y
+|85F0A0| STA.w $068A
+|85F0A3| BRA CODE_85F0DE
 
 CODE_85F0A5:
-#_85F0A5: AND.w #$001F
-#_85F0A8: CLC
-#_85F0A9: ADC.w #$0060
-#_85F0AC: STA.b $14
-#_85F0AE: ASL A
-#_85F0AF: TAX
-#_85F0B0: LDA.l RoundProperties,X
-#_85F0B4: STA.b $12
-#_85F0B6: SEP #$30
-#_85F0B8: LDA.l $700065
-#_85F0BC: AND.b #$01
-#_85F0BE: TAY
-#_85F0BF: LDA.b ($12),Y
-#_85F0C1: STA.w $0683
-#_85F0C4: LDA.b $14
-#_85F0C6: AND.b #$07
-#_85F0C8: TAY
-#_85F0C9: LDA.w UNREACH_85F0E2,Y
-#_85F0CC: STA.w $0682
-#_85F0CF: LDA.b #$FF
-#_85F0D1: STA.w $0680
-#_85F0D4: LDA.b #$03
-#_85F0D6: STA.w $0687
-#_85F0D9: LDA.b #$1E
-#_85F0DB: STA.w $068A
+|85F0A5| AND.w #$001F
+|85F0A8| CLC
+|85F0A9| ADC.w #$0060
+|85F0AC| STA.b $14
+|85F0AE| ASL A
+|85F0AF| TAX
+|85F0B0| LDA.l RoundProperties,X
+|85F0B4| STA.b $12
+|85F0B6| SEP #$30
+|85F0B8| LDA.l $700065
+|85F0BC| AND.b #$01
+|85F0BE| TAY
+|85F0BF| LDA.b ($12),Y
+|85F0C1| STA.w $0683
+|85F0C4| LDA.b $14
+|85F0C6| AND.b #$07
+|85F0C8| TAY
+|85F0C9| LDA.w UNREACH_85F0E2,Y
+|85F0CC| STA.w $0682
+|85F0CF| LDA.b #$FF
+|85F0D1| STA.w $0680
+|85F0D4| LDA.b #$03
+|85F0D6| STA.w $0687
+|85F0D9| LDA.b #$1E
+|85F0DB| STA.w $068A
 
 CODE_85F0DE:
-#_85F0DE: JSR ROUTINE_85F252
-#_85F0E1: RTS
+|85F0DE| JSR ROUTINE_85F252
+|85F0E1| RTS
 
 UNREACH_85F0E2:
-#_85F0E2: db $01,$12,$20,$01,$12,$20,$01,$12
+|85F0E2| db $01,$12,$20,$01,$12,$20,$01,$12
 
 ;===================================================================================================
 
 ROUTINE_85F0EA:
-#_85F0EA: REP #$30
-#_85F0EC: LDA.l $700072
-#_85F0F0: STA.b $14
-#_85F0F2: ASL A
-#_85F0F3: TAX
-#_85F0F4: LDA.w $0699
-#_85F0F7: ADC.l UNREACH_85F151,X
-#_85F0FB: ASL A
-#_85F0FC: TAX
-#_85F0FD: LDA.l $700070
-#_85F101: CMP.w #$0001
-#_85F104: BEQ CODE_85F111
-#_85F106: CMP.w #$0002
-#_85F109: BEQ CODE_85F117
-#_85F10B: LDA.l UNREACH_85F718,X
-#_85F10F: BRA CODE_85F11B
+|85F0EA| REP #$30
+|85F0EC| LDA.l $700072
+|85F0F0| STA.b $14
+|85F0F2| ASL A
+|85F0F3| TAX
+|85F0F4| LDA.w $0699
+|85F0F7| ADC.l UNREACH_85F151,X
+|85F0FB| ASL A
+|85F0FC| TAX
+|85F0FD| LDA.l $700070
+|85F101| CMP.w #$0001
+|85F104| BEQ CODE_85F111
+|85F106| CMP.w #$0002
+|85F109| BEQ CODE_85F117
+|85F10B| LDA.l UNREACH_85F718,X
+|85F10F| BRA CODE_85F11B
 
 CODE_85F111:
-#_85F111: LDA.l UNREACH_85F734,X
-#_85F115: BRA CODE_85F11B
+|85F111| LDA.l UNREACH_85F734,X
+|85F115| BRA CODE_85F11B
 
 CODE_85F117:
-#_85F117: LDA.l UNREACH_85F750,X
+|85F117| LDA.l UNREACH_85F750,X
 
 CODE_85F11B:
-#_85F11B: STA.b $12
-#_85F11D: SEP #$30
-#_85F11F: STZ.w $138C
-#_85F122: LDY.b #$00
-#_85F124: LDA.b ($12),Y
-#_85F126: STA.w $0683
-#_85F129: INY
-#_85F12A: LDA.b ($12),Y
-#_85F12C: STA.w $0682
-#_85F12F: INY
-#_85F130: LDA.b ($12),Y
-#_85F132: STA.w $0680
-#_85F135: INY
-#_85F136: LDA.b ($12),Y
-#_85F138: STA.w $0687
-#_85F13B: LDX.b $14
-#_85F13D: LDA.w $0699
-#_85F140: CMP.l UNREACH_85F14D,X
-#_85F144: BNE CODE_85F149
-#_85F146: STA.w $138C
+|85F11B| STA.b $12
+|85F11D| SEP #$30
+|85F11F| STZ.w $138C
+|85F122| LDY.b #$00
+|85F124| LDA.b ($12),Y
+|85F126| STA.w $0683
+|85F129| INY
+|85F12A| LDA.b ($12),Y
+|85F12C| STA.w $0682
+|85F12F| INY
+|85F130| LDA.b ($12),Y
+|85F132| STA.w $0680
+|85F135| INY
+|85F136| LDA.b ($12),Y
+|85F138| STA.w $0687
+|85F13B| LDX.b $14
+|85F13D| LDA.w $0699
+|85F140| CMP.l UNREACH_85F14D,X
+|85F144| BNE CODE_85F149
+|85F146| STA.w $138C
 
 CODE_85F149:
-#_85F149: JSR ROUTINE_85F252
-#_85F14C: RTS
+|85F149| JSR ROUTINE_85F252
+|85F14C| RTS
 
 UNREACH_85F14D:
-#_85F14D: db $01,$02,$03,$04
+|85F14D| db $01,$02,$03,$04
 
 UNREACH_85F151:
-#_85F151: db $00,$00,$02,$00,$05,$00,$09,$00
+|85F151| db $00,$00,$02,$00,$05,$00,$09,$00
 
 ;===================================================================================================
 
 ROUTINE_85F159:
-#_85F159: SEP #$30
-#_85F15B: LDA.w $1B89
-#_85F15E: ASL A
-#_85F15F: TAX
-#_85F160: REP #$20
-#_85F162: LDA.w $1391,X
-#_85F165: STA.w $0683
-#_85F168: LDA.w $139B,X
-#_85F16B: STA.w $0685
-#_85F16E: SEP #$20
-#_85F170: LDA.w $0691
-#_85F173: BMI CODE_85F198
-#_85F175: LDA.w $1367
-#_85F178: ASL A
-#_85F179: ASL A
-#_85F17A: ASL A
-#_85F17B: ASL A
-#_85F17C: ORA.w $1369
-#_85F17F: STA.w $0682
-#_85F182: LDY.w $136B
-#_85F185: LDA.w UNREACH_85F814,Y
-#_85F188: STA.w $0680
-#_85F18B: LDY.w $136D
-#_85F18E: LDA.w UNREACH_85F814,Y
-#_85F191: STA.w $0681
-#_85F194: JSR ROUTINE_85F252
-#_85F197: RTS
+|85F159| SEP #$30
+|85F15B| LDA.w $1B89
+|85F15E| ASL A
+|85F15F| TAX
+|85F160| REP #$20
+|85F162| LDA.w $1391,X
+|85F165| STA.w $0683
+|85F168| LDA.w $139B,X
+|85F16B| STA.w $0685
+|85F16E| SEP #$20
+|85F170| LDA.w $0691
+|85F173| BMI CODE_85F198
+|85F175| LDA.w $1367
+|85F178| ASL A
+|85F179| ASL A
+|85F17A| ASL A
+|85F17B| ASL A
+|85F17C| ORA.w $1369
+|85F17F| STA.w $0682
+|85F182| LDY.w $136B
+|85F185| LDA.w UNREACH_85F814,Y
+|85F188| STA.w $0680
+|85F18B| LDY.w $136D
+|85F18E| LDA.w UNREACH_85F814,Y
+|85F191| STA.w $0681
+|85F194| JSR ROUTINE_85F252
+|85F197| RTS
 
 CODE_85F198:
-#_85F198: LDA.w $1373
-#_85F19B: ASL A
-#_85F19C: ADC.w $1373
-#_85F19F: ASL A
-#_85F1A0: TAY
-#_85F1A1: LDA.w UNREACH_85F81E,Y
-#_85F1A4: LDX.w $1377
-#_85F1A7: BEQ CODE_85F1AC
-#_85F1A9: LDA.w $1379
+|85F198| LDA.w $1373
+|85F19B| ASL A
+|85F19C| ADC.w $1373
+|85F19F| ASL A
+|85F1A0| TAY
+|85F1A1| LDA.w SomethingVSCOM+0,Y
+|85F1A4| LDX.w $1377
+|85F1A7| BEQ CODE_85F1AC
+|85F1A9| LDA.w $1379
 
 CODE_85F1AC:
-#_85F1AC: STA.w $0682
-#_85F1AF: LDA.w UNREACH_85F81F,Y
-#_85F1B2: STA.w $0680
-#_85F1B5: LDA.w UNREACH_85F820,Y
-#_85F1B8: STA.w $137A
-#_85F1BB: JSR ROUTINE_85F252
-#_85F1BE: RTS
+|85F1AC| STA.w $0682
+|85F1AF| LDA.w SomethingVSCOM+1,Y
+|85F1B2| STA.w $0680
+|85F1B5| LDA.w SomethingVSCOM+2,Y
+|85F1B8| STA.w $137A
+|85F1BB| JSR ROUTINE_85F252
+|85F1BE| RTS
 
 ;===================================================================================================
 
 ROUTINE_85F1BF:
-#_85F1BF: PHP
-#_85F1C0: PHB
-#_85F1C1: PHK
-#_85F1C2: PLB
-#_85F1C3: SEP #$30
-#_85F1C5: LDA.w $1373
-#_85F1C8: ASL A
-#_85F1C9: ADC.w $1373
-#_85F1CC: ASL A
-#_85F1CD: TAY
-#_85F1CE: REP #$20
-#_85F1D0: LDA.w UNREACH_85F821,Y
-#_85F1D3: AND.w #$00FF
-#_85F1D6: STA.w $136F
-#_85F1D9: LDA.w UNREACH_85F822,Y
-#_85F1DC: AND.w #$00FF
-#_85F1DF: STA.w $1371
-#_85F1E2: SEP #$20
-#_85F1E4: LDA.w UNREACH_85F823,Y
-#_85F1E7: STA.w $1379
-#_85F1EA: PLB
-#_85F1EB: PLP
-#_85F1EC: RTL
+|85F1BF| PHP
+|85F1C0| PHB
+|85F1C1| PHK
+|85F1C2| PLB
+|85F1C3| SEP #$30
+|85F1C5| LDA.w $1373
+|85F1C8| ASL A
+|85F1C9| ADC.w $1373
+|85F1CC| ASL A
+|85F1CD| TAY
+|85F1CE| REP #$20
+|85F1D0| LDA.w SomethingVSCOM+3,Y
+|85F1D3| AND.w #$00FF
+|85F1D6| STA.w $136F
+|85F1D9| LDA.w SomethingVSCOM+4,Y
+|85F1DC| AND.w #$00FF
+|85F1DF| STA.w $1371
+|85F1E2| SEP #$20
+|85F1E4| LDA.w SomethingVSCOM+5,Y
+|85F1E7| STA.w $1379
+|85F1EA| PLB
+|85F1EB| PLP
+|85F1EC| RTL
 
 ;===================================================================================================
 
 ROUTINE_85F1ED:
-#_85F1ED: SEP #$30
-#_85F1EF: LDA.b #$01
-#_85F1F1: STA.w $0682
-#_85F1F4: JSR ROUTINE_85F252
-#_85F1F7: RTS
+|85F1ED| SEP #$30
+|85F1EF| LDA.b #$01
+|85F1F1| STA.w $0682
+|85F1F4| JSR ROUTINE_85F252
+|85F1F7| RTS
 
 UNREACH_85F1F8:
-#_85F1F8: db $06,$04,$04,$04,$05,$04,$04,$05
-#_85F200: db $0B,$00,$07,$0C,$11,$16,$1C,$21
-#_85F208: db $26,$2C
+|85F1F8| db $06,$04,$04,$04,$05,$04,$04,$05
+|85F200| db $0B,$00,$07,$0C,$11,$16,$1C,$21
+|85F208| db $26,$2C
 
 ;===================================================================================================
 
 ROUTINE_85F20A:
-#_85F20A: REP #$30
-#_85F20C: LDA.l $70006A
-#_85F210: ASL A
-#_85F211: TAX
-#_85F212: LDA.l POINTERS_85D277,X
-#_85F216: STA.b $12
-#_85F218: SEP #$30
-#_85F21A: STZ.w $13BD
-#_85F21D: STZ.w $13BE
-#_85F220: LDY.b #$0F
+|85F20A| REP #$30
+|85F20C| LDA.l $70006A
+|85F210| ASL A
+|85F211| TAX
+|85F212| LDA.l POINTERS_85D277,X
+|85F216| STA.b $12
+|85F218| SEP #$30
+|85F21A| STZ.w $13BD
+|85F21D| STZ.w $13BE
+|85F220| LDY.b #$0F
 
 CODE_85F222:
-#_85F222: LDA.b ($12),Y
-#_85F224: STA.w $13BF,Y
-#_85F227: DEY
-#_85F228: BPL CODE_85F222
-#_85F22A: REP #$20
-#_85F22C: LDA.l UNREACH_85F88A,X
-#_85F230: STA.b $12
-#_85F232: SEP #$30
-#_85F234: LDY.b #$00
-#_85F236: LDA.b ($12),Y
-#_85F238: STA.w $0683
-#_85F23B: STA.w $0685
-#_85F23E: INY
-#_85F23F: LDA.b ($12),Y
-#_85F241: STA.w $0682
-#_85F244: LDA.l UNREACH_85F89A
-#_85F248: STA.w $0680
-#_85F24B: STA.w $0681
-#_85F24E: JSR ROUTINE_85F252
-#_85F251: RTS
+|85F222| LDA.b ($12),Y
+|85F224| STA.w $13BF,Y
+|85F227| DEY
+|85F228| BPL CODE_85F222
+|85F22A| REP #$20
+|85F22C| LDA.l UNREACH_85F88A,X
+|85F230| STA.b $12
+|85F232| SEP #$30
+|85F234| LDY.b #$00
+|85F236| LDA.b ($12),Y
+|85F238| STA.w $0683
+|85F23B| STA.w $0685
+|85F23E| INY
+|85F23F| LDA.b ($12),Y
+|85F241| STA.w $0682
+|85F244| LDA.l UNREACH_85F89A
+|85F248| STA.w $0680
+|85F24B| STA.w $0681
+|85F24E| JSR ROUTINE_85F252
+|85F251| RTS
 
 ;===================================================================================================
 
 ROUTINE_85F252:
-#_85F252: SEP #$30
-#_85F254: LDA.w $0682
-#_85F257: LSR A
-#_85F258: LSR A
-#_85F259: LSR A
-#_85F25A: LSR A
-#_85F25B: STA.w $12E7
-#_85F25E: TAY
-#_85F25F: LDA.w UNREACH_85F281,Y
-#_85F262: STA.w $12EB
-#_85F265: LDA.w UNREACH_85F288,Y
-#_85F268: STA.w $12EF
-#_85F26B: LDA.w $0682
-#_85F26E: AND.b #$0F
-#_85F270: STA.w $12E9
-#_85F273: TAY
-#_85F274: LDA.w UNREACH_85F281,Y
-#_85F277: STA.w $12ED
-#_85F27A: LDA.w UNREACH_85F288,Y
-#_85F27D: STA.w $12F0
-#_85F280: RTS
+|85F252| SEP #$30
+|85F254| LDA.w $0682
+|85F257| LSR A
+|85F258| LSR A
+|85F259| LSR A
+|85F25A| LSR A
+|85F25B| STA.w $12E7
+|85F25E| TAY
+|85F25F| LDA.w UNREACH_85F281,Y
+|85F262| STA.w $12EB
+|85F265| LDA.w UNREACH_85F288,Y
+|85F268| STA.w $12EF
+|85F26B| LDA.w $0682
+|85F26E| AND.b #$0F
+|85F270| STA.w $12E9
+|85F273| TAY
+|85F274| LDA.w UNREACH_85F281,Y
+|85F277| STA.w $12ED
+|85F27A| LDA.w UNREACH_85F288,Y
+|85F27D| STA.w $12F0
+|85F280| RTS
 
 UNREACH_85F281:
-#_85F281: db $00,$00,$00,$01,$01,$03,$02
+|85F281| db $00,$00,$00,$01,$01,$03,$02
 
 UNREACH_85F288:
-#_85F288: db $F0,$F0,$F0,$C0,$C0,$F0,$F0
+|85F288| db $F0,$F0,$F0,$C0,$C0,$F0,$F0
 
 ;===================================================================================================
 
 RoundProperties:
-#_85F28F: dw data85F391
-#_85F291: dw data85F398
-#_85F293: dw data85F39F
-#_85F295: dw data85F3A6
-#_85F297: dw data85F3AD
-#_85F299: dw data85F3B4
-#_85F29B: dw data85F3BB
-#_85F29D: dw data85F3C2
-#_85F29F: dw data85F3C9
-#_85F2A1: dw data85F3D0
-#_85F2A3: dw data85F3D7
-#_85F2A5: dw data85F3DE
-#_85F2A7: dw data85F3E5
-#_85F2A9: dw data85F3EC
-#_85F2AB: dw data85F3F3
-#_85F2AD: dw data85F3FA
-#_85F2AF: dw data85F401
-#_85F2B1: dw data85F408
-#_85F2B3: dw data85F40F
-#_85F2B5: dw data85F416
-#_85F2B7: dw data85F41D
-#_85F2B9: dw data85F424
-#_85F2BB: dw data85F42B
-#_85F2BD: dw data85F432
-#_85F2BF: dw data85F439
-#_85F2C1: dw data85F440
-#_85F2C3: dw data85F447
-#_85F2C5: dw data85F44E
-#_85F2C7: dw data85F455
-#_85F2C9: dw data85F45C
-#_85F2CB: dw data85F463
-#_85F2CD: dw data85F46A
-#_85F2CF: dw data85F471
-#_85F2D1: dw data85F478
-#_85F2D3: dw data85F47F
-#_85F2D5: dw data85F486
-#_85F2D7: dw data85F48D
-#_85F2D9: dw data85F494
-#_85F2DB: dw data85F49B
-#_85F2DD: dw data85F4A2
-#_85F2DF: dw data85F4A9
-#_85F2E1: dw data85F4B0
-#_85F2E3: dw data85F4B7
-#_85F2E5: dw data85F4BE
-#_85F2E7: dw data85F4C5
-#_85F2E9: dw data85F4CC
-#_85F2EB: dw data85F4D3
-#_85F2ED: dw data85F4DA
-#_85F2EF: dw data85F4E1
-#_85F2F1: dw data85F4E8
-#_85F2F3: dw data85F4EF
-#_85F2F5: dw data85F4F6
-#_85F2F7: dw data85F4FD
-#_85F2F9: dw data85F504
-#_85F2FB: dw data85F50B
-#_85F2FD: dw data85F512
-#_85F2FF: dw data85F519
-#_85F301: dw data85F520
-#_85F303: dw data85F527
-#_85F305: dw data85F52E
-#_85F307: dw data85F535
-#_85F309: dw data85F53C
-#_85F30B: dw data85F543
-#_85F30D: dw data85F54A
-#_85F30F: dw data85F551
-#_85F311: dw data85F558
-#_85F313: dw data85F55F
-#_85F315: dw data85F566
-#_85F317: dw data85F56D
-#_85F319: dw data85F574
-#_85F31B: dw data85F57B
-#_85F31D: dw data85F582
-#_85F31F: dw data85F589
-#_85F321: dw data85F590
-#_85F323: dw data85F597
-#_85F325: dw data85F59E
-#_85F327: dw data85F5A5
-#_85F329: dw data85F5AC
-#_85F32B: dw data85F5B3
-#_85F32D: dw data85F5BA
-#_85F32F: dw data85F5C1
-#_85F331: dw data85F5C8
-#_85F333: dw data85F5CF
-#_85F335: dw data85F5D6
-#_85F337: dw data85F5DD
-#_85F339: dw data85F5E4
-#_85F33B: dw data85F5EB
-#_85F33D: dw data85F5F2
-#_85F33F: dw data85F5F9
-#_85F341: dw data85F600
-#_85F343: dw data85F607
-#_85F345: dw data85F60E
-#_85F347: dw data85F615
-#_85F349: dw data85F61C
-#_85F34B: dw data85F623
-#_85F34D: dw data85F62A
-#_85F34F: dw data85F631
-#_85F351: dw data85F638
-#_85F353: dw data85F63F
-#_85F355: dw data85F646
-#_85F357: dw data85F64D
-#_85F359: dw data85F654
-#_85F35B: dw data85F65B
-#_85F35D: dw data85F662
-#_85F35F: dw data85F669
-#_85F361: dw data85F670
-#_85F363: dw data85F677
-#_85F365: dw data85F67E
-#_85F367: dw data85F685
-#_85F369: dw data85F68C
-#_85F36B: dw data85F693
-#_85F36D: dw data85F69A
-#_85F36F: dw data85F6A1
-#_85F371: dw data85F6A8
-#_85F373: dw data85F6AF
-#_85F375: dw data85F6B6
-#_85F377: dw data85F6BD
-#_85F379: dw data85F6C4
-#_85F37B: dw data85F6CB
-#_85F37D: dw data85F6D2
-#_85F37F: dw data85F6D9
-#_85F381: dw data85F6E0
-#_85F383: dw data85F6E7
-#_85F385: dw data85F6EE
-#_85F387: dw data85F6F5
-#_85F389: dw data85F6FC
-#_85F38B: dw data85F703
-#_85F38D: dw data85F70A
-#_85F38F: dw data85F711
+|85F28F| dw data85F391 ; 000
+|85F291| dw data85F398 ; 001
+|85F293| dw data85F39F ; 002
+|85F295| dw data85F3A6 ; 003
+|85F297| dw data85F3AD ; 004
+|85F299| dw data85F3B4 ; 005
+|85F29B| dw data85F3BB ; 006
+|85F29D| dw data85F3C2 ; 007
+|85F29F| dw data85F3C9 ; 008
+|85F2A1| dw data85F3D0 ; 009
+|85F2A3| dw data85F3D7 ; 010
+|85F2A5| dw data85F3DE ; 011
+|85F2A7| dw data85F3E5 ; 012
+|85F2A9| dw data85F3EC ; 013
+|85F2AB| dw data85F3F3 ; 014
+|85F2AD| dw data85F3FA ; 015
+|85F2AF| dw data85F401 ; 016
+|85F2B1| dw data85F408 ; 017
+|85F2B3| dw data85F40F ; 018
+|85F2B5| dw data85F416 ; 019
+|85F2B7| dw data85F41D ; 020
+|85F2B9| dw data85F424 ; 021
+|85F2BB| dw data85F42B ; 022
+|85F2BD| dw data85F432 ; 023
+|85F2BF| dw data85F439 ; 024
+|85F2C1| dw data85F440 ; 025
+|85F2C3| dw data85F447 ; 026
+|85F2C5| dw data85F44E ; 027
+|85F2C7| dw data85F455 ; 028
+|85F2C9| dw data85F45C ; 029
+|85F2CB| dw data85F463 ; 030
+|85F2CD| dw data85F46A ; 031
+|85F2CF| dw data85F471 ; 032
+|85F2D1| dw data85F478 ; 033
+|85F2D3| dw data85F47F ; 034
+|85F2D5| dw data85F486 ; 035
+|85F2D7| dw data85F48D ; 036
+|85F2D9| dw data85F494 ; 037
+|85F2DB| dw data85F49B ; 038
+|85F2DD| dw data85F4A2 ; 039
+|85F2DF| dw data85F4A9 ; 040
+|85F2E1| dw data85F4B0 ; 041
+|85F2E3| dw data85F4B7 ; 042
+|85F2E5| dw data85F4BE ; 043
+|85F2E7| dw data85F4C5 ; 044
+|85F2E9| dw data85F4CC ; 045
+|85F2EB| dw data85F4D3 ; 046
+|85F2ED| dw data85F4DA ; 047
+|85F2EF| dw data85F4E1 ; 048
+|85F2F1| dw data85F4E8 ; 049
+|85F2F3| dw data85F4EF ; 050
+|85F2F5| dw data85F4F6 ; 051
+|85F2F7| dw data85F4FD ; 052
+|85F2F9| dw data85F504 ; 053
+|85F2FB| dw data85F50B ; 054
+|85F2FD| dw data85F512 ; 055
+|85F2FF| dw data85F519 ; 056
+|85F301| dw data85F520 ; 057
+|85F303| dw data85F527 ; 058
+|85F305| dw data85F52E ; 059
+|85F307| dw data85F535 ; 060
+|85F309| dw data85F53C ; 061
+|85F30B| dw data85F543 ; 062
+|85F30D| dw data85F54A ; 063
+|85F30F| dw data85F551 ; 064
+|85F311| dw data85F558 ; 065
+|85F313| dw data85F55F ; 066
+|85F315| dw data85F566 ; 067
+|85F317| dw data85F56D ; 068
+|85F319| dw data85F574 ; 069
+|85F31B| dw data85F57B ; 070
+|85F31D| dw data85F582 ; 071
+|85F31F| dw data85F589 ; 072
+|85F321| dw data85F590 ; 073
+|85F323| dw data85F597 ; 074
+|85F325| dw data85F59E ; 075
+|85F327| dw data85F5A5 ; 076
+|85F329| dw data85F5AC ; 077
+|85F32B| dw data85F5B3 ; 078
+|85F32D| dw data85F5BA ; 079
+|85F32F| dw data85F5C1 ; 080
+|85F331| dw data85F5C8 ; 081
+|85F333| dw data85F5CF ; 082
+|85F335| dw data85F5D6 ; 083
+|85F337| dw data85F5DD ; 084
+|85F339| dw data85F5E4 ; 085
+|85F33B| dw data85F5EB ; 086
+|85F33D| dw data85F5F2 ; 087
+|85F33F| dw data85F5F9 ; 088
+|85F341| dw data85F600 ; 089
+|85F343| dw data85F607 ; 090
+|85F345| dw data85F60E ; 091
+|85F347| dw data85F615 ; 092
+|85F349| dw data85F61C ; 093
+|85F34B| dw data85F623 ; 094
+|85F34D| dw data85F62A ; 095
+|85F34F| dw data85F631 ; 096
+|85F351| dw data85F638 ; 097
+|85F353| dw data85F63F ; 098
+|85F355| dw data85F646 ; 099
+|85F357| dw data85F64D ; 100
+|85F359| dw data85F654 ; 101
+|85F35B| dw data85F65B ; 102
+|85F35D| dw data85F662 ; 103
+|85F35F| dw data85F669 ; 104
+|85F361| dw data85F670 ; 105
+|85F363| dw data85F677 ; 106
+|85F365| dw data85F67E ; 107
+|85F367| dw data85F685 ; 108
+|85F369| dw data85F68C ; 109
+|85F36B| dw data85F693 ; 110
+|85F36D| dw data85F69A ; 111
+|85F36F| dw data85F6A1 ; 112
+|85F371| dw data85F6A8 ; 113
+|85F373| dw data85F6AF ; 114
+|85F375| dw data85F6B6 ; 115
+|85F377| dw data85F6BD ; 116
+|85F379| dw data85F6C4 ; 117
+|85F37B| dw data85F6CB ; 118
+|85F37D| dw data85F6D2 ; 119
+|85F37F| dw data85F6D9 ; 120
+|85F381| dw data85F6E0 ; 121
+|85F383| dw data85F6E7 ; 122
+|85F385| dw data85F6EE ; 123
+|85F387| dw data85F6F5 ; 124
+|85F389| dw data85F6FC ; 125
+|85F38B| dw data85F703 ; 126
+|85F38D| dw data85F70A ; 127
+|85F38F| dw data85F711 ; 128
 
 ;===================================================================================================
 
@@ -6760,7 +6764,7 @@ RoundProperties:
 ;   2 - Rabbits
 ;   3 - Robots (diagonal)
 ;   4 - Ballerina (diagonal)
-;   5 - Twintails (changers; only first 2 colors appear)
+;   5 - Twintails (changers; only first of 2 colors appear)
 ;   6 - Mushroom (double)
 ; Ma - white, pink, green, red
 ; Mb - turquoise, gray, blue, yellow
@@ -6771,1042 +6775,1039 @@ RoundProperties:
 ;---------------------------------------------------------------------------------------------------
 
 data85F391:
-#_85F391: db $00, $01, $00, $00, $00, $0F, $05
+|85F391| db $00, $01, $00, $00, $00, $0F, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F398:
-#_85F398: db $02, $03, $20, $00, $00, $0F, $05
+|85F398| db $02, $03, $20, $00, $00, $0F, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F39F:
-#_85F39F: db $04, $05, $12, $00, $00, $0F, $05
+|85F39F| db $04, $05, $12, $00, $00, $0F, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F3A6:
-#_85F3A6: db $06, $07, $10, $00, $00, $0F, $05
+|85F3A6| db $06, $07, $10, $00, $00, $0F, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F3AD:
-#_85F3AD: db $08, $09, $02, $11, $01, $0F, $05
+|85F3AD| db $08, $09, $02, $11, $01, $0F, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F3B4:
-#_85F3B4: db $0A, $0B, $21, $11, $00, $0F, $05
+|85F3B4| db $0A, $0B, $21, $11, $00, $0F, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F3BB:
-#_85F3BB: db $0C, $0D, $10, $11, $00, $0F, $05
+|85F3BB| db $0C, $0D, $10, $11, $00, $0F, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F3C2:
-#_85F3C2: db $0E, $0F, $21, $11, $00, $0F, $05
+|85F3C2| db $0E, $0F, $21, $11, $00, $0F, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F3C9:
-#_85F3C9: db $10, $11, $02, $11, $00, $0F, $05
+|85F3C9| db $10, $11, $02, $11, $00, $0F, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F3D0:
-#_85F3D0: db $12, $13, $10, $22, $02, $0E, $05
+|85F3D0| db $12, $13, $10, $22, $02, $0E, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F3D7:
-#_85F3D7: db $14, $15, $21, $22, $00, $0E, $05
+|85F3D7| db $14, $15, $21, $22, $00, $0E, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F3DE:
-#_85F3DE: db $16, $17, $02, $22, $00, $0E, $05
+|85F3DE| db $16, $17, $02, $22, $00, $0E, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F3E5:
-#_85F3E5: db $18, $19, $10, $22, $00, $0E, $05
+|85F3E5| db $18, $19, $10, $22, $00, $0E, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F3EC:
-#_85F3EC: db $1A, $1B, $02, $22, $00, $0E, $05
+|85F3EC| db $1A, $1B, $02, $22, $00, $0E, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F3F3:
-#_85F3F3: db $1C, $1D, $21, $23, $03, $0E, $05
+|85F3F3| db $1C, $1D, $21, $23, $03, $0E, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F3FA:
-#_85F3FA: db $1E, $1F, $10, $23, $00, $0E, $05
+|85F3FA| db $1E, $1F, $10, $23, $00, $0E, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F401:
-#_85F401: db $20, $21, $21, $23, $00, $0E, $05
+|85F401| db $20, $21, $21, $23, $00, $0E, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F408:
-#_85F408: db $22, $23, $02, $23, $00, $0E, $05
+|85F408| db $22, $23, $02, $23, $00, $0E, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F40F:
-#_85F40F: db $24, $25, $10, $23, $84, $0E, $05
+|85F40F| db $24, $25, $10, $23, $84, $0E, $05
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F416:
-#_85F416: db $26, $27, $21, $34, $04, $0D, $0A
+|85F416| db $26, $27, $21, $34, $04, $0D, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F41D:
-#_85F41D: db $28, $29, $12, $34, $00, $0D, $0A
+|85F41D| db $28, $29, $12, $34, $00, $0D, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F424:
-#_85F424: db $2A, $2B, $20, $34, $00, $0D, $0A
+|85F424| db $2A, $2B, $20, $34, $00, $0D, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F42B:
-#_85F42B: db $2C, $2D, $50, $34, $00, $0D, $0A
+|85F42B| db $2C, $2D, $50, $34, $00, $0D, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F432:
-#_85F432: db $2E, $2F, $16, $34, $00, $0D, $0A
+|85F432| db $2E, $2F, $16, $34, $00, $0D, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F439:
-#_85F439: db $30, $31, $21, $34, $05, $0D, $0A
+|85F439| db $30, $31, $21, $34, $05, $0D, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F440:
-#_85F440: db $32, $33, $10, $34, $00, $0D, $0A
+|85F440| db $32, $33, $10, $34, $00, $0D, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F447:
-#_85F447: db $34, $35, $02, $34, $00, $0D, $0A
+|85F447| db $34, $35, $02, $34, $00, $0D, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F44E:
-#_85F44E: db $36, $37, $21, $34, $00, $0D, $0A
+|85F44E| db $36, $37, $21, $34, $00, $0D, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F455:
-#_85F455: db $38, $39, $10, $34, $00, $0D, $0A
+|85F455| db $38, $39, $10, $34, $00, $0D, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F45C:
-#_85F45C: db $3A, $3B, $02, $44, $06, $0C, $0A
+|85F45C| db $3A, $3B, $02, $44, $06, $0C, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F463:
-#_85F463: db $3C, $3D, $21, $55, $00, $0C, $0A
+|85F463| db $3C, $3D, $21, $55, $00, $0C, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F46A:
-#_85F46A: db $3E, $3F, $06, $45, $00, $0C, $0A
+|85F46A| db $3E, $3F, $06, $45, $00, $0C, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F471:
-#_85F471: db $40, $41, $15, $45, $00, $0C, $0A
+|85F471| db $40, $41, $15, $45, $00, $0C, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F478:
-#_85F478: db $42, $43, $04, $45, $00, $0C, $0A
+|85F478| db $42, $43, $04, $45, $00, $0C, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F47F:
-#_85F47F: db $44, $45, $12, $45, $07, $0C, $0A
+|85F47F| db $44, $45, $12, $45, $07, $0C, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F486:
-#_85F486: db $46, $47, $01, $45, $00, $0C, $0A
+|85F486| db $46, $47, $01, $45, $00, $0C, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F48D:
-#_85F48D: db $48, $49, $12, $45, $00, $0C, $0A
+|85F48D| db $48, $49, $12, $45, $00, $0C, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F494:
-#_85F494: db $4A, $4B, $01, $45, $00, $0C, $0A
+|85F494| db $4A, $4B, $01, $45, $00, $0C, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F49B:
-#_85F49B: db $4C, $4D, $20, $45, $88, $0C, $0A
+|85F49B| db $4C, $4D, $20, $45, $88, $0C, $0A
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4A2:
-#_85F4A2: db $4E, $4F, $12, $56, $08, $0A, $0F
+|85F4A2| db $4E, $4F, $12, $56, $08, $0A, $0F
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4A9:
-#_85F4A9: db $50, $51, $20, $56, $00, $0A, $0F
+|85F4A9| db $50, $51, $20, $56, $00, $0A, $0F
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4B0:
-#_85F4B0: db $52, $53, $52, $46, $00, $0A, $0F
+|85F4B0| db $52, $53, $52, $46, $00, $0A, $0F
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4B7:
-#_85F4B7: db $54, $55, $31, $46, $00, $0A, $0F
+|85F4B7| db $54, $55, $31, $46, $00, $0A, $0F
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4BE:
-#_85F4BE: db $56, $57, $60, $46, $00, $0A, $0F
+|85F4BE| db $56, $57, $60, $46, $00, $0A, $0F
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4C5:
-#_85F4C5: db $58, $59, $12, $56, $09, $0A, $0F
+|85F4C5| db $58, $59, $12, $56, $09, $0A, $0F
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4CC:
-#_85F4CC: db $5A, $5B, $20, $66, $00, $0A, $0F
+|85F4CC| db $5A, $5B, $20, $66, $00, $0A, $0F
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4D3:
-#_85F4D3: db $5C, $5D, $01, $66, $00, $0A, $0F
+|85F4D3| db $5C, $5D, $01, $66, $00, $0A, $0F
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4DA:
-#_85F4DA: db $5E, $5F, $12, $66, $00, $0A, $0F
+|85F4DA| db $5E, $5F, $12, $66, $00, $0A, $0F
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4E1:
-#_85F4E1: db $60, $61, $01, $66, $00, $0A, $0F
+|85F4E1| db $60, $61, $01, $66, $00, $0A, $0F
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4E8:
-#_85F4E8: db $62, $63, $12, $67, $0A, $08, $14
+|85F4E8| db $62, $63, $12, $67, $0A, $08, $14
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4EF:
-#_85F4EF: db $64, $65, $20, $67, $00, $08, $14
+|85F4EF| db $64, $65, $20, $67, $00, $08, $14
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4F6:
-#_85F4F6: db $66, $67, $01, $67, $00, $08, $14
+|85F4F6| db $66, $67, $01, $67, $00, $08, $14
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F4FD:
-#_85F4FD: db $68, $69, $52, $57, $00, $08, $14
+|85F4FD| db $68, $69, $52, $57, $00, $08, $14
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F504:
-#_85F504: db $6A, $6B, $06, $57, $00, $08, $14
+|85F504| db $6A, $6B, $06, $57, $00, $08, $14
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F50B:
-#_85F50B: db $6C, $6D, $41, $57, $0B, $08, $14
+|85F50B| db $6C, $6D, $41, $57, $0B, $08, $14
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F512:
-#_85F512: db $6E, $6F, $12, $77, $00, $08, $14
+|85F512| db $6E, $6F, $12, $77, $00, $08, $14
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F519:
-#_85F519: db $70, $71, $01, $77, $00, $08, $14
+|85F519| db $70, $71, $01, $77, $00, $08, $14
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F520:
-#_85F520: db $72, $73, $12, $77, $00, $08, $14
+|85F520| db $72, $73, $12, $77, $00, $08, $14
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F527:
-#_85F527: db $74, $75, $20, $77, $8C, $08, $14
+|85F527| db $74, $75, $20, $77, $8C, $08, $14
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F52E:
-#_85F52E: db $76, $77, $01, $87, $0C, $06, $19
+|85F52E| db $76, $77, $01, $87, $0C, $06, $19
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F535:
-#_85F535: db $78, $79, $12, $88, $00, $06, $19
+|85F535| db $78, $79, $12, $88, $00, $06, $19
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F53C:
-#_85F53C: db $7A, $7B, $20, $88, $00, $06, $19
+|85F53C| db $7A, $7B, $20, $88, $00, $06, $19
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F543:
-#_85F543: db $7C, $7D, $12, $88, $00, $06, $19
+|85F543| db $7C, $7D, $12, $88, $00, $06, $19
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F54A:
-#_85F54A: db $7E, $7F, $23, $68, $00, $06, $19
+|85F54A| db $7E, $7F, $23, $68, $00, $06, $19
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F551:
-#_85F551: db $80, $81, $61, $68, $0D, $06, $19
+|85F551| db $80, $81, $61, $68, $0D, $06, $19
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F558:
-#_85F558: db $82, $83, $50, $68, $00, $06, $19
+|85F558| db $82, $83, $50, $68, $00, $06, $19
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F55F:
-#_85F55F: db $84, $85, $12, $98, $00, $06, $19
+|85F55F| db $84, $85, $12, $98, $00, $06, $19
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F566:
-#_85F566: db $86, $87, $20, $98, $00, $06, $19
+|85F566| db $86, $87, $20, $98, $00, $06, $19
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F56D:
-#_85F56D: db $88, $89, $12, $98, $00, $06, $19
+|85F56D| db $88, $89, $12, $98, $00, $06, $19
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F574:
-#_85F574: db $8A, $8B, $20, $A9, $0E, $05, $1E
+|85F574| db $8A, $8B, $20, $A9, $0E, $05, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F57B:
-#_85F57B: db $8C, $8D, $01, $A9, $00, $05, $1E
+|85F57B| db $8C, $8D, $01, $A9, $00, $05, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F582:
-#_85F582: db $8E, $8F, $12, $A9, $00, $05, $1E
+|85F582| db $8E, $8F, $12, $A9, $00, $05, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F589:
-#_85F589: db $90, $91, $41, $79, $00, $05, $1E
+|85F589| db $90, $91, $41, $79, $00, $05, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F590:
-#_85F590: db $92, $93, $26, $79, $00, $05, $1E
+|85F590| db $92, $93, $26, $79, $00, $05, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F597:
-#_85F597: db $94, $95, $55, $79, $0F, $05, $1E
+|85F597| db $94, $95, $55, $79, $0F, $05, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F59E:
-#_85F59E: db $96, $97, $12, $A9, $00, $05, $1E
+|85F59E| db $96, $97, $12, $A9, $00, $05, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F5A5:
-#_85F5A5: db $98, $99, $20, $A9, $00, $05, $1E
+|85F5A5| db $98, $99, $20, $A9, $00, $05, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F5AC:
-#_85F5AC: db $9A, $9B, $01, $A9, $00, $05, $1E
+|85F5AC| db $9A, $9B, $01, $A9, $00, $05, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F5B3:
-#_85F5B3: db $9C, $9D, $12, $A9, $90, $05, $1E
+|85F5B3| db $9C, $9D, $12, $A9, $90, $05, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F5BA:
-#_85F5BA: db $9E, $9F, $02, $BA, $10, $04, $1E
+|85F5BA| db $9E, $9F, $02, $BA, $10, $04, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F5C1:
-#_85F5C1: db $A0, $A1, $51, $8A, $00, $04, $1E
+|85F5C1| db $A0, $A1, $51, $8A, $00, $04, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F5C8:
-#_85F5C8: db $A2, $A3, $06, $8A, $00, $04, $1E
+|85F5C8| db $A2, $A3, $06, $8A, $00, $04, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F5CF:
-#_85F5CF: db $A4, $A5, $13, $8A, $00, $04, $1E
+|85F5CF| db $A4, $A5, $13, $8A, $00, $04, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F5D6:
-#_85F5D6: db $A6, $A7, $20, $BA, $00, $04, $1E
+|85F5D6| db $A6, $A7, $20, $BA, $00, $04, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F5DD:
-#_85F5DD: db $A8, $A9, $12, $BA, $11, $04, $1E
+|85F5DD| db $A8, $A9, $12, $BA, $11, $04, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F5E4:
-#_85F5E4: db $AA, $AB, $40, $8A, $00, $04, $1E
+|85F5E4| db $AA, $AB, $40, $8A, $00, $04, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F5EB:
-#_85F5EB: db $AC, $AD, $12, $BA, $00, $04, $1E
+|85F5EB| db $AC, $AD, $12, $BA, $00, $04, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F5F2:
-#_85F5F2: db $AE, $AF, $20, $BA, $00, $04, $1E
+|85F5F2| db $AE, $AF, $20, $BA, $00, $04, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F5F9:
-#_85F5F9: db $B0, $B1, $01, $BA, $00, $04, $1E
+|85F5F9| db $B0, $B1, $01, $BA, $00, $04, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F600:
-#_85F600: db $B2, $B3, $12, $CB, $12, $03, $1E
+|85F600| db $B2, $B3, $12, $CB, $12, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F607:
-#_85F607: db $B4, $B5, $20, $CB, $00, $03, $1E
+|85F607| db $B4, $B5, $20, $CB, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F60E:
-#_85F60E: db $B6, $B7, $01, $CB, $00, $03, $1E
+|85F60E| db $B6, $B7, $01, $CB, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F615:
-#_85F615: db $B8, $B9, $12, $CB, $00, $03, $1E
+|85F615| db $B8, $B9, $12, $CB, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F61C:
-#_85F61C: db $BA, $BB, $20, $CB, $00, $03, $1E
+|85F61C| db $BA, $BB, $20, $CB, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F623:
-#_85F623: db $BC, $BD, $12, $CB, $13, $03, $1E
+|85F623| db $BC, $BD, $12, $CB, $13, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F62A:
-#_85F62A: db $BE, $BF, $55, $AC, $00, $03, $1E
+|85F62A| db $BE, $BF, $55, $AC, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F631:
-#_85F631: db $C0, $C1, $16, $AC, $00, $03, $1E
+|85F631| db $C0, $C1, $16, $AC, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F638:
-#_85F638: db $C2, $C3, $34, $AC, $00, $03, $1E
+|85F638| db $C2, $C3, $34, $AC, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F63F:
-#_85F63F: db $C4, $C5, $10, $CC, $FF, $03, $1E
+|85F63F| db $C4, $C5, $10, $CC, $FF, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F646:
-#_85F646: db $C6, $C7, $20, $DD, $00, $03, $1E
+|85F646| db $C6, $C7, $20, $DD, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F64D:
-#_85F64D: db $C8, $C8, $01, $DD, $00, $03, $1E
+|85F64D| db $C8, $C8, $01, $DD, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F654:
-#_85F654: db $C9, $C9, $12, $DD, $00, $03, $1E
+|85F654| db $C9, $C9, $12, $DD, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F65B:
-#_85F65B: db $CA, $CA, $20, $DD, $00, $03, $1E
+|85F65B| db $CA, $CA, $20, $DD, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F662:
-#_85F662: db $CB, $CB, $01, $DD, $00, $03, $1E
+|85F662| db $CB, $CB, $01, $DD, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F669:
-#_85F669: db $CC, $CC, $12, $ED, $00, $03, $1E
+|85F669| db $CC, $CC, $12, $ED, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F670:
-#_85F670: db $CD, $CD, $20, $ED, $00, $03, $1E
+|85F670| db $CD, $CD, $20, $ED, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F677:
-#_85F677: db $CE, $CF, $01, $ED, $00, $03, $1E
+|85F677| db $CE, $CF, $01, $ED, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F67E:
-#_85F67E: db $D0, $D1, $12, $ED, $00, $03, $1E
+|85F67E| db $D0, $D1, $12, $ED, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F685:
-#_85F685: db $D2, $D3, $20, $ED, $00, $03, $1E
+|85F685| db $D2, $D3, $20, $ED, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F68C:
-#_85F68C: db $D4, $D5, $01, $FE, $00, $03, $1E
+|85F68C| db $D4, $D5, $01, $FE, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F693:
-#_85F693: db $D6, $D7, $12, $FE, $00, $03, $1E
+|85F693| db $D6, $D7, $12, $FE, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F69A:
-#_85F69A: db $D8, $D9, $20, $FE, $00, $03, $1E
+|85F69A| db $D8, $D9, $20, $FE, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6A1:
-#_85F6A1: db $DA, $DB, $01, $FE, $00, $03, $1E
+|85F6A1| db $DA, $DB, $01, $FE, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6A8:
-#_85F6A8: db $DC, $DD, $12, $FE, $00, $03, $1E
+|85F6A8| db $DC, $DD, $12, $FE, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6AF:
-#_85F6AF: db $DE, $DF, $20, $FE, $00, $03, $1E
+|85F6AF| db $DE, $DF, $20, $FE, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6B6:
-#_85F6B6: db $E0, $E1, $01, $FE, $00, $03, $1E
+|85F6B6| db $E0, $E1, $01, $FE, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6BD:
-#_85F6BD: db $E2, $E3, $12, $FE, $00, $03, $1E
+|85F6BD| db $E2, $E3, $12, $FE, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6C4:
-#_85F6C4: db $E4, $E5, $20, $FE, $00, $03, $1E
+|85F6C4| db $E4, $E5, $20, $FE, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6CB:
-#_85F6CB: db $E6, $E7, $01, $FE, $00, $03, $1E
+|85F6CB| db $E6, $E7, $01, $FE, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6D2:
-#_85F6D2: db $E8, $E9, $12, $FF, $00, $03, $1E
+|85F6D2| db $E8, $E9, $12, $FF, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6D9:
-#_85F6D9: db $EA, $EB, $20, $FF, $00, $03, $1E
+|85F6D9| db $EA, $EB, $20, $FF, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6E0:
-#_85F6E0: db $EC, $ED, $01, $FF, $00, $03, $1E
+|85F6E0| db $EC, $ED, $01, $FF, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6E7:
-#_85F6E7: db $EE, $EF, $12, $FF, $00, $03, $1E
+|85F6E7| db $EE, $EF, $12, $FF, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6EE:
-#_85F6EE: db $B4, $B5, $20, $FF, $00, $03, $1E
+|85F6EE| db $B4, $B5, $20, $FF, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6F5:
-#_85F6F5: db $B6, $B7, $01, $FF, $00, $03, $1E
+|85F6F5| db $B6, $B7, $01, $FF, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F6FC:
-#_85F6FC: db $B8, $B9, $12, $FF, $00, $03, $1E
+|85F6FC| db $B8, $B9, $12, $FF, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F703:
-#_85F703: db $BA, $BB, $20, $FF, $00, $03, $1E
+|85F703| db $BA, $BB, $20, $FF, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F70A:
-#_85F70A: db $BC, $BD, $01, $FF, $00, $03, $1E
+|85F70A| db $BC, $BD, $01, $FF, $00, $03, $1E
 
 ;---------------------------------------------------------------------------------------------------
 
 data85F711:
-#_85F711: db $BE, $BF, $12, $FF, $00, $03, $1E
+|85F711| db $BE, $BF, $12, $FF, $00, $03, $1E
 
 ;===================================================================================================
 
 UNREACH_85F718:
-#_85F718: db $6C,$F7,$70,$F7,$74,$F7,$78,$F7
-#_85F720: db $7C,$F7,$80,$F7,$84,$F7,$88,$F7
-#_85F728: db $8C,$F7,$90,$F7,$94,$F7,$98,$F7
-#_85F730: db $9C,$F7,$A0,$F7
+|85F718| db $6C,$F7,$70,$F7,$74,$F7,$78,$F7
+|85F720| db $7C,$F7,$80,$F7,$84,$F7,$88,$F7
+|85F728| db $8C,$F7,$90,$F7,$94,$F7,$98,$F7
+|85F730| db $9C,$F7,$A0,$F7
 
 UNREACH_85F734:
-#_85F734: db $A4,$F7,$A8,$F7,$AC,$F7,$B0,$F7
-#_85F73C: db $B4,$F7,$B8,$F7,$BC,$F7,$C0,$F7
-#_85F744: db $C4,$F7,$C8,$F7,$CC,$F7,$D0,$F7
-#_85F74C: db $D4,$F7,$D8,$F7
+|85F734| db $A4,$F7,$A8,$F7,$AC,$F7,$B0,$F7
+|85F73C| db $B4,$F7,$B8,$F7,$BC,$F7,$C0,$F7
+|85F744| db $C4,$F7,$C8,$F7,$CC,$F7,$D0,$F7
+|85F74C| db $D4,$F7,$D8,$F7
 
 UNREACH_85F750:
-#_85F750: db $DC,$F7,$E0,$F7,$E4,$F7,$E8,$F7
-#_85F758: db $EC,$F7,$F0,$F7,$F4,$F7,$F8,$F7
-#_85F760: db $FC,$F7,$00,$F8,$04,$F8,$08,$F8
-#_85F768: db $0C,$F8,$10,$F8
+|85F750| db $DC,$F7,$E0,$F7,$E4,$F7,$E8,$F7
+|85F758| db $EC,$F7,$F0,$F7,$F4,$F7,$F8,$F7
+|85F760| db $FC,$F7,$00,$F8,$04,$F8,$08,$F8
+|85F768| db $0C,$F8,$10,$F8
 
 
-#_85F76C: db $00,$01,$46,$0A
-#_85F770: db $01,$12,$46,$0A,$02,$10,$46,$0A
-#_85F778: db $03,$21,$46,$0A,$04,$02,$46,$0A
-#_85F780: db $05,$01,$57,$09,$06,$20,$57,$09
-#_85F788: db $07,$12,$57,$09,$08,$01,$57,$09
-#_85F790: db $09,$10,$57,$09,$0A,$02,$57,$09
-#_85F798: db $0B,$21,$57,$09,$0C,$02,$57,$09
-#_85F7A0: db $0D,$10,$57,$09,$0E,$01,$57,$08
-#_85F7A8: db $0F,$12,$57,$08,$10,$10,$57,$08
-#_85F7B0: db $11,$02,$57,$08,$12,$21,$57,$08
-#_85F7B8: db $13,$10,$68,$07,$14,$21,$68,$07
-#_85F7C0: db $15,$12,$68,$07,$16,$51,$58,$07
-#_85F7C8: db $17,$10,$68,$07,$18,$21,$68,$07
-#_85F7D0: db $19,$02,$68,$07,$1A,$05,$58,$07
-#_85F7D8: db $1B,$10,$68,$07,$1C,$10,$68,$06
-#_85F7E0: db $1D,$21,$68,$06,$1E,$12,$79,$06
-#_85F7E8: db $1F,$20,$79,$06,$20,$01,$69,$06
-#_85F7F0: db $21,$02,$8A,$05,$22,$10,$7A,$05
-#_85F7F8: db $23,$21,$7A,$05,$24,$10,$8A,$05
-#_85F800: db $25,$12,$9B,$05,$26,$06,$8B,$05
-#_85F808: db $27,$55,$8B,$05,$28,$04,$8B,$05
-#_85F810: db $29,$10,$9B,$05
+|85F76C| db $00,$01,$46,$0A
+|85F770| db $01,$12,$46,$0A,$02,$10,$46,$0A
+|85F778| db $03,$21,$46,$0A,$04,$02,$46,$0A
+|85F780| db $05,$01,$57,$09,$06,$20,$57,$09
+|85F788| db $07,$12,$57,$09,$08,$01,$57,$09
+|85F790| db $09,$10,$57,$09,$0A,$02,$57,$09
+|85F798| db $0B,$21,$57,$09,$0C,$02,$57,$09
+|85F7A0| db $0D,$10,$57,$09,$0E,$01,$57,$08
+|85F7A8| db $0F,$12,$57,$08,$10,$10,$57,$08
+|85F7B0| db $11,$02,$57,$08,$12,$21,$57,$08
+|85F7B8| db $13,$10,$68,$07,$14,$21,$68,$07
+|85F7C0| db $15,$12,$68,$07,$16,$51,$58,$07
+|85F7C8| db $17,$10,$68,$07,$18,$21,$68,$07
+|85F7D0| db $19,$02,$68,$07,$1A,$05,$58,$07
+|85F7D8| db $1B,$10,$68,$07,$1C,$10,$68,$06
+|85F7E0| db $1D,$21,$68,$06,$1E,$12,$79,$06
+|85F7E8| db $1F,$20,$79,$06,$20,$01,$69,$06
+|85F7F0| db $21,$02,$8A,$05,$22,$10,$7A,$05
+|85F7F8| db $23,$21,$7A,$05,$24,$10,$8A,$05
+|85F800| db $25,$12,$9B,$05,$26,$06,$8B,$05
+|85F808| db $27,$55,$8B,$05,$28,$04,$8B,$05
+|85F810| db $29,$10,$9B,$05
 
 UNREACH_85F814:
-#_85F814: db $11,$33,$55,$77,$88,$99,$BB,$CC
-#_85F81C: db $DD,$FF
+|85F814| db $11,$33,$55,$77,$88,$99,$BB,$CC
+|85F81C| db $DD,$FF
 
-UNREACH_85F81E:
-#_85F81E: db $10
+;===================================================================================================
 
-UNREACH_85F81F:
-#_85F81F: db $44
-
-UNREACH_85F820:
-#_85F820: db $00
-
-UNREACH_85F821:
-#_85F821: db $03
-
-UNREACH_85F822:
-#_85F822: db $01
-
-UNREACH_85F823:
-#_85F823: db $10,$21,$55,$00,$04,$01,$21,$02
-#_85F82B: db $66,$FF,$05,$04,$02,$21,$77,$00
-#_85F833: db $06,$03,$21,$10,$88,$00,$07,$02
-#_85F83B: db $10,$21,$99,$00,$08,$04,$21,$10
-#_85F843: db $AA,$00,$09,$04,$10,$21,$BB,$FF
-#_85F84B: db $0A,$07,$21,$10,$CC,$00,$0B,$06
-#_85F853: db $10,$02,$CC,$00,$0C,$04,$02,$10
-#_85F85B: db $DD,$00,$0E,$03,$10,$21,$DD,$00
-#_85F863: db $12,$06,$21,$10,$EE,$FF,$12,$05
-#_85F86B: db $10,$02,$EE,$00,$12,$04,$02,$02
-#_85F873: db $FF,$FF,$13,$05,$02,$21,$FF,$00
-#_85F87B: db $13,$04,$21,$10,$FF,$00,$14,$05
-#_85F883: db $10,$02,$FF,$00,$14,$04,$02
+SomethingVSCOM:
+|85F81E| db $10
+|85F81F| db $44
+|85F820| db $00
+|85F821| db $03
+|85F822| db $01
+|85F823| db $10,$21,$55,$00,$04,$01,$21,$02
+|85F82B| db $66,$FF,$05,$04,$02,$21,$77,$00
+|85F833| db $06,$03,$21,$10,$88,$00,$07,$02
+|85F83B| db $10,$21,$99,$00,$08,$04,$21,$10
+|85F843| db $AA,$00,$09,$04,$10,$21,$BB,$FF
+|85F84B| db $0A,$07,$21,$10,$CC,$00,$0B,$06
+|85F853| db $10,$02,$CC,$00,$0C,$04,$02,$10
+|85F85B| db $DD,$00,$0E,$03,$10,$21,$DD,$00
+|85F863| db $12,$06,$21,$10,$EE,$FF,$12,$05
+|85F86B| db $10,$02,$EE,$00,$12,$04,$02,$02
+|85F873| db $FF,$FF,$13,$05,$02,$21,$FF,$00
+|85F87B| db $13,$04,$21,$10,$FF,$00,$14,$05
+|85F883| db $10,$02,$FF,$00,$14,$04,$02
 
 UNREACH_85F88A:
-#_85F88A: db $9B,$F8,$9D,$F8,$9F,$F8,$A1,$F8
-#_85F892: db $A3,$F8,$A5,$F8,$A7,$F8,$A9,$F8
+|85F88A| db $9B,$F8,$9D,$F8,$9F,$F8,$A1,$F8
+|85F892| db $A3,$F8,$A5,$F8,$A7,$F8,$A9,$F8
 
 UNREACH_85F89A:
-#_85F89A: db $03,$00,$01,$01,$12,$02,$02,$03
-#_85F8A2: db $02,$04,$12,$05,$10,$06,$06,$07
-#_85F8AA: db $01
+|85F89A| db $03,$00,$01,$01,$12,$02,$02,$03
+|85F8A2| db $02,$04,$12,$05,$10,$06,$06,$07
+|85F8AA| db $01
 
 ;===================================================================================================
 
 ROUTINE_85F8AB:
-#_85F8AB: PHP
-#_85F8AC: PHB
-#_85F8AD: PHK
-#_85F8AE: PLB
-#_85F8AF: SEP #$30
-#_85F8B1: STZ.w $1322
-#_85F8B4: STZ.w $1328
-#_85F8B7: STZ.b $2A
-#_85F8B9: STZ.b $2B
-#_85F8BB: LDA.w $12EB
-#_85F8BE: CMP.b #$03
-#_85F8C0: BNE CODE_85F8C6
-#_85F8C2: LDA.b #$02
-#_85F8C4: STA.b $2A
+|85F8AB| PHP
+|85F8AC| PHB
+|85F8AD| PHK
+|85F8AE| PLB
+|85F8AF| SEP #$30
+|85F8B1| STZ.w $1322
+|85F8B4| STZ.w $1328
+|85F8B7| STZ.b $2A
+|85F8B9| STZ.b $2B
+|85F8BB| LDA.w $12EB
+|85F8BE| CMP.b #$03
+|85F8C0| BNE CODE_85F8C6
+|85F8C2| LDA.b #$02
+|85F8C4| STA.b $2A
 
 CODE_85F8C6:
-#_85F8C6: LDA.w $12ED
-#_85F8C9: CMP.b #$03
-#_85F8CB: BNE CODE_85F8D1
-#_85F8CD: LDA.b #$02
-#_85F8CF: STA.b $2B
+|85F8C6| LDA.w $12ED
+|85F8C9| CMP.b #$03
+|85F8CB| BNE CODE_85F8D1
+|85F8CD| LDA.b #$02
+|85F8CF| STA.b $2B
 
 CODE_85F8D1:
-#_85F8D1: LDA.w $0693
-#_85F8D4: BNE CODE_85F910
-#_85F8D6: LDA.w $0691
-#_85F8D9: BMI CODE_85F917
-#_85F8DB: REP #$30
-#_85F8DD: LDA.w $1B85
-#_85F8E0: ASL A
-#_85F8E1: TAY
-#_85F8E2: LDA.w UNREACH_85F908,Y
+|85F8D1| LDA.w $0693
+|85F8D4| BNE CODE_85F910
+|85F8D6| LDA.w $0691
+|85F8D9| BMI CODE_85F917
+|85F8DB| REP #$30
+|85F8DD| LDA.w $1B85
+|85F8E0| ASL A
+|85F8E1| TAY
+|85F8E2| LDA.w UNREACH_85F908,Y
 
 CODE_85F8E5:
-#_85F8E5: STA.w $132E
-#_85F8E8: SEP #$20
-#_85F8EA: LDA.w $0691
-#_85F8ED: BEQ CODE_85F8F2
-#_85F8EF: JSR ROUTINE_85F975
+|85F8E5| STA.w $132E
+|85F8E8| SEP #$20
+|85F8EA| LDA.w $0691
+|85F8ED| BEQ CODE_85F8F2
+|85F8EF| JSR ROUTINE_85F975
 
 CODE_85F8F2:
-#_85F8F2: JSR ROUTINE_85F91E
-#_85F8F5: SEP #$30
-#_85F8F7: LDA.b #$0C
-#_85F8F9: STA.w $1324
-#_85F8FC: STA.w $132A
-#_85F8FF: STZ.w $1326
-#_85F902: STZ.w $132C
-#_85F905: PLB
-#_85F906: PLP
-#_85F907: RTL
+|85F8F2| JSR ROUTINE_85F91E
+|85F8F5| SEP #$30
+|85F8F7| LDA.b #$0C
+|85F8F9| STA.w $1324
+|85F8FC| STA.w $132A
+|85F8FF| STZ.w $1326
+|85F902| STZ.w $132C
+|85F905| PLB
+|85F906| PLP
+|85F907| RTL
 
+; TODO CBDD and C7FD are pointers
 UNREACH_85F908:
-#_85F908: db $00,$80,$DD,$CB,$00,$80,$FD,$C7
+|85F908| dw LevelDataPointers
+|85F90A| dw POINTERS_85CBDD
+|85F90C| dw LevelDataPointers
+|85F90E| dw MoreLevelPointers
 
 CODE_85F910:
-#_85F910: REP #$30
-#_85F912: LDA.w #POINTERS_85D171
-#_85F915: BRA CODE_85F8E5
+|85F910| REP #$30
+|85F912| LDA.w #POINTERS_85D171
+|85F915| BRA CODE_85F8E5
 
 CODE_85F917:
-#_85F917: REP #$30
-#_85F919: LDA.w #POINTERS_85C93D
-#_85F91C: BRA CODE_85F8E5
+|85F917| REP #$30
+|85F919| LDA.w #POINTERS_85C93D
+|85F91C| BRA CODE_85F8E5
 
 ;===================================================================================================
 
+; TODO level load code?
 ROUTINE_85F91E:
-#_85F91E: SEP #$30
-#_85F920: LDX.b #$9A
-#_85F922: LDA.b #$00
+|85F91E| SEP #$30
+|85F920| LDX.b #$9A
+|85F922| LDA.b #$00
 
 CODE_85F924:
-#_85F924: STA.l $7E53FF,X
-#_85F928: DEX
-#_85F929: BNE CODE_85F924
-#_85F92B: REP #$20
-#_85F92D: LDA.w $0683
-#_85F930: ASL A
-#_85F931: ADC.w $132E
-#_85F934: STA.b $26
-#_85F936: LDY.b #$00
-#_85F938: LDA.b ($26),Y
-#_85F93A: STA.b $28
-#_85F93C: SEP #$20
-#_85F93E: LDY.b #$00
-#_85F940: TYX
-#_85F941: LDA.b ($28),Y
-#_85F943: STA.w $1322
-#_85F946: STA.b $26
-#_85F948: ASL A
-#_85F949: ADC.b $26
-#_85F94B: ASL A
-#_85F94C: ADC.b $26
-#_85F94E: STA.b $27
+|85F924| STA.l $7E53FF,X
+|85F928| DEX
+|85F929| BNE CODE_85F924
+|85F92B| REP #$20
+|85F92D| LDA.w $0683
+|85F930| ASL A
+|85F931| ADC.w $132E
+|85F934| STA.b $26
+|85F936| LDY.b #$00
+|85F938| LDA.b ($26),Y
+|85F93A| STA.b $28
+|85F93C| SEP #$20
+|85F93E| LDY.b #$00
+|85F940| TYX
+|85F941| LDA.b ($28),Y
+|85F943| STA.w $1322
+|85F946| STA.b $26
+|85F948| ASL A
+|85F949| ADC.b $26
+|85F94B| ASL A
+|85F94C| ADC.b $26
+|85F94E| STA.b $27
 
 CODE_85F950:
-#_85F950: INY
-#_85F951: LDA.b ($28),Y
-#_85F953: BIT.b #$10
-#_85F955: BEQ CODE_85F95D
-#_85F957: BIT.b #$04
-#_85F959: BNE CODE_85F968
-#_85F95B: ORA.b $2A
+|85F950| INY
+|85F951| LDA.b ($28),Y
+|85F953| BIT.b #$10
+|85F955| BEQ CODE_85F95D
+|85F957| BIT.b #$04
+|85F959| BNE CODE_85F968
+|85F95B| ORA.b $2A
 
 CODE_85F95D:
-#_85F95D: STA.l $7E5400,X
-#_85F961: INX
-#_85F962: INX
-#_85F963: CPY.b $27
-#_85F965: BCC CODE_85F950
-#_85F967: RTS
+|85F95D| STA.l $7E5400,X
+|85F961| INX
+|85F962| INX
+|85F963| CPY.b $27
+|85F965| BCC CODE_85F950
+|85F967| RTS
 
 CODE_85F968:
-#_85F968: ORA.b $2B
-#_85F96A: STA.l $7E5400,X
-#_85F96E: INX
-#_85F96F: INX
-#_85F970: CPY.b $27
-#_85F972: BCC CODE_85F950
-#_85F974: RTS
+|85F968| ORA.b $2B
+|85F96A| STA.l $7E5400,X
+|85F96E| INX
+|85F96F| INX
+|85F970| CPY.b $27
+|85F972| BCC CODE_85F950
+|85F974| RTS
 
 ;===================================================================================================
 
 ROUTINE_85F975:
-#_85F975: SEP #$30
-#_85F977: LDX.b #$9A
-#_85F979: LDA.b #$00
+|85F975| SEP #$30
+|85F977| LDX.b #$9A
+|85F979| LDA.b #$00
 
 CODE_85F97B:
-#_85F97B: STA.l $7E5499,X
-#_85F97F: DEX
-#_85F980: BNE CODE_85F97B
-#_85F982: REP #$20
-#_85F984: LDA.w $0685
-#_85F987: ASL A
-#_85F988: ADC.w $132E
-#_85F98B: STA.b $26
-#_85F98D: LDY.b #$00
-#_85F98F: LDA.b ($26),Y
-#_85F991: STA.b $28
-#_85F993: SEP #$20
-#_85F995: LDY.b #$00
-#_85F997: TYX
-#_85F998: LDA.b ($28),Y
-#_85F99A: STA.w $1328
-#_85F99D: STA.b $26
-#_85F99F: ASL A
-#_85F9A0: ADC.b $26
-#_85F9A2: ASL A
-#_85F9A3: ADC.b $26
-#_85F9A5: STA.b $27
+|85F97B| STA.l $7E5499,X
+|85F97F| DEX
+|85F980| BNE CODE_85F97B
+|85F982| REP #$20
+|85F984| LDA.w $0685
+|85F987| ASL A
+|85F988| ADC.w $132E
+|85F98B| STA.b $26
+|85F98D| LDY.b #$00
+|85F98F| LDA.b ($26),Y
+|85F991| STA.b $28
+|85F993| SEP #$20
+|85F995| LDY.b #$00
+|85F997| TYX
+|85F998| LDA.b ($28),Y
+|85F99A| STA.w $1328
+|85F99D| STA.b $26
+|85F99F| ASL A
+|85F9A0| ADC.b $26
+|85F9A2| ASL A
+|85F9A3| ADC.b $26
+|85F9A5| STA.b $27
 
 CODE_85F9A7:
-#_85F9A7: INY
-#_85F9A8: LDA.b ($28),Y
-#_85F9AA: BIT.b #$10
-#_85F9AC: BEQ CODE_85F9B4
-#_85F9AE: BIT.b #$04
-#_85F9B0: BNE CODE_85F9C0
-#_85F9B2: ORA.b $2A
+|85F9A7| INY
+|85F9A8| LDA.b ($28),Y
+|85F9AA| BIT.b #$10
+|85F9AC| BEQ CODE_85F9B4
+|85F9AE| BIT.b #$04
+|85F9B0| BNE CODE_85F9C0
+|85F9B2| ORA.b $2A
 
 CODE_85F9B4:
-#_85F9B4: STA.l $7E549A,X
-#_85F9B8: INX
-#_85F9B9: INX
-#_85F9BA: CPY.b $27
-#_85F9BC: BCC CODE_85F9A7
-#_85F9BE: BRA CODE_85F9CC
+|85F9B4| STA.l $7E549A,X
+|85F9B8| INX
+|85F9B9| INX
+|85F9BA| CPY.b $27
+|85F9BC| BCC CODE_85F9A7
+|85F9BE| BRA CODE_85F9CC
 
 CODE_85F9C0:
-#_85F9C0: ORA.b $2B
-#_85F9C2: STA.l $7E549A,X
-#_85F9C6: INX
-#_85F9C7: INX
-#_85F9C8: CPY.b $27
-#_85F9CA: BCC CODE_85F9A7
+|85F9C0| ORA.b $2B
+|85F9C2| STA.l $7E549A,X
+|85F9C6| INX
+|85F9C7| INX
+|85F9C8| CPY.b $27
+|85F9CA| BCC CODE_85F9A7
 
 CODE_85F9CC:
-#_85F9CC: RTS
+|85F9CC| RTS
 
 ;===================================================================================================
-
+; TODO more level loading?
 ROUTINE_85F9CD:
-#_85F9CD: PHP
-#_85F9CE: PHB
-#_85F9CF: PHK
-#_85F9D0: PLB
-#_85F9D1: REP #$30
-#_85F9D3: LDA.w $13A5
-#_85F9D6: CMP.w #$0009
-#_85F9D9: BCC CODE_85F9E7
-#_85F9DB: LDA.w #$0000
-#_85F9DE: LDX.w #$0003
-#_85F9E1: LDY.w #$000C
-#_85F9E4: JMP.w CODE_85FAA3
+|85F9CD| PHP
+|85F9CE| PHB
+|85F9CF| PHK
+|85F9D0| PLB
+|85F9D1| REP #$30
+|85F9D3| LDA.w $13A5
+|85F9D6| CMP.w #$0009
+|85F9D9| BCC CODE_85F9E7
+|85F9DB| LDA.w #$0000
+|85F9DE| LDX.w #$0003
+|85F9E1| LDY.w #$000C
+|85F9E4| JMP.w CODE_85FAA3
 
 CODE_85F9E7:
-#_85F9E7: LDA.l $7000AA
-#_85F9EB: ASL A
-#_85F9EC: TAY
-#_85F9ED: LDA.l $7000AE
-#_85F9F1: BNE CODE_85F9FD
-#_85F9F3: LDA.w POINTERS_85D307,Y
-#_85F9F6: STA.b $28
-#_85F9F8: LDA.w POINTERS_85D3A1,Y
-#_85F9FB: BRA CODE_85FA05
+|85F9E7| LDA.l $7000AA
+|85F9EB| ASL A
+|85F9EC| TAY
+|85F9ED| LDA.l $7000AE
+|85F9F1| BNE CODE_85F9FD
+|85F9F3| LDA.w POINTERS_85D307,Y
+|85F9F6| STA.b $28
+|85F9F8| LDA.w POINTERS_85D3A1,Y
+|85F9FB| BRA CODE_85FA05
 
 CODE_85F9FD:
-#_85F9FD: LDA.w POINTERS_85D315,Y
-#_85FA00: STA.b $28
-#_85FA02: LDA.w POINTERS_85D3AF,Y
+|85F9FD| LDA.w POINTERS_85D315,Y
+|85FA00| STA.b $28
+|85FA02| LDA.w POINTERS_85D3AF,Y
 
 CODE_85FA05:
-#_85FA05: STA.b $2C
-#_85FA07: LDA.w $13A5
-#_85FA0A: ASL A
-#_85FA0B: TAY
-#_85FA0C: LDA.b ($28),Y
-#_85FA0E: STA.b $28
-#_85FA10: LDA.b ($2C),Y
-#_85FA12: STA.b $2C
-#_85FA14: SEP #$30
-#_85FA16: LDX.b #$9A
-#_85FA18: LDA.b #$00
+|85FA05| STA.b $2C
+|85FA07| LDA.w $13A5
+|85FA0A| ASL A
+|85FA0B| TAY
+|85FA0C| LDA.b ($28),Y
+|85FA0E| STA.b $28
+|85FA10| LDA.b ($2C),Y
+|85FA12| STA.b $2C
+|85FA14| SEP #$30
+|85FA16| LDX.b #$9A
+|85FA18| LDA.b #$00
 
 CODE_85FA1A:
-#_85FA1A: STA.l $7E53FF,X
-#_85FA1E: DEX
-#_85FA1F: BNE CODE_85FA1A
-#_85FA21: LDY.b #$00
-#_85FA23: TYX
-#_85FA24: LDA.b ($28),Y
-#_85FA26: STA.w $1322
-#_85FA29: STA.b $26
-#_85FA2B: ASL A
-#_85FA2C: ADC.b $26
-#_85FA2E: ASL A
-#_85FA2F: ADC.b $26
-#_85FA31: STA.b $27
+|85FA1A| STA.l $7E53FF,X
+|85FA1E| DEX
+|85FA1F| BNE CODE_85FA1A
+|85FA21| LDY.b #$00
+|85FA23| TYX
+|85FA24| LDA.b ($28),Y
+|85FA26| STA.w $1322
+|85FA29| STA.b $26
+|85FA2B| ASL A
+|85FA2C| ADC.b $26
+|85FA2E| ASL A
+|85FA2F| ADC.b $26
+|85FA31| STA.b $27
 
 CODE_85FA33:
-#_85FA33: INY
-#_85FA34: LDA.b ($28),Y
-#_85FA36: STA.l $7E5400,X
-#_85FA3A: INX
-#_85FA3B: INX
-#_85FA3C: CPY.b $27
-#_85FA3E: BCC CODE_85FA33
-#_85FA40: SEP #$30
-#_85FA42: LDA.b #$0C
-#_85FA44: STA.w $1324
+|85FA33| INY
+|85FA34| LDA.b ($28),Y
+|85FA36| STA.l $7E5400,X
+|85FA3A| INX
+|85FA3B| INX
+|85FA3C| CPY.b $27
+|85FA3E| BCC CODE_85FA33
+|85FA40| SEP #$30
+|85FA42| LDA.b #$0C
+|85FA44| STA.w $1324
 
 CODE_85FA47:
-#_85FA47: REP #$30
-#_85FA49: LDA.w $1322
-#_85FA4C: DEC A
-#_85FA4D: STA.b $26
-#_85FA4F: ASL A
-#_85FA50: ADC.b $26
-#_85FA52: ASL A
-#_85FA53: ADC.b $26
-#_85FA55: ASL A
-#_85FA56: STA.b $26
-#_85FA58: LDA.w $0A2E
-#_85FA5B: STA.b $28
-#_85FA5D: LDA.w $0A2C
-#_85FA60: STA.b $2A
+|85FA47| REP #$30
+|85FA49| LDA.w $1322
+|85FA4C| DEC A
+|85FA4D| STA.b $26
+|85FA4F| ASL A
+|85FA50| ADC.b $26
+|85FA52| ASL A
+|85FA53| ADC.b $26
+|85FA55| ASL A
+|85FA56| STA.b $26
+|85FA58| LDA.w $0A2E
+|85FA5B| STA.b $28
+|85FA5D| LDA.w $0A2C
+|85FA60| STA.b $2A
 
 CODE_85FA62:
-#_85FA62: LDX.b $26
-#_85FA64: LDA.l $7E5400,X
-#_85FA68: STA.b $12
-#_85FA6A: LDX.w $1324
-#_85FA6D: LDA.b $28
-#_85FA6F: JSL ROUTINE_838194
-#_85FA73: INC.b $26
-#_85FA75: INC.b $26
-#_85FA77: INC.b $28
-#_85FA79: DEC.b $2A
-#_85FA7B: BNE CODE_85FA62
-#_85FA7D: DEC.w $1324
-#_85FA80: DEC.w $1322
-#_85FA83: BNE CODE_85FA47
-#_85FA85: REP #$30
-#_85FA87: LDY.w #$0000
-#_85FA8A: LDA.b ($2C),Y
-#_85FA8C: AND.w #$00FF
-#_85FA8F: STA.b $26
-#_85FA91: INY
-#_85FA92: LDA.b ($2C),Y
-#_85FA94: AND.w #$00FF
-#_85FA97: STA.b $28
-#_85FA99: INY
-#_85FA9A: LDA.b ($2C),Y
-#_85FA9C: AND.w #$00FF
-#_85FA9F: LDX.b $26
-#_85FAA1: LDY.b $28
+|85FA62| LDX.b $26
+|85FA64| LDA.l $7E5400,X
+|85FA68| STA.b $12
+|85FA6A| LDX.w $1324
+|85FA6D| LDA.b $28
+|85FA6F| JSL ROUTINE_838194
+|85FA73| INC.b $26
+|85FA75| INC.b $26
+|85FA77| INC.b $28
+|85FA79| DEC.b $2A
+|85FA7B| BNE CODE_85FA62
+|85FA7D| DEC.w $1324
+|85FA80| DEC.w $1322
+|85FA83| BNE CODE_85FA47
+|85FA85| REP #$30
+|85FA87| LDY.w #$0000
+|85FA8A| LDA.b ($2C),Y
+|85FA8C| AND.w #$00FF
+|85FA8F| STA.b $26
+|85FA91| INY
+|85FA92| LDA.b ($2C),Y
+|85FA94| AND.w #$00FF
+|85FA97| STA.b $28
+|85FA99| INY
+|85FA9A| LDA.b ($2C),Y
+|85FA9C| AND.w #$00FF
+|85FA9F| LDX.b $26
+|85FAA1| LDY.b $28
 
 CODE_85FAA3:
-#_85FAA3: JSL ROUTINE_88CBFD
-#_85FAA7: PLB
-#_85FAA8: PLP
-#_85FAA9: RTL
+|85FAA3| JSL ROUTINE_88CBFD
+|85FAA7| PLB
+|85FAA8| PLP
+|85FAA9| RTL
 
 ;===================================================================================================
 ; FREE ROM
